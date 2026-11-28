@@ -2070,7 +2070,7 @@
       ],
       "dur": 210,
       "_st": {
-        "v": -0.714341377250174,
+        "v": -0.7143413772501744,
         "l": "Quality -0.7 (Jacksonville State Gamecocks -6.200 vs Liberty Flames 4.000)"
       },
       "_sk": {
@@ -2085,7 +2085,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -0.714341377250174,
+      "_score": -0.7143413772501744,
       "_rk": [
         94,
         51
@@ -2135,12 +2135,13 @@
       "league": "College Football",
       "ch": [
         "ABC",
-        "ESPN Unlimited"
+        "ESPN Unlimited",
+        "Disney+"
       ],
       "dur": 210,
       "_st": {
-        "v": 13.215793266755893,
-        "l": "Quality +13.2 (Texas Tech Red Raiders 17.700 vs Utah Utes 19.300)"
+        "v": 13.25131267373623,
+        "l": "Quality +13.3 (Texas Tech Red Raiders 17.600 vs Utah Utes 19.500)"
       },
       "_sk": {
         "v": 0,
@@ -2154,7 +2155,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 13.215793266755893,
+      "_score": 13.25131267373623,
       "_rk": [
         14,
         11
@@ -2244,7 +2245,7 @@
       ],
       "dur": 210,
       "_st": {
-        "v": 1.2457531143827871,
+        "v": 1.245753114382787,
         "l": "Quality +1.2 (San Diego State Aztecs -6.300 vs Boise State Broncos 9.600)"
       },
       "_sk": {
@@ -2259,7 +2260,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 1.2457531143827871,
+      "_score": 1.245753114382787,
       "_rk": [
         95,
         34
@@ -2433,6 +2434,41 @@
       "_rk": [
         21,
         32
+      ]
+    },
+    {
+      "id": 37073984,
+      "lgId": 2024,
+      "lgSlug": "ncaa-football",
+      "time": "21:00",
+      "name": "TBD @ New Mexico",
+      "sport": "Football",
+      "league": "College Football",
+      "ch": [
+        "FOX",
+        "FOX One"
+      ],
+      "dur": 210,
+      "_st": {
+        "v": -10.192274722705665,
+        "l": "Quality -10.2 (New Mexico Lobos 6.800 vs unlisted opponent -35.440 (not in FPI pool))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -10.192274722705665,
+      "_rk": [
+        null,
+        41
       ]
     },
     {
@@ -3452,16 +3488,6 @@
       "channel": "Altitude, TSN+, TSN2",
       "reason": "channel",
       "detail": "airs on Altitude, TSN+, TSN2 \u2014 none in channels.txt"
-    },
-    {
-      "name": "TBD @ TBD",
-      "league": "College Football",
-      "sport": "Football",
-      "time": "21:00",
-      "date": "2026-12-04",
-      "channel": "FOX, FOX One",
-      "reason": "belowtier",
-      "detail": "neither team is in the FPI pool \u2014 lower division than wanted"
     },
     {
       "name": "Wenatchee Wild @ Tri-City Americans",
