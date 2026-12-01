@@ -11,42 +11,13 @@
       "sport": "Swimming",
       "league": "World Aquatics Championships",
       "ch": [
+        "Peacock",
         "NBC Sports Network Extra"
       ],
       "dur": 120,
       "_st": {
         "v": 0,
         "l": "World Aquatics Championships not yet approved for baseline scoring \u2014 flat mod"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": 0
-    },
-    {
-      "id": 7850293,
-      "lgId": 3587,
-      "lgSlug": "artistic-gymnastics-world-championships",
-      "time": "06:00",
-      "name": "Artistic Gymnastics World Championships",
-      "sport": "Gymnastics",
-      "league": "Artistic Gymnastics World Championships",
-      "ch": [
-        "Peacock"
-      ],
-      "dur": 120,
-      "_st": {
-        "v": 0,
-        "l": "Artistic Gymnastics World Championships not yet approved for baseline scoring \u2014 flat mod"
       },
       "_sk": {
         "v": 0,
@@ -586,7 +557,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 6.905772495755515,
+        "v": 6.905772495755533,
         "l": "Quality +6.9 (GFR 94.8-83.9 vs tier1 baseline 172.2 (LaLiga (Spain)))"
       },
       "_sk": {
@@ -601,14 +572,53 @@
         "v": 0,
         "l": ""
       },
-      "_score": 6.905772495755515,
+      "_score": 6.905772495755533,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "esp.1",
       "lgR": 86.12,
       "_rk": [
         7,
-        137
+        136
+      ]
+    },
+    {
+      "id": 44186351,
+      "lgId": 539,
+      "lgSlug": "copa-del-rey",
+      "time": "13:00",
+      "name": "Deportivo La Coru\u00f1a @ Portugalete",
+      "sport": "Soccer",
+      "league": "Copa del Rey",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -20.0,
+        "l": "Quality -20.0 (GFR 82.0-37.5 (not rated yet) vs tier1 baseline 172.2 (LaLiga (Spain) \u2014 opponent not in GFR))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -20.0,
+      "cat": "club_competition",
+      "area": "mens_club_competition",
+      "espn": "esp.copa_del_rey",
+      "lgR": 51.85,
+      "_rk": [
+        227,
+        null
       ]
     },
     {
@@ -742,7 +752,7 @@
       "espn": "eng.1",
       "lgR": 90.95,
       "_rk": [
-        74,
+        75,
         43
       ]
     },
@@ -895,8 +905,8 @@
       "espn": "sco.1",
       "lgR": 76.68,
       "_rk": [
-        254,
-        1010
+        255,
+        1012
       ]
     },
     {
@@ -912,7 +922,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 8.48368522072937,
+        "v": 8.485453289322166,
         "l": "Quality +8.5 (GFR 78.2-92.9 vs tier2 baseline 160.1 (Italy (cross-tier)))"
       },
       "_sk": {
@@ -927,13 +937,13 @@
         "v": 0,
         "l": ""
       },
-      "_score": 8.48368522072937,
+      "_score": 8.485453289322166,
       "cat": "club_competition",
       "area": "mens_club_competition",
       "espn": "ita.coppa_italia",
-      "lgR": 70.21,
+      "lgR": 70.22,
       "_rk": [
-        515,
+        513,
         14
       ]
     },
@@ -1072,7 +1082,7 @@
       "espn": "esp.copa_del_rey",
       "lgR": 51.85,
       "_rk": [
-        157,
+        155,
         null
       ]
     },
@@ -1225,8 +1235,8 @@
       "espn": "eng.1",
       "lgR": 90.95,
       "_rk": [
-        61,
-        24
+        62,
+        23
       ]
     },
     {
@@ -1245,7 +1255,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 17.46392190152802,
+        "v": 17.463921901528025,
         "l": "Quality +17.5 (GFR 92.4-96.3 vs tier1 baseline 172.2 (LaLiga (Spain)))"
       },
       "_sk": {
@@ -1260,7 +1270,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 17.46392190152802,
+      "_score": 17.463921901528025,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "esp.1",
@@ -1331,6 +1341,42 @@
         "l": ""
       },
       "_score": 0
+    },
+    {
+      "id": 5734223,
+      "lgId": 2398,
+      "lgSlug": "concacaf-w-championship",
+      "time": "16:30",
+      "name": "Haiti @ Panama",
+      "sport": "Soccer",
+      "league": "CONCACAF W Championship",
+      "ch": [
+        "Paramount+ (US)",
+        "TUDN",
+        "ViX"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -20.0,
+        "l": "neither team rated by GFR and the league has no coverage \u2014 both sides at the unrated default 38.2"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -20.0,
+      "cat": "club_competition",
+      "area": "womens_club_competition",
+      "espn": "concacaf.womens.championship",
+      "lgR": 38.16
     },
     {
       "id": 41953291,
@@ -2237,8 +2283,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 8.911454102355812,
-        "l": "Quality +8.9 (Memphis Grizzlies 1.100 vs Detroit Pistons 6.200)"
+        "v": 9.171974522292993,
+        "l": "Quality +9.2 (Memphis Grizzlies 0.900 vs Detroit Pistons 6.300)"
       },
       "_sk": {
         "v": 0,
@@ -2252,10 +2298,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 8.911454102355812,
+      "_score": 9.171974522292993,
       "_rk": [
         16,
-        3
+        4
       ]
     },
     {
@@ -2271,8 +2317,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 5.134037367993503,
-        "l": "Quality +5.1 (Denver Nuggets 1.900 vs Philadelphia 76ers 2.300)"
+        "v": 5.095541401273885,
+        "l": "Quality +5.1 (Denver Nuggets 1.600 vs Philadelphia 76ers 2.400)"
       },
       "_sk": {
         "v": 0,
@@ -2286,10 +2332,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 5.134037367993503,
+      "_score": 5.095541401273885,
       "_rk": [
-        13,
-        11
+        14,
+        10
       ]
     },
     {
@@ -3620,8 +3666,8 @@
       "espn": "usa.1",
       "lgR": 80.06,
       "_rk": [
-        189,
-        316
+        188,
+        317
       ]
     },
     {
@@ -3800,8 +3846,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 0.5036555645816435,
-        "l": "Quality +0.5 (Charlotte Hornets -5.700 vs Boston Celtics 6.100)"
+        "v": 1.6560509554140124,
+        "l": "Quality +1.7 (Charlotte Hornets -5.200 vs Boston Celtics 6.500)"
       },
       "_sk": {
         "v": 0,
@@ -3815,10 +3861,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.5036555645816435,
+      "_score": 1.6560509554140124,
       "_rk": [
-        25,
-        4
+        23,
+        2
       ]
     },
     {
@@ -3836,8 +3882,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 11.683650580016668,
-        "l": "Quality +11.7 (Tampa Bay Lightning 9.386 vs Montreal Canadiens 3.405)"
+        "v": 11.614505009760045,
+        "l": "Quality +11.6 (Tampa Bay Lightning 9.278 vs Montreal Canadiens 3.297)"
       },
       "_sk": {
         "v": 0,
@@ -3851,7 +3897,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 11.683650580016668,
+      "_score": 11.614505009760045,
       "_rk": [
         2,
         12
@@ -4033,8 +4079,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 0.2599512591389147,
-        "l": "Quality +0.3 (Orlando Magic 0.100 vs Dallas Mavericks 0.100)"
+        "v": -0.7179487179487181,
+        "l": "Quality -0.7 (Orlando Magic -0.100 vs Dallas Mavericks -0.600)"
       },
       "_sk": {
         "v": 0,
@@ -4048,10 +4094,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.2599512591389147,
+      "_score": -0.7179487179487181,
       "_rk": [
-        17,
-        17
+        18,
+        19
       ]
     },
     {
@@ -4067,8 +4113,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -3.86657590197413,
-        "l": "Quality -3.9 (New York Knicks 5.100 vs Milwaukee Bucks -8.900)"
+        "v": -3.7948717948717943,
+        "l": "Quality -3.8 (New York Knicks 5.000 vs Milwaukee Bucks -8.700)"
       },
       "_sk": {
         "v": 0,
@@ -4082,9 +4128,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -3.86657590197413,
+      "_score": -3.7948717948717943,
       "_rk": [
-        6,
+        7,
         29
       ]
     },
@@ -4101,8 +4147,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -2.2328114363512572,
-        "l": "Quality -2.2 (Los Angeles Lakers 4.300 vs New Orleans Pelicans -6.500)"
+        "v": -2.564102564102564,
+        "l": "Quality -2.6 (Los Angeles Lakers 4.100 vs New Orleans Pelicans -6.600)"
       },
       "_sk": {
         "v": 0,
@@ -4116,7 +4162,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.2328114363512572,
+      "_score": -2.564102564102564,
       "_rk": [
         9,
         27
@@ -4135,8 +4181,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -2.5391422736555453,
-        "l": "Quality -2.5 (Brooklyn Nets -7.600 vs Oklahoma City Thunder 5.100)"
+        "v": -2.666666666666667,
+        "l": "Quality -2.7 (Brooklyn Nets -7.900 vs Oklahoma City Thunder 5.300)"
       },
       "_sk": {
         "v": 0,
@@ -4150,7 +4196,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.5391422736555453,
+      "_score": -2.666666666666667,
       "_rk": [
         28,
         6
@@ -4169,8 +4215,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -2.1307011572498267,
-        "l": "Quality -2.1 (Indiana Pacers -4.600 vs Atlanta Hawks 2.500)"
+        "v": 3.312101910828025,
+        "l": "Quality +3.3 (Indiana Pacers 0.300 vs Atlanta Hawks 2.300)"
       },
       "_sk": {
         "v": 0,
@@ -4184,10 +4230,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.1307011572498267,
+      "_score": 3.312101910828025,
       "_rk": [
-        22,
-        10
+        17,
+        11
       ]
     },
     {
@@ -4203,8 +4249,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 13.54183590576767,
-        "l": "Quality +13.5 (Toronto Raptors 1.500 vs San Antonio Spurs 9.600)"
+        "v": 13.2484076433121,
+        "l": "Quality +13.2 (Toronto Raptors 1.200 vs San Antonio Spurs 9.200)"
       },
       "_sk": {
         "v": 0,
@@ -4218,7 +4264,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 13.54183590576767,
+      "_score": 13.2484076433121,
       "_rk": [
         15,
         1
@@ -4238,8 +4284,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -5.845831969008205,
-        "l": "Quality -5.8 (Pittsburgh Penguins -7.750 vs St. Louis Blues -0.584)"
+        "v": -6.151166010009582,
+        "l": "Quality -6.2 (Pittsburgh Penguins -8.068 vs St. Louis Blues -0.692)"
       },
       "_sk": {
         "v": 0,
@@ -4253,10 +4299,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -5.845831969008205,
+      "_score": -6.151166010009582,
       "_rk": [
-        29,
-        19
+        30,
+        20
       ]
     },
     {
@@ -4293,8 +4339,8 @@
       "espn": "concacaf.central.american.cup",
       "lgR": 55.88,
       "_rk": [
-        422,
-        381
+        420,
+        382
       ]
     },
     {
@@ -4972,7 +5018,7 @@
       "espn": "col.1",
       "lgR": 79.85,
       "_rk": [
-        205,
+        206,
         98
       ]
     },
@@ -4989,8 +5035,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -11.933287950987063,
-        "l": "Quality -11.9 (Sacramento Kings -10.700 vs Phoenix Suns -1.000)"
+        "v": -12.410256410256412,
+        "l": "Quality -12.4 (Sacramento Kings -10.800 vs Phoenix Suns -1.300)"
       },
       "_sk": {
         "v": 0,
@@ -5004,10 +5050,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -11.933287950987063,
+      "_score": -12.410256410256412,
       "_rk": [
         30,
-        19
+        20
       ]
     },
     {
@@ -5107,20 +5153,20 @@
       "_score": 0
     },
     {
-      "id": 55482860,
-      "lgId": 3587,
-      "lgSlug": "artistic-gymnastics-world-championships",
+      "id": 84568851,
+      "lgId": 3063,
+      "lgSlug": "world-championship",
       "time": "21:00",
-      "name": "Artistic Gymnastics World Championships",
-      "sport": "Gymnastics",
-      "league": "Artistic Gymnastics World Championships",
+      "name": "World Aquatics Championships",
+      "sport": "Swimming",
+      "league": "World Aquatics Championships",
       "ch": [
         "Peacock"
       ],
       "dur": 120,
       "_st": {
         "v": 0,
-        "l": "Artistic Gymnastics World Championships not yet approved for baseline scoring \u2014 flat mod"
+        "l": "World Aquatics Championships not yet approved for baseline scoring \u2014 flat mod"
       },
       "_sk": {
         "v": 0,
@@ -5317,8 +5363,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -0.35916124834686136,
-        "l": "Quality -0.4 (Winnipeg Jets -2.007 vs Utah Mammoth 1.737)"
+        "v": 2.3052562673601944,
+        "l": "Quality +2.3 (Winnipeg Jets 1.080 vs Utah Mammoth 1.629)"
       },
       "_sk": {
         "v": 0,
@@ -5332,9 +5378,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -0.35916124834686136,
+      "_score": 2.3052562673601944,
       "_rk": [
-        22,
+        17,
         15
       ]
     },
@@ -5476,7 +5522,7 @@
       "espn": "usa.1",
       "lgR": 80.06,
       "_rk": [
-        505,
+        501,
         354
       ]
     },
@@ -5493,8 +5539,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 0.13809910641754955,
-        "l": "Quality +0.1 (Minnesota Timberwolves 5.600 vs LA Clippers -5.500)"
+        "v": -0.20512820512820545,
+        "l": "Quality -0.2 (Minnesota Timberwolves 5.500 vs LA Clippers -5.700)"
       },
       "_sk": {
         "v": 0,
@@ -5508,10 +5554,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.13809910641754955,
+      "_score": -0.20512820512820545,
       "_rk": [
         5,
-        24
+        25
       ]
     },
     {
@@ -5896,9 +5942,9 @@
       "sport": "Tennis",
       "time": "19:00",
       "date": "2026-12-02",
-      "channel": "TSN+, TSN4",
+      "channel": "TSN+, TSN1",
       "reason": "channel",
-      "detail": "airs on TSN+, TSN4 \u2014 none in channels.txt"
+      "detail": "airs on TSN+, TSN1 \u2014 none in channels.txt"
     },
     {
       "name": "Hershey Bears @ Lehigh Valley Phantoms",
@@ -6101,16 +6147,6 @@
       "detail": "airs on MW+ \u2014 none in channels.txt"
     },
     {
-      "name": "Southern University @ Oregon",
-      "league": "Women's College Basketball",
-      "sport": "Basketball",
-      "time": "21:00",
-      "date": "2026-12-02",
-      "channel": "Big Ten Plus",
-      "reason": "channel",
-      "detail": "airs on Big Ten Plus \u2014 none in channels.txt"
-    },
-    {
       "name": "Loyola Marymount @ New Mexico",
       "league": "Women's College Basketball",
       "sport": "Basketball",
@@ -6149,6 +6185,16 @@
       "channel": "FloHockey",
       "reason": "channel",
       "detail": "airs on FloHockey \u2014 none in channels.txt"
+    },
+    {
+      "name": "Southern University @ Oregon",
+      "league": "Women's College Basketball",
+      "sport": "Basketball",
+      "time": "22:00",
+      "date": "2026-12-02",
+      "channel": "Big Ten Plus",
+      "reason": "channel",
+      "detail": "airs on Big Ten Plus \u2014 none in channels.txt"
     },
     {
       "name": "Pacific @ Nevada",
@@ -6723,8 +6769,6 @@
       "anchored": true,
       "span": 38.24,
       "seen": [
-        "Ekstraklasa (Poland)",
-        "Liga Portugal (Portugal)",
         "MLS (USA)",
         "Premier League (Azerbaijan)",
         "Premier League (Bosnia-Herzegovina)",
@@ -6733,10 +6777,7 @@
         "Premier League (England)",
         "Premier League (Russia)",
         "Premier League (Ukraine)",
-        "Primera A (Colombia)",
-        "Serie A (Brazil)",
-        "Serie A (Ecuador)",
-        "Serie A (Italy)"
+        "Primera A (Colombia)"
       ]
     },
     "womens_club_league": {
@@ -6930,18 +6971,18 @@
         "Concacaf Central American Cup": 55.88,
         "Concacaf Champions Cup": 71.72,
         "Leagues Cup": 80.72,
-        "Conmebol Libertadores": 79.98,
-        "Conmebol Sudamericana": 79.51,
+        "Conmebol Libertadores": 80.01,
+        "Conmebol Sudamericana": 79.53,
         "English Fa Cup": 63.59,
         "Carabao Cup": 78.27,
-        "Copa De La Reina": 62.02,
+        "Copa De La Reina": 62.01,
         "Copa Del Rey": 51.85,
-        "Club World Cup": 85.41,
+        "Club World Cup": 85.4,
         "German Cup": 64.03,
-        "Coppa Italia": 70.21,
-        "Uefa Champions League": 89.45,
-        "Uefa Europa League": 83.28,
-        "Uefa Conference League": 76.5,
+        "Coppa Italia": 70.22,
+        "Uefa Champions League": 89.43,
+        "Uefa Europa League": 83.29,
+        "Uefa Conference League": 76.53,
         "U.S. Open Cup": 54.2,
         "Usl Cup": 57.39
       },
@@ -7032,17 +7073,17 @@
         }
       },
       "label": "Men's club competitions",
-      "top": 89.45,
+      "top": 89.43,
       "worst": 43.0,
       "anchored": true,
-      "span": 46.45,
+      "span": 46.43,
       "seen": [
         "Coppa Italia"
       ]
     },
     "mens_oneoff": {
       "leagues": {
-        "Campeones Cup": 83.38,
+        "Campeones Cup": 83.25,
         "Community Shield": 95.23,
         "Trophee Des Champions": 90.72,
         "Uefa Super Cup": 93.57
@@ -7067,9 +7108,9 @@
       },
       "label": "Men's one-off finals",
       "top": 95.23,
-      "worst": 83.38,
+      "worst": 83.25,
       "anchored": true,
-      "span": 11.85,
+      "span": 11.98,
       "seen": []
     },
     "womens_club_competition": {
@@ -7128,8 +7169,8 @@
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
+      "fixturesResolved": 2,
+      "fixturesSeen": 2,
       "rosterCode": "esp.1"
     },
     "bundesliga": {
@@ -7199,9 +7240,7 @@
       "area": "mens_club_league",
       "gfrLeague": "Ekstraklasa",
       "country": "Poland",
-      "confederation": "UEFA",
-      "fixturesResolved": 1,
-      "fixturesSeen": 1
+      "confederation": "UEFA"
     },
     "scottish-championship": {
       "rating": 66.68,
@@ -7258,10 +7297,7 @@
       "country": "Italy",
       "confederation": "UEFA",
       "rosterMatched": 20,
-      "rosterTotal": 20,
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
-      "rosterCode": "ita.1"
+      "rosterTotal": 20
     },
     "primera-division": {
       "rating": 81.63,
@@ -7313,10 +7349,7 @@
       "country": "Portugal",
       "confederation": "UEFA",
       "rosterMatched": 18,
-      "rosterTotal": 18,
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
-      "rosterCode": "por.1"
+      "rosterTotal": 18
     },
     "pro-league": {
       "rating": 82.82,
@@ -7334,10 +7367,7 @@
       "country": "Turkiye",
       "confederation": "UEFA",
       "rosterMatched": 17,
-      "rosterTotal": 18,
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
-      "rosterCode": "tur.1"
+      "rosterTotal": 18
     },
     "ligue-2": {
       "rating": 76.36,
@@ -7424,7 +7454,7 @@
       "rosterTotal": 17
     },
     "campe-n-de-campeones": {
-      "rating": 84.19,
+      "rating": 84.08,
       "area": "mens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 2,
@@ -7445,21 +7475,21 @@
       "rosterTotal": 45
     },
     "uefa-champions-league": {
-      "rating": 89.45,
+      "rating": 89.43,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 36,
       "rosterTotal": 36
     },
     "copa-sudamericana": {
-      "rating": 79.51,
+      "rating": 79.53,
       "area": "mens_club_competition",
       "confederation": "CONMEBOL",
       "rosterMatched": 55,
       "rosterTotal": 56
     },
     "uefa-conference-league": {
-      "rating": 76.5,
+      "rating": 76.53,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 31,
@@ -7490,7 +7520,7 @@
       "rosterCode": "concacaf.central.american.cup"
     },
     "uefa-europa-league": {
-      "rating": 83.28,
+      "rating": 83.29,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 35,
@@ -7511,7 +7541,7 @@
       "rosterTotal": 2
     },
     "copa-libertadores": {
-      "rating": 79.98,
+      "rating": 80.01,
       "area": "mens_club_competition",
       "confederation": "CONMEBOL",
       "rosterMatched": 42,
@@ -7546,7 +7576,7 @@
       "rosterTotal": 2
     },
     "coppa-italia": {
-      "rating": 70.21,
+      "rating": 70.22,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 34,
@@ -7577,7 +7607,7 @@
       "rosterTotal": 80
     },
     "campeones-cup": {
-      "rating": 83.38,
+      "rating": 83.25,
       "area": "mens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 2,
@@ -7663,7 +7693,7 @@
       "rosterTotal": 122,
       "rosterCode": "esp.copa_del_rey",
       "fixturesResolved": 0,
-      "fixturesSeen": 9,
+      "fixturesSeen": 10,
       "confederation": "UEFA"
     },
     "fa-cup": {
@@ -7702,10 +7732,10 @@
       "rosterTotal": 10,
       "rosterCode": "concacaf.womens.championship",
       "fixturesResolved": 0,
-      "fixturesSeen": 3
+      "fixturesSeen": 4
     },
     "copa-de-la-reina": {
-      "rating": 62.02,
+      "rating": 62.01,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 22,

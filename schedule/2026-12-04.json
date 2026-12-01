@@ -11,6 +11,7 @@
       "sport": "Swimming",
       "league": "World Aquatics Championships",
       "ch": [
+        "Peacock",
         "NBC Sports Network Extra"
       ],
       "dur": 120,
@@ -33,20 +34,20 @@
       "_score": 0
     },
     {
-      "id": 7850293,
-      "lgId": 3587,
-      "lgSlug": "artistic-gymnastics-world-championships",
-      "time": "06:00",
-      "name": "Artistic Gymnastics World Championships",
-      "sport": "Gymnastics",
-      "league": "Artistic Gymnastics World Championships",
+      "id": 21282404,
+      "lgId": 2199,
+      "lgSlug": "biathlon-world-cup",
+      "time": "08:15",
+      "name": "Sprint, 10 km (Men)",
+      "sport": "Wintersports",
+      "league": "Biathlon World Cup",
       "ch": [
-        "Peacock"
+        "HBO Max (US)"
       ],
       "dur": 120,
       "_st": {
         "v": 0,
-        "l": "Artistic Gymnastics World Championships not yet approved for baseline scoring \u2014 flat mod"
+        "l": "Biathlon World Cup not yet approved for baseline scoring \u2014 flat mod"
       },
       "_sk": {
         "v": 0,
@@ -93,11 +94,11 @@
       "_score": 15
     },
     {
-      "id": 46398637,
+      "id": 18194818,
       "lgId": 2014,
       "lgSlug": "boxing",
       "time": "08:30",
-      "name": "Zuffa Boxing 14",
+      "name": "Aaron McKenna - Jevgenijs Aleksejevs",
       "sport": "Fighting",
       "league": "Boxing",
       "ch": [
@@ -121,6 +122,66 @@
         "l": ""
       },
       "_score": 15
+    },
+    {
+      "id": 20255010,
+      "lgId": 2019,
+      "lgSlug": "pga-tour-champions",
+      "time": "09:30",
+      "name": "World Champions Cup",
+      "sport": "Golf",
+      "league": "PGA Tour Champions",
+      "ch": [
+        "Golf Channel USA"
+      ],
+      "dur": 240,
+      "_st": {
+        "v": 15,
+        "l": "Golf event +15"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 15
+    },
+    {
+      "id": 26809829,
+      "lgId": 2198,
+      "lgSlug": "ski-jumping-world-cup",
+      "time": "09:45",
+      "name": "HS134 (W)",
+      "sport": "Wintersports",
+      "league": "Ski Jumping World Cup",
+      "ch": [
+        "HBO Max (US)"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "Ski Jumping World Cup not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
     },
     {
       "id": 13128458,
@@ -156,8 +217,8 @@
       "espn": "ksa.1",
       "lgR": 76.46,
       "_rk": [
-        1066,
-        247
+        1067,
+        248
       ]
     },
     {
@@ -195,7 +256,7 @@
       "lgR": 43.0,
       "_rk": [
         null,
-        1055
+        1057
       ]
     },
     {
@@ -230,20 +291,20 @@
       "_score": 0
     },
     {
-      "id": 24969061,
-      "lgId": 488,
-      "lgSlug": "ekstraklasa",
-      "time": "12:00",
-      "name": "Korona Kielce @ Wieczysta Krak\u00f3w",
-      "sport": "Soccer",
-      "league": "Ekstraklasa",
+      "id": 3247503,
+      "lgId": 2624,
+      "lgSlug": "skeleton",
+      "time": "11:00",
+      "name": "Skeleton World Cup",
+      "sport": "Wintersports",
+      "league": "Skeleton",
       "ch": [
-        "beIN SPORTS Xtra"
+        "HBO Max (US)"
       ],
       "dur": 120,
       "_st": {
-        "v": -4.531164320965127,
-        "l": "Quality -4.5 (GFR 78.5-77.5 vs tier1 baseline 159.5 (Ekstraklasa (Poland)))"
+        "v": 0,
+        "l": "Skeleton not yet approved for baseline scoring \u2014 flat mod"
       },
       "_sk": {
         "v": 0,
@@ -257,14 +318,75 @@
         "v": 0,
         "l": ""
       },
-      "_score": -4.531164320965127,
+      "_score": 0
+    },
+    {
+      "id": 83681104,
+      "lgId": 3103,
+      "lgSlug": "college-track-and-field",
+      "time": "11:30",
+      "name": "Penn Opener",
+      "sport": "Athletics",
+      "league": "College Track and Field",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "College Track and Field not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
+      "id": 24969061,
+      "lgId": 488,
+      "lgSlug": "ekstraklasa",
+      "time": "12:00",
+      "name": "Korona Kielce @ Wieczysta Krak\u00f3w",
+      "sport": "Soccer",
+      "league": "Ekstraklasa",
+      "ch": [
+        "beIN SPORTS Xtra"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -5.311643209650887,
+        "l": "Quality -5.3 (GFR 77.8-77.5 vs tier1 baseline 159.5 (Ekstraklasa (Poland)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -5.311643209650887,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "",
       "lgR": 79.77,
       "_rk": [
-        500,
-        579
+        547,
+        582
       ]
     },
     {
@@ -281,8 +403,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 15.29714056717192,
-        "l": "Quality +15.3 (GFR 83.3-91.0 vs tier1 baseline 158.9 (Super Lig (Turkiye)))"
+        "v": 15.209048774044806,
+        "l": "Quality +15.2 (GFR 83.3-90.7 vs tier1 baseline 158.9 (Super Lig (Turkiye)))"
       },
       "_sk": {
         "v": 0,
@@ -296,15 +418,76 @@
         "v": 0,
         "l": ""
       },
-      "_score": 15.29714056717192,
+      "_score": 15.209048774044806,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "tur.1",
       "lgR": 79.46,
       "_rk": [
-        167,
-        22
+        165,
+        26
       ]
+    },
+    {
+      "id": 84588892,
+      "lgId": 2198,
+      "lgSlug": "ski-jumping-world-cup",
+      "time": "12:00",
+      "name": "HS134 Qualifying (M)",
+      "sport": "Wintersports",
+      "league": "Ski Jumping World Cup",
+      "ch": [
+        "HBO Max (US)"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "Ski Jumping World Cup not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
+      "id": 68231504,
+      "lgId": 2019,
+      "lgSlug": "pga-tour-champions",
+      "time": "12:00",
+      "name": "World Champions Cup",
+      "sport": "Golf",
+      "league": "PGA Tour Champions",
+      "ch": [
+        "ESPN2",
+        "ESPN Unlimited"
+      ],
+      "dur": 240,
+      "_st": {
+        "v": 15,
+        "l": "Golf event +15"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 15
     },
     {
       "id": 70457357,
@@ -340,8 +523,8 @@
       "espn": "ksa.1",
       "lgR": 76.46,
       "_rk": [
-        138,
-        248
+        137,
+        249
       ]
     },
     {
@@ -357,7 +540,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 11.390439117395875,
+        "v": 11.401027512744742,
         "l": "Quality +11.4 (GFR 79.2-79.5 vs tier3 baseline 148.6 (CAF confederation))"
       },
       "_sk": {
@@ -372,14 +555,14 @@
         "v": 0,
         "l": ""
       },
-      "_score": 11.390439117395875,
+      "_score": 11.401027512744742,
       "cat": "club_competition",
       "area": "mens_club_competition",
       "espn": "caf.champions",
       "lgR": 43.73,
       "_rk": [
-        441,
-        418
+        439,
+        416
       ]
     },
     {
@@ -457,7 +640,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 8.793811177770696,
+        "v": 8.793811177770767,
         "l": "Quality +8.8 (GFR 82.2-81.3 vs tier1 baseline 159.5 (Ekstraklasa (Poland)))"
       },
       "_sk": {
@@ -472,7 +655,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 8.793811177770696,
+      "_score": 8.793811177770767,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "",
@@ -555,7 +738,7 @@
       "espn": "ita.2",
       "lgR": 76.02,
       "_rk": [
-        794,
+        793,
         639
       ]
     },
@@ -594,7 +777,7 @@
       "espn": "eng.fa",
       "lgR": 63.59,
       "_rk": [
-        501,
+        497,
         null
       ]
     },
@@ -611,7 +794,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 10.332805071315384,
+        "v": 10.337909186906021,
         "l": "Quality +10.3 (GFR 91.6-87.2 vs tier1 baseline 171.0 (Serie A (Italy)))"
       },
       "_sk": {
@@ -626,7 +809,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 10.332805071315384,
+      "_score": 10.337909186906021,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "ita.1",
@@ -690,8 +873,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -1.8919814446654282,
-        "l": "Quality -1.9 (GFR 84.5-86.6 vs tier1 baseline 172.2 (LaLiga (Spain)))"
+        "v": -2.622838555041966,
+        "l": "Quality -2.6 (GFR 84.1-86.6 vs tier1 baseline 172.2 (LaLiga (Spain)))"
       },
       "_sk": {
         "v": 0,
@@ -705,14 +888,14 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.8919814446654282,
+      "_score": -2.622838555041966,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "esp.1",
       "lgR": 86.12,
       "_rk": [
-        115,
-        67
+        126,
+        68
       ]
     },
     {
@@ -749,8 +932,8 @@
       "espn": "eng.2",
       "lgR": 81.13,
       "_rk": [
-        171,
-        252
+        168,
+        253
       ]
     },
     {
@@ -766,7 +949,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 0.12591316742890415,
+        "v": 0.1225704780248723,
         "l": "Quality +0.1 (GFR 74.5-89.2 vs tier1 baseline 163.5 (Liga Portugal (Portugal)))"
       },
       "_sk": {
@@ -781,13 +964,13 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.12591316742890415,
+      "_score": 0.1225704780248723,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "por.1",
       "lgR": 81.77,
       "_rk": [
-        855,
+        857,
         38
       ]
     },
@@ -1592,8 +1775,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 5.865150284321693,
-        "l": "Quality +5.9 (Philadelphia 76ers 2.300 vs Atlanta Hawks 2.500)"
+        "v": 5.987261146496815,
+        "l": "Quality +6.0 (Philadelphia 76ers 2.400 vs Atlanta Hawks 2.300)"
       },
       "_sk": {
         "v": 0,
@@ -1607,10 +1790,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 5.865150284321693,
+      "_score": 5.987261146496815,
       "_rk": [
-        11,
-        10
+        10,
+        11
       ]
     },
     {
@@ -1657,8 +1840,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -6.4731522076552475,
-        "l": "Quality -6.5 (San Jose Sharks -12.504 vs New York Islanders 3.248)"
+        "v": -6.637078053455436,
+        "l": "Quality -6.6 (San Jose Sharks -12.612 vs New York Islanders 3.139)"
       },
       "_sk": {
         "v": 0,
@@ -1672,7 +1855,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -6.4731522076552475,
+      "_score": -6.637078053455436,
       "_rk": [
         31,
         13
@@ -2494,6 +2677,38 @@
       "_score": 0
     },
     {
+      "id": 20718965,
+      "lgId": 2025,
+      "lgSlug": "ncaa-soccer",
+      "time": "19:00",
+      "name": "South Carolina @ SMU",
+      "sport": "Soccer",
+      "league": "College Soccer",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "college/youth soccer \u2014 not scored"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0,
+      "cat": "unclassified"
+    },
+    {
       "id": 27296046,
       "lgId": 2890,
       "lgSlug": "ncaa-college-volleyball-women",
@@ -2587,6 +2802,76 @@
       "_score": 0
     },
     {
+      "id": 74901933,
+      "lgId": 3291,
+      "lgSlug": "usl-super-league",
+      "time": "19:00",
+      "name": "Lexington SC @ Carolina Ascent",
+      "sport": "Soccer",
+      "league": "USL Super League",
+      "ch": [
+        "Peacock"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 20.0,
+        "l": "Quality +20.0 (GFR 66.3-68.3 vs tier1 baseline 125.5 (USL Super League (USA)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 20.0,
+      "cat": "club_league",
+      "area": "womens_club_league",
+      "espn": "usa.w.usl.1",
+      "lgR": 62.73,
+      "_rk": [
+        223,
+        192
+      ]
+    },
+    {
+      "id": 78340646,
+      "lgId": 2025,
+      "lgSlug": "ncaa-soccer",
+      "time": "19:00",
+      "name": "Oregon State @ Indiana",
+      "sport": "Soccer",
+      "league": "College Soccer",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "college/youth soccer \u2014 not scored"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0,
+      "cat": "unclassified"
+    },
+    {
       "id": 26482033,
       "lgId": 2890,
       "lgSlug": "ncaa-college-volleyball-women",
@@ -2661,8 +2946,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -5.866243690439234,
-        "l": "Quality -5.9 (Chicago Blackhawks -7.780 vs St. Louis Blues -0.584)"
+        "v": -5.404238100308807,
+        "l": "Quality -5.4 (Chicago Blackhawks -6.972 vs St. Louis Blues -0.692)"
       },
       "_sk": {
         "v": 0,
@@ -2676,10 +2961,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -5.866243690439234,
+      "_score": -5.404238100308807,
       "_rk": [
-        30,
-        19
+        29,
+        20
       ]
     },
     {
@@ -3127,8 +3412,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -12.25375171692344,
-        "l": "Quality -12.3 (Buffalo Sabres -1.119 vs Vancouver Canucks -16.633)"
+        "v": -12.241763390480248,
+        "l": "Quality -12.2 (Buffalo Sabres -1.228 vs Vancouver Canucks -16.469)"
       },
       "_sk": {
         "v": 0,
@@ -3142,9 +3427,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -12.25375171692344,
+      "_score": -12.241763390480248,
       "_rk": [
-        21,
+        22,
         32
       ]
     },
@@ -3217,36 +3502,6 @@
       "_score": 0
     },
     {
-      "id": 55482860,
-      "lgId": 3587,
-      "lgSlug": "artistic-gymnastics-world-championships",
-      "time": "21:00",
-      "name": "Artistic Gymnastics World Championships",
-      "sport": "Gymnastics",
-      "league": "Artistic Gymnastics World Championships",
-      "ch": [
-        "Peacock"
-      ],
-      "dur": 120,
-      "_st": {
-        "v": 0,
-        "l": "Artistic Gymnastics World Championships not yet approved for baseline scoring \u2014 flat mod"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": 0
-    },
-    {
       "id": 45491473,
       "lgId": 2890,
       "lgSlug": "ncaa-college-volleyball-women",
@@ -3278,20 +3533,20 @@
       "_score": 0
     },
     {
-      "id": 40262390,
-      "lgId": 958,
-      "lgSlug": "nba",
-      "time": "21:30",
-      "name": "San Antonio Spurs @ Dallas Mavericks",
-      "sport": "Basketball",
-      "league": "NBA",
+      "id": 84568851,
+      "lgId": 3063,
+      "lgSlug": "world-championship",
+      "time": "21:00",
+      "name": "World Aquatics Championships",
+      "sport": "Swimming",
+      "league": "World Aquatics Championships",
       "ch": [
-        "Prime Video (US)"
+        "Peacock"
       ],
-      "dur": 150,
+      "dur": 120,
       "_st": {
-        "v": 11.835905767668564,
-        "l": "Quality +11.8 (San Antonio Spurs 9.600 vs Dallas Mavericks 0.100)"
+        "v": 0,
+        "l": "World Aquatics Championships not yet approved for baseline scoring \u2014 flat mod"
       },
       "_sk": {
         "v": 0,
@@ -3305,10 +3560,40 @@
         "v": 0,
         "l": ""
       },
-      "_score": 11.835905767668564,
+      "_score": 0
+    },
+    {
+      "id": 40262390,
+      "lgId": 958,
+      "lgSlug": "nba",
+      "time": "21:30",
+      "name": "San Antonio Spurs @ Dallas Mavericks",
+      "sport": "Basketball",
+      "league": "NBA",
+      "ch": [
+        "Prime Video (US)"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 10.955414012738853,
+        "l": "Quality +11.0 (San Antonio Spurs 9.200 vs Dallas Mavericks -0.600)"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 10.955414012738853,
       "_rk": [
         1,
-        17
+        19
       ]
     },
     {
@@ -3325,8 +3610,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -8.440842153606711,
-        "l": "Quality -8.4 (Seattle Kraken -5.380 vs Anaheim Ducks -6.768)"
+        "v": -8.607304866361408,
+        "l": "Quality -8.6 (Seattle Kraken -5.488 vs Anaheim Ducks -6.876)"
       },
       "_sk": {
         "v": 0,
@@ -3340,9 +3625,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -8.440842153606711,
+      "_score": -8.607304866361408,
       "_rk": [
-        24,
+        25,
         28
       ]
     },
@@ -3404,6 +3689,16 @@
       "detail": "starts 03:00 AM \u2014 before the 5am day boundary"
     },
     {
+      "name": "Skeleton World Cup",
+      "league": "Skeleton",
+      "sport": "Wintersports",
+      "time": "03:00",
+      "date": "2026-12-04",
+      "channel": "CBC Gem",
+      "reason": "cutoff",
+      "detail": "starts 03:00 AM \u2014 before the 5am day boundary"
+    },
+    {
       "name": "Adelaide - Brisbane",
       "league": "Australian Baseball League",
       "sport": "Baseball",
@@ -3444,6 +3739,16 @@
       "detail": "practice/qualifying session \u2014 Qualifying"
     },
     {
+      "name": "Skeleton World Cup",
+      "league": "Skeleton",
+      "sport": "Wintersports",
+      "time": "07:00",
+      "date": "2026-12-04",
+      "channel": "CBC Gem",
+      "reason": "channel",
+      "detail": "airs on CBC Gem \u2014 none in channels.txt"
+    },
+    {
       "name": "Riyadh Season Horse Racing",
       "league": "Horse Racing",
       "sport": "Equestrian",
@@ -3464,6 +3769,16 @@
       "detail": "practice/qualifying session \u2014 Second Practice"
     },
     {
+      "name": "Germany U19 @ Netherlands U19",
+      "league": "Women's U19 Euro Championship",
+      "sport": "Soccer",
+      "time": "11:00",
+      "date": "2026-12-04",
+      "channel": "DAZN US, DAZN Canada",
+      "reason": "channel",
+      "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
+    },
+    {
       "name": "Grand Slam of Curling",
       "league": "Curling",
       "sport": "Wintersports",
@@ -3482,6 +3797,16 @@
       "channel": "FOX Sports 2, FOX One, FOX Sports Racing",
       "reason": "marquee",
       "detail": "Horse Racing is marquee-only and this matchup isn't on the marquee list"
+    },
+    {
+      "name": "Adam Azim - Gabriel Valenzuela",
+      "league": "Boxing",
+      "sport": "Fighting",
+      "time": "12:00",
+      "date": "2026-12-04",
+      "channel": "DAZN US, DAZN Canada",
+      "reason": "channel",
+      "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
     },
     {
       "name": "Manchester Basketball @ Caledonia Gladiators",
@@ -5104,7 +5429,9 @@
       "worst": 53.4,
       "anchored": true,
       "span": 32.34,
-      "seen": []
+      "seen": [
+        "USL Super League (USA)"
+      ]
     },
     "mens_club_competition": {
       "leagues": {
@@ -5115,18 +5442,18 @@
         "Concacaf Central American Cup": 55.88,
         "Concacaf Champions Cup": 71.72,
         "Leagues Cup": 80.72,
-        "Conmebol Libertadores": 79.98,
-        "Conmebol Sudamericana": 79.51,
+        "Conmebol Libertadores": 80.01,
+        "Conmebol Sudamericana": 79.53,
         "English Fa Cup": 63.59,
         "Carabao Cup": 78.27,
-        "Copa De La Reina": 62.02,
+        "Copa De La Reina": 62.01,
         "Copa Del Rey": 51.85,
-        "Club World Cup": 85.41,
+        "Club World Cup": 85.4,
         "German Cup": 64.03,
-        "Coppa Italia": 70.21,
-        "Uefa Champions League": 89.45,
-        "Uefa Europa League": 83.28,
-        "Uefa Conference League": 76.5,
+        "Coppa Italia": 70.22,
+        "Uefa Champions League": 89.43,
+        "Uefa Europa League": 83.29,
+        "Uefa Conference League": 76.53,
         "U.S. Open Cup": 54.2,
         "Usl Cup": 57.39
       },
@@ -5217,17 +5544,17 @@
         }
       },
       "label": "Men's club competitions",
-      "top": 89.45,
+      "top": 89.43,
       "worst": 43.0,
       "anchored": true,
-      "span": 46.45,
+      "span": 46.43,
       "seen": [
         "Coppa Italia"
       ]
     },
     "mens_oneoff": {
       "leagues": {
-        "Campeones Cup": 83.38,
+        "Campeones Cup": 83.25,
         "Community Shield": 95.23,
         "Trophee Des Champions": 90.72,
         "Uefa Super Cup": 93.57
@@ -5252,9 +5579,9 @@
       },
       "label": "Men's one-off finals",
       "top": 95.23,
-      "worst": 83.38,
+      "worst": 83.25,
       "anchored": true,
-      "span": 11.85,
+      "span": 11.98,
       "seen": []
     },
     "womens_club_competition": {
@@ -5305,6 +5632,18 @@
       "country": "USA",
       "confederation": "CONCACAF"
     },
+    "usl-super-league": {
+      "rating": 62.73,
+      "area": "womens_club_league",
+      "rosterMatched": 8,
+      "rosterTotal": 8,
+      "rosterCode": "usa.w.usl.1",
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
+      "gfrLeague": "USL Super League",
+      "country": "USA",
+      "confederation": "CONCACAF"
+    },
     "la-liga": {
       "rating": 86.12,
       "area": "mens_club_league",
@@ -5313,8 +5652,8 @@
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
-      "fixturesResolved": 4,
-      "fixturesSeen": 4,
+      "fixturesResolved": 3,
+      "fixturesSeen": 3,
       "rosterCode": "esp.1"
     },
     "bundesliga": {
@@ -5388,8 +5727,8 @@
       "gfrLeague": "Ekstraklasa",
       "country": "Poland",
       "confederation": "UEFA",
-      "fixturesResolved": 3,
-      "fixturesSeen": 3
+      "fixturesResolved": 2,
+      "fixturesSeen": 2
     },
     "scottish-championship": {
       "rating": 66.68,
@@ -5450,8 +5789,8 @@
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
       "rosterCode": "ita.1"
     },
     "primera-division": {
@@ -5505,8 +5844,8 @@
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18,
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
       "rosterCode": "por.1"
     },
     "pro-league": {
@@ -5529,8 +5868,8 @@
       "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
       "rosterCode": "tur.1"
     },
     "ligue-2": {
@@ -5559,15 +5898,6 @@
       "confederation": "UEFA",
       "rosterMatched": 22,
       "rosterTotal": 24
-    },
-    "usl-super-league": {
-      "rating": 62.73,
-      "area": "womens_club_league",
-      "gfrLeague": "USL Super League",
-      "country": "USA",
-      "confederation": "CONCACAF",
-      "rosterMatched": 8,
-      "rosterTotal": 8
     },
     "laliga2": {
       "rating": 78.59,
@@ -5624,7 +5954,7 @@
       "rosterTotal": 17
     },
     "campe-n-de-campeones": {
-      "rating": 84.19,
+      "rating": 84.08,
       "area": "mens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 2,
@@ -5645,21 +5975,21 @@
       "rosterTotal": 45
     },
     "uefa-champions-league": {
-      "rating": 89.45,
+      "rating": 89.43,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 36,
       "rosterTotal": 36
     },
     "copa-sudamericana": {
-      "rating": 79.51,
+      "rating": 79.53,
       "area": "mens_club_competition",
       "confederation": "CONMEBOL",
       "rosterMatched": 55,
       "rosterTotal": 56
     },
     "uefa-conference-league": {
-      "rating": 76.5,
+      "rating": 76.53,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 31,
@@ -5690,7 +6020,7 @@
       "rosterCode": "concacaf.central.american.cup"
     },
     "uefa-europa-league": {
-      "rating": 83.28,
+      "rating": 83.29,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 35,
@@ -5711,7 +6041,7 @@
       "rosterTotal": 2
     },
     "copa-libertadores": {
-      "rating": 79.98,
+      "rating": 80.01,
       "area": "mens_club_competition",
       "confederation": "CONMEBOL",
       "rosterMatched": 42,
@@ -5746,7 +6076,7 @@
       "rosterTotal": 2
     },
     "coppa-italia": {
-      "rating": 70.21,
+      "rating": 70.22,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 34,
@@ -5777,7 +6107,7 @@
       "rosterTotal": 80
     },
     "campeones-cup": {
-      "rating": 83.38,
+      "rating": 83.25,
       "area": "mens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 2,
@@ -5862,8 +6192,8 @@
       "rosterMatched": 40,
       "rosterTotal": 122,
       "rosterCode": "esp.copa_del_rey",
-      "fixturesResolved": 0,
-      "fixturesSeen": 11,
+      "fixturesResolved": 1,
+      "fixturesSeen": 16,
       "confederation": "UEFA"
     },
     "fa-cup": {
@@ -5905,10 +6235,10 @@
       "rosterTotal": 10,
       "rosterCode": "concacaf.womens.championship",
       "fixturesResolved": 0,
-      "fixturesSeen": 3
+      "fixturesSeen": 4
     },
     "copa-de-la-reina": {
-      "rating": 62.02,
+      "rating": 62.01,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 22,
@@ -5945,6 +6275,11 @@
       "rosterMatched": 9,
       "rosterTotal": 61,
       "rosterCode": "caf.champions",
+      "fixturesResolved": 1,
+      "fixturesSeen": 1
+    },
+    "knvb-beker": {
+      "area": "mens_club_competition",
       "fixturesResolved": 1,
       "fixturesSeen": 1
     }
