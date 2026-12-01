@@ -842,7 +842,8 @@
       "sport": "Soccer",
       "league": "Premier League",
       "ch": [
-        "Peacock"
+        "Peacock",
+        "NBC Sports Network Extra"
       ],
       "dur": 120,
       "_st": {
@@ -1133,7 +1134,8 @@
       "sport": "Soccer",
       "league": "Premier League",
       "ch": [
-        "Peacock"
+        "Peacock",
+        "NBC Sports Network Extra"
       ],
       "dur": 120,
       "_st": {
@@ -1172,7 +1174,8 @@
       "league": "Premier League",
       "ch": [
         "Peacock",
-        "NBC Sports Network"
+        "NBC Sports Network",
+        "NBC Sports Network Extra"
       ],
       "dur": 120,
       "_st": {
@@ -5602,7 +5605,7 @@
       "sport": "Basketball",
       "time": "03:30",
       "date": "2026-12-02",
-      "channel": "NBA TV",
+      "channel": "Sling TV, NBA TV",
       "reason": "cutoff",
       "detail": "starts 03:30 AM \u2014 before the 5am day boundary"
     },
@@ -6230,7 +6233,34 @@
   "areas": {
     "mens_club_league": {
       "leagues": {
-        "Serie A (Italy)": 85.5,
+        "Veikkausliiga (Finland)": 72.74,
+        "Primera B (Colombia)": 72.6,
+        "Primera B (Chile)": 73.75,
+        "Premier League (Bosnia-Herzegovina)": 72.57,
+        "Premier League (Egypt)": 75.95,
+        "Premier League (Russia)": 78.8,
+        "Premier League (Ukraine)": 74.62,
+        "Premier League (Azerbaijan)": 75.38,
+        "Premier League (England)": 90.95,
+        "Premier League (Canada)": 68.12,
+        "A-League (Australia)": 72.52,
+        "Liga Pro Serie B (Ecuador)": 72.48,
+        "Serie B (Brazil)": 72.44,
+        "Serie B (Italy)": 76.02,
+        "Prva Liga (Slovenia)": 74.42,
+        "Prva Liga (Serbia)": 64.97,
+        "Super Liga (Serbia)": 74.22,
+        "Liga Nacional (Honduras)": 73.61,
+        "LaLiga (Spain)": 86.12,
+        "Eredivisie (Netherlands)": 80.48,
+        "Eliteserien (Norway)": 80.43,
+        "MLS (USA)": 80.06,
+        "Premiership (Scotland)": 76.68,
+        "League One (England)": 75.35,
+        "League One (Scotland)": 59.74,
+        "Bundesliga (Germany)": 86.31,
+        "Bundesliga (Austria)": 78.82,
+        "Serie A (Italy)": 85.49,
         "Serie A (Brazil)": 84.02,
         "Serie A (Ecuador)": 79.62,
         "Ligue 1 (France)": 84.97,
@@ -6238,85 +6268,54 @@
         "Ligue 1 (Algeria)": 75.3,
         "Liga MX (Mexico)": 80.02,
         "Primera A (Colombia)": 79.85,
-        "Qatar Stars League (Qatar)": 71.91,
-        "Challenge League (Switzerland)": 71.73,
-        "First League (Russia)": 70.68,
-        "2. Bundesliga (Germany)": 78.81,
-        "LaLiga 2 (Spain)": 78.59,
-        "HNL (Croatia)": 78.55,
-        "Pro League (Saudi Arabia)": 76.46,
-        "Pro League (Belgium)": 82.82,
-        "Pro League (UAE)": 73.15,
-        "Ligue 2 (France)": 76.36,
-        "Primera Division (Peru)": 76.2,
-        "Primera Division (Costa Rica)": 75.47,
-        "Primera Division (Venezuela)": 75.46,
-        "Primera Division (Uruguay)": 78.12,
-        "Primera Division (Chile)": 78.69,
-        "Primera Division (Bolivia)": 75.56,
-        "Botola Pro (Morocco)": 76.18,
-        "Serie B (Italy)": 76.02,
-        "Serie B (Brazil)": 72.44,
-        "Premier League (Egypt)": 75.95,
-        "Premier League (Ukraine)": 74.62,
-        "Premier League (Bosnia-Herzegovina)": 72.57,
-        "Premier League (Russia)": 78.8,
-        "Premier League (Azerbaijan)": 75.38,
-        "Premier League (England)": 90.95,
-        "Premier League (Canada)": 68.12,
-        "Ligat HaAl (Israel)": 75.92,
-        "League One (England)": 75.35,
-        "League One (Scotland)": 59.74,
-        "1. Liga (Slovakia)": 74.46,
-        "1. Liga (Czechia)": 79.74,
-        "1. Liga (Latvia)": 52.71,
-        "Prva Liga (Slovenia)": 74.42,
-        "Prva Liga (Serbia)": 64.97,
-        "A-League (Australia)": 72.52,
-        "Superliga (Denmark)": 78.95,
+        "Superliga (Denmark)": 78.96,
         "SuperLiga (Romania)": 75.69,
-        "Super Liga (Serbia)": 74.22,
-        "Super League 1 (Greece)": 78.17,
-        "1. Division (Cyprus)": 77.77,
+        "Pro League (Belgium)": 82.82,
+        "Pro League (Saudi Arabia)": 76.46,
+        "Pro League (UAE)": 73.15,
         "Liga Portugal (Portugal)": 81.77,
         "Liga Profesional (Argentina)": 81.63,
         "Championship (England)": 81.13,
         "Championship (Scotland)": 66.68,
         "Ekstraklasa (Poland)": 79.77,
-        "Super Lig (Turkiye)": 79.46,
+        "1. Liga (Czechia)": 79.74,
+        "1. Liga (Slovakia)": 74.46,
+        "1. Liga (Latvia)": 52.71,
+        "Super Lig (Turkiye)": 79.47,
         "Super League (Switzerland)": 78.98,
         "Super League (India)": 64.55,
         "Division Profesional (Paraguay)": 78.52,
         "J. League (Japan)": 77.38,
         "Allsvenskan (Sweden)": 77.18,
         "NB I (Hungary)": 76.94,
+        "Primera Division (Chile)": 78.69,
+        "Primera Division (Bolivia)": 75.56,
+        "Primera Division (Uruguay)": 78.12,
+        "Primera Division (Peru)": 76.2,
+        "Primera Division (Costa Rica)": 75.47,
+        "Primera Division (Venezuela)": 75.46,
+        "Ligat HaAl (Israel)": 75.92,
         "K League 1 (South Korea)": 75.84,
-        "Primera B (Chile)": 73.75,
-        "Primera B (Colombia)": 72.6,
-        "PSL (South Africa)": 73.47,
-        "Bundesliga (Germany)": 86.31,
-        "Bundesliga (Austria)": 78.82,
-        "LaLiga (Spain)": 86.12,
-        "Eredivisie (Netherlands)": 80.48,
-        "Eliteserien (Norway)": 80.43,
-        "MLS (USA)": 80.06,
-        "Premiership (Scotland)": 76.68,
-        "Liga Nacional (Honduras)": 73.61,
         "Challenger Pro League (Belgium)": 71.71,
-        "Erovnuli Liga (Georgia)": 70.92,
+        "Erovnuli Liga (Georgia)": 70.93,
+        "First League (Russia)": 70.68,
         "League Two (England)": 70.18,
         "Division Intermedia (Paraguay)": 70.04,
         "Segunda Divisi\u00f3n (Peru)": 68.9,
         "Segunda Divisi\u00f3n (Venezuela)": 67.03,
         "Segunda Divisi\u00f3n (Uruguay)": 68.53,
-        "Division 1 (Saudi Arabia)": 65.93,
-        "Division 1 (UAE)": 58.89,
-        "1st League - RS (Bosnia-Herzegovina)": 59.27,
         "2. Liga (Austria)": 68.71,
         "USL Championship (USA)": 68.58,
-        "Persian Gulf Pro League (Iran)": 73.4,
-        "Veikkausliiga (Finland)": 72.74,
-        "Liga Pro Serie B (Ecuador)": 72.48,
+        "2. Bundesliga (Germany)": 78.81,
+        "LaLiga 2 (Spain)": 78.59,
+        "HNL (Croatia)": 78.55,
+        "Super League 1 (Greece)": 78.17,
+        "1. Division (Cyprus)": 77.77,
+        "Ligue 2 (France)": 76.36,
+        "Botola Pro (Morocco)": 76.18,
+        "Challenge League (Switzerland)": 71.73,
+        "Division 1 (Saudi Arabia)": 65.93,
+        "Division 1 (UAE)": 58.89,
         "Liga II (Romania)": 65.87,
         "Persha Liga (Ukraine)": 61.53,
         "1st League - FBiH (Bosnia-Herzegovina)": 60.54,
@@ -6324,8 +6323,12 @@
         "Ykk\u00f6sliiga (Finland)": 62.93,
         "National League (England)": 62.63,
         "2. SNL (Slovenia)": 62.47,
+        "1st League - RS (Bosnia-Herzegovina)": 59.27,
+        "Persian Gulf Pro League (Iran)": 73.4,
         "First Professional League (Bulgaria)": 74.86,
         "Liga Portugal 2 (Portugal)": 74.54,
+        "PSL (South Africa)": 73.47,
+        "Qatar Stars League (Qatar)": 71.91,
         "Second Division (Qatar)": 64.49,
         "2. Division (Cyprus)": 64.01,
         "First Amateur Division (Belgium)": 63.96,
@@ -6338,6 +6341,114 @@
         "Liga Leumit (Israel)": 68.16
       },
       "origin": {
+        "Veikkausliiga (Finland)": {
+          "country": "Finland",
+          "confederation": "UEFA"
+        },
+        "Primera B (Colombia)": {
+          "country": "Colombia",
+          "confederation": ""
+        },
+        "Primera B (Chile)": {
+          "country": "Chile",
+          "confederation": ""
+        },
+        "Premier League (Bosnia-Herzegovina)": {
+          "country": "Bosnia-Herzegovina",
+          "confederation": "UEFA"
+        },
+        "Premier League (Egypt)": {
+          "country": "Egypt",
+          "confederation": "CAF"
+        },
+        "Premier League (Russia)": {
+          "country": "Russia",
+          "confederation": "UEFA"
+        },
+        "Premier League (Ukraine)": {
+          "country": "Ukraine",
+          "confederation": "UEFA"
+        },
+        "Premier League (Azerbaijan)": {
+          "country": "Azerbaijan",
+          "confederation": "UEFA"
+        },
+        "Premier League (England)": {
+          "country": "England",
+          "confederation": "UEFA"
+        },
+        "Premier League (Canada)": {
+          "country": "Canada",
+          "confederation": "CONCACAF"
+        },
+        "A-League (Australia)": {
+          "country": "Australia",
+          "confederation": "AFC"
+        },
+        "Liga Pro Serie B (Ecuador)": {
+          "country": "Ecuador",
+          "confederation": ""
+        },
+        "Serie B (Brazil)": {
+          "country": "Brazil",
+          "confederation": "CONMEBOL"
+        },
+        "Serie B (Italy)": {
+          "country": "Italy",
+          "confederation": "UEFA"
+        },
+        "Prva Liga (Slovenia)": {
+          "country": "Slovenia",
+          "confederation": "UEFA"
+        },
+        "Prva Liga (Serbia)": {
+          "country": "Serbia",
+          "confederation": ""
+        },
+        "Super Liga (Serbia)": {
+          "country": "Serbia",
+          "confederation": "UEFA"
+        },
+        "Liga Nacional (Honduras)": {
+          "country": "Honduras",
+          "confederation": "CONCACAF"
+        },
+        "LaLiga (Spain)": {
+          "country": "Spain",
+          "confederation": "UEFA"
+        },
+        "Eredivisie (Netherlands)": {
+          "country": "Netherlands",
+          "confederation": "UEFA"
+        },
+        "Eliteserien (Norway)": {
+          "country": "Norway",
+          "confederation": "UEFA"
+        },
+        "MLS (USA)": {
+          "country": "USA",
+          "confederation": "CONCACAF"
+        },
+        "Premiership (Scotland)": {
+          "country": "Scotland",
+          "confederation": "UEFA"
+        },
+        "League One (England)": {
+          "country": "England",
+          "confederation": "UEFA"
+        },
+        "League One (Scotland)": {
+          "country": "Scotland",
+          "confederation": ""
+        },
+        "Bundesliga (Germany)": {
+          "country": "Germany",
+          "confederation": "UEFA"
+        },
+        "Bundesliga (Austria)": {
+          "country": "Austria",
+          "confederation": "UEFA"
+        },
         "Serie A (Italy)": {
           "country": "Italy",
           "confederation": "UEFA"
@@ -6370,146 +6481,6 @@
           "country": "Colombia",
           "confederation": "CONMEBOL"
         },
-        "Qatar Stars League (Qatar)": {
-          "country": "Qatar",
-          "confederation": "AFC"
-        },
-        "Challenge League (Switzerland)": {
-          "country": "Switzerland",
-          "confederation": ""
-        },
-        "First League (Russia)": {
-          "country": "Russia",
-          "confederation": ""
-        },
-        "2. Bundesliga (Germany)": {
-          "country": "Germany",
-          "confederation": "UEFA"
-        },
-        "LaLiga 2 (Spain)": {
-          "country": "Spain",
-          "confederation": "UEFA"
-        },
-        "HNL (Croatia)": {
-          "country": "Croatia",
-          "confederation": "UEFA"
-        },
-        "Pro League (Saudi Arabia)": {
-          "country": "Saudi Arabia",
-          "confederation": "AFC"
-        },
-        "Pro League (Belgium)": {
-          "country": "Belgium",
-          "confederation": "UEFA"
-        },
-        "Pro League (UAE)": {
-          "country": "UAE",
-          "confederation": "AFC"
-        },
-        "Ligue 2 (France)": {
-          "country": "France",
-          "confederation": "UEFA"
-        },
-        "Primera Division (Peru)": {
-          "country": "Peru",
-          "confederation": "CONMEBOL"
-        },
-        "Primera Division (Costa Rica)": {
-          "country": "Costa Rica",
-          "confederation": "CONCACAF"
-        },
-        "Primera Division (Venezuela)": {
-          "country": "Venezuela",
-          "confederation": "CONMEBOL"
-        },
-        "Primera Division (Uruguay)": {
-          "country": "Uruguay",
-          "confederation": "CONMEBOL"
-        },
-        "Primera Division (Chile)": {
-          "country": "Chile",
-          "confederation": "CONMEBOL"
-        },
-        "Primera Division (Bolivia)": {
-          "country": "Bolivia",
-          "confederation": "CONMEBOL"
-        },
-        "Botola Pro (Morocco)": {
-          "country": "Morocco",
-          "confederation": "CAF"
-        },
-        "Serie B (Italy)": {
-          "country": "Italy",
-          "confederation": "UEFA"
-        },
-        "Serie B (Brazil)": {
-          "country": "Brazil",
-          "confederation": "CONMEBOL"
-        },
-        "Premier League (Egypt)": {
-          "country": "Egypt",
-          "confederation": "CAF"
-        },
-        "Premier League (Ukraine)": {
-          "country": "Ukraine",
-          "confederation": "UEFA"
-        },
-        "Premier League (Bosnia-Herzegovina)": {
-          "country": "Bosnia-Herzegovina",
-          "confederation": "UEFA"
-        },
-        "Premier League (Russia)": {
-          "country": "Russia",
-          "confederation": "UEFA"
-        },
-        "Premier League (Azerbaijan)": {
-          "country": "Azerbaijan",
-          "confederation": "UEFA"
-        },
-        "Premier League (England)": {
-          "country": "England",
-          "confederation": "UEFA"
-        },
-        "Premier League (Canada)": {
-          "country": "Canada",
-          "confederation": "CONCACAF"
-        },
-        "Ligat HaAl (Israel)": {
-          "country": "Israel",
-          "confederation": "UEFA"
-        },
-        "League One (England)": {
-          "country": "England",
-          "confederation": "UEFA"
-        },
-        "League One (Scotland)": {
-          "country": "Scotland",
-          "confederation": ""
-        },
-        "1. Liga (Slovakia)": {
-          "country": "Slovakia",
-          "confederation": "UEFA"
-        },
-        "1. Liga (Czechia)": {
-          "country": "Czechia",
-          "confederation": "UEFA"
-        },
-        "1. Liga (Latvia)": {
-          "country": "Latvia",
-          "confederation": ""
-        },
-        "Prva Liga (Slovenia)": {
-          "country": "Slovenia",
-          "confederation": "UEFA"
-        },
-        "Prva Liga (Serbia)": {
-          "country": "Serbia",
-          "confederation": ""
-        },
-        "A-League (Australia)": {
-          "country": "Australia",
-          "confederation": "AFC"
-        },
         "Superliga (Denmark)": {
           "country": "Denmark",
           "confederation": "UEFA"
@@ -6518,17 +6489,17 @@
           "country": "Romania",
           "confederation": "UEFA"
         },
-        "Super Liga (Serbia)": {
-          "country": "Serbia",
+        "Pro League (Belgium)": {
+          "country": "Belgium",
           "confederation": "UEFA"
         },
-        "Super League 1 (Greece)": {
-          "country": "Greece",
-          "confederation": "UEFA"
+        "Pro League (Saudi Arabia)": {
+          "country": "Saudi Arabia",
+          "confederation": "AFC"
         },
-        "1. Division (Cyprus)": {
-          "country": "Cyprus",
-          "confederation": "UEFA"
+        "Pro League (UAE)": {
+          "country": "UAE",
+          "confederation": "AFC"
         },
         "Liga Portugal (Portugal)": {
           "country": "Portugal",
@@ -6549,6 +6520,18 @@
         "Ekstraklasa (Poland)": {
           "country": "Poland",
           "confederation": "UEFA"
+        },
+        "1. Liga (Czechia)": {
+          "country": "Czechia",
+          "confederation": "UEFA"
+        },
+        "1. Liga (Slovakia)": {
+          "country": "Slovakia",
+          "confederation": "UEFA"
+        },
+        "1. Liga (Latvia)": {
+          "country": "Latvia",
+          "confederation": ""
         },
         "Super Lig (Turkiye)": {
           "country": "Turkiye",
@@ -6578,53 +6561,37 @@
           "country": "Hungary",
           "confederation": "UEFA"
         },
+        "Primera Division (Chile)": {
+          "country": "Chile",
+          "confederation": "CONMEBOL"
+        },
+        "Primera Division (Bolivia)": {
+          "country": "Bolivia",
+          "confederation": "CONMEBOL"
+        },
+        "Primera Division (Uruguay)": {
+          "country": "Uruguay",
+          "confederation": "CONMEBOL"
+        },
+        "Primera Division (Peru)": {
+          "country": "Peru",
+          "confederation": "CONMEBOL"
+        },
+        "Primera Division (Costa Rica)": {
+          "country": "Costa Rica",
+          "confederation": "CONCACAF"
+        },
+        "Primera Division (Venezuela)": {
+          "country": "Venezuela",
+          "confederation": "CONMEBOL"
+        },
+        "Ligat HaAl (Israel)": {
+          "country": "Israel",
+          "confederation": "UEFA"
+        },
         "K League 1 (South Korea)": {
           "country": "South Korea",
           "confederation": "AFC"
-        },
-        "Primera B (Chile)": {
-          "country": "Chile",
-          "confederation": ""
-        },
-        "Primera B (Colombia)": {
-          "country": "Colombia",
-          "confederation": ""
-        },
-        "PSL (South Africa)": {
-          "country": "South Africa",
-          "confederation": "CAF"
-        },
-        "Bundesliga (Germany)": {
-          "country": "Germany",
-          "confederation": "UEFA"
-        },
-        "Bundesliga (Austria)": {
-          "country": "Austria",
-          "confederation": "UEFA"
-        },
-        "LaLiga (Spain)": {
-          "country": "Spain",
-          "confederation": "UEFA"
-        },
-        "Eredivisie (Netherlands)": {
-          "country": "Netherlands",
-          "confederation": "UEFA"
-        },
-        "Eliteserien (Norway)": {
-          "country": "Norway",
-          "confederation": "UEFA"
-        },
-        "MLS (USA)": {
-          "country": "USA",
-          "confederation": "CONCACAF"
-        },
-        "Premiership (Scotland)": {
-          "country": "Scotland",
-          "confederation": "UEFA"
-        },
-        "Liga Nacional (Honduras)": {
-          "country": "Honduras",
-          "confederation": "CONCACAF"
         },
         "Challenger Pro League (Belgium)": {
           "country": "Belgium",
@@ -6633,6 +6600,10 @@
         "Erovnuli Liga (Georgia)": {
           "country": "Georgia",
           "confederation": "UEFA"
+        },
+        "First League (Russia)": {
+          "country": "Russia",
+          "confederation": ""
         },
         "League Two (England)": {
           "country": "England",
@@ -6654,18 +6625,6 @@
           "country": "Uruguay",
           "confederation": ""
         },
-        "Division 1 (Saudi Arabia)": {
-          "country": "Saudi Arabia",
-          "confederation": ""
-        },
-        "Division 1 (UAE)": {
-          "country": "UAE",
-          "confederation": ""
-        },
-        "1st League - RS (Bosnia-Herzegovina)": {
-          "country": "Bosnia-Herzegovina",
-          "confederation": ""
-        },
         "2. Liga (Austria)": {
           "country": "Austria",
           "confederation": ""
@@ -6674,16 +6633,44 @@
           "country": "USA",
           "confederation": "CONCACAF"
         },
-        "Persian Gulf Pro League (Iran)": {
-          "country": "Iran",
-          "confederation": "AFC"
-        },
-        "Veikkausliiga (Finland)": {
-          "country": "Finland",
+        "2. Bundesliga (Germany)": {
+          "country": "Germany",
           "confederation": "UEFA"
         },
-        "Liga Pro Serie B (Ecuador)": {
-          "country": "Ecuador",
+        "LaLiga 2 (Spain)": {
+          "country": "Spain",
+          "confederation": "UEFA"
+        },
+        "HNL (Croatia)": {
+          "country": "Croatia",
+          "confederation": "UEFA"
+        },
+        "Super League 1 (Greece)": {
+          "country": "Greece",
+          "confederation": "UEFA"
+        },
+        "1. Division (Cyprus)": {
+          "country": "Cyprus",
+          "confederation": "UEFA"
+        },
+        "Ligue 2 (France)": {
+          "country": "France",
+          "confederation": "UEFA"
+        },
+        "Botola Pro (Morocco)": {
+          "country": "Morocco",
+          "confederation": "CAF"
+        },
+        "Challenge League (Switzerland)": {
+          "country": "Switzerland",
+          "confederation": ""
+        },
+        "Division 1 (Saudi Arabia)": {
+          "country": "Saudi Arabia",
+          "confederation": ""
+        },
+        "Division 1 (UAE)": {
+          "country": "UAE",
           "confederation": ""
         },
         "Liga II (Romania)": {
@@ -6714,6 +6701,14 @@
           "country": "Slovenia",
           "confederation": ""
         },
+        "1st League - RS (Bosnia-Herzegovina)": {
+          "country": "Bosnia-Herzegovina",
+          "confederation": ""
+        },
+        "Persian Gulf Pro League (Iran)": {
+          "country": "Iran",
+          "confederation": "AFC"
+        },
         "First Professional League (Bulgaria)": {
           "country": "Bulgaria",
           "confederation": "UEFA"
@@ -6721,6 +6716,14 @@
         "Liga Portugal 2 (Portugal)": {
           "country": "Portugal",
           "confederation": "UEFA"
+        },
+        "PSL (South Africa)": {
+          "country": "South Africa",
+          "confederation": "CAF"
+        },
+        "Qatar Stars League (Qatar)": {
+          "country": "Qatar",
+          "confederation": "AFC"
         },
         "Second Division (Qatar)": {
           "country": "Qatar",
@@ -7144,10 +7147,7 @@
       "rosterTotal": 20,
       "rosterCode": "col.1",
       "fixturesResolved": 2,
-      "fixturesSeen": 2,
-      "gfrLeague": "Primera A",
-      "country": "Colombia",
-      "confederation": "CONMEBOL"
+      "fixturesSeen": 2
     },
     "mls": {
       "rating": 80.06,
@@ -7272,8 +7272,6 @@
     "premier-league": {
       "rating": 90.95,
       "area": "mens_club_league",
-      "gfrLeague": "Premier League",
-      "country": "England",
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
@@ -7282,19 +7280,15 @@
       "rosterCode": "eng.1"
     },
     "usl-champ": {
-      "rating": 68.58,
-      "area": "mens_club_league",
-      "gfrLeague": "USL Championship",
-      "country": "USA",
+      "rating": 67.37,
+      "area": "mens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 24,
       "rosterTotal": 25
     },
     "serie-a": {
-      "rating": 85.5,
-      "area": "mens_club_league",
-      "gfrLeague": "Serie A",
-      "country": "Italy",
+      "rating": 85.49,
+      "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20
@@ -7309,142 +7303,60 @@
       "rosterTotal": 30
     },
     "liga-mx": {
-      "rating": 80.02,
-      "area": "mens_club_league",
-      "gfrLeague": "Liga MX",
-      "country": "Mexico",
+      "rating": 80.22,
+      "area": "mens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
-    "super-league": {
-      "rating": 78.98,
-      "area": "mens_club_league",
-      "gfrLeague": "Super League",
-      "country": "Switzerland",
-      "confederation": "UEFA"
-    },
-    "liga-nacional": {
-      "rating": 73.61,
-      "area": "mens_club_league",
-      "gfrLeague": "Liga Nacional",
-      "country": "Honduras",
-      "confederation": "CONCACAF",
-      "rosterMatched": 10,
-      "rosterTotal": 12
-    },
     "liga-mx-femenil": {
-      "rating": 71.25,
-      "area": "womens_club_league",
-      "gfrLeague": "Liga MX Femenil",
-      "country": "Mexico",
+      "rating": 69.77,
+      "area": "womens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 17,
       "rosterTotal": 18
     },
     "liga-portugal": {
       "rating": 81.77,
-      "area": "mens_club_league",
-      "gfrLeague": "Liga Portugal",
-      "country": "Portugal",
+      "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 18,
-      "rosterTotal": 18
-    },
-    "pro-league": {
-      "rating": 82.82,
-      "area": "mens_club_league",
-      "gfrLeague": "Pro League",
-      "country": "Belgium",
-      "confederation": "UEFA",
-      "rosterMatched": 18,
-      "rosterTotal": 18
-    },
-    "s-per-lig": {
-      "rating": 79.46,
-      "area": "mens_club_league",
-      "gfrLeague": "Super Lig",
-      "country": "Turkiye",
-      "confederation": "UEFA",
-      "rosterMatched": 17,
       "rosterTotal": 18
     },
     "ligue-2": {
-      "rating": 76.36,
-      "area": "mens_club_league",
-      "gfrLeague": "Ligue 2",
-      "country": "France",
+      "rating": 76.58,
+      "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
-    "league-one": {
-      "rating": 75.35,
-      "area": "mens_club_league",
-      "gfrLeague": "League One",
-      "country": "England",
-      "confederation": "UEFA",
-      "rosterMatched": 24,
-      "rosterTotal": 24
-    },
-    "league-two": {
-      "rating": 70.18,
-      "area": "mens_club_league",
-      "gfrLeague": "League Two",
-      "country": "England",
-      "confederation": "UEFA",
-      "rosterMatched": 22,
-      "rosterTotal": 24
-    },
     "usl-super-league": {
-      "rating": 62.73,
-      "area": "womens_club_league",
-      "gfrLeague": "USL Super League",
-      "country": "USA",
+      "rating": 58.55,
+      "area": "mens_club_competition",
       "confederation": "CONCACAF",
-      "rosterMatched": 8,
+      "rosterMatched": 5,
       "rosterTotal": 8
     },
     "laliga2": {
-      "rating": 78.59,
-      "area": "mens_club_league",
-      "gfrLeague": "LaLiga 2",
-      "country": "Spain",
+      "rating": 77.38,
+      "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 21,
       "rosterTotal": 22
     },
     "ligue-1": {
       "rating": 84.97,
-      "area": "mens_club_league",
-      "gfrLeague": "Ligue 1",
-      "country": "France",
+      "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
-    "serie-b": {
-      "rating": 76.02,
-      "area": "mens_club_league",
-      "gfrLeague": "Serie B",
-      "country": "Italy",
-      "confederation": "UEFA",
-      "rosterMatched": 13,
-      "rosterTotal": 20
-    },
     "women-s-super-league": {
-      "rating": 63.85,
-      "area": "womens_club_league",
-      "gfrLeague": "Women's Super League",
-      "country": "Switzerland",
-      "confederation": "UEFA"
-    },
-    "serie-a-women": {
-      "rating": 75.86,
-      "area": "womens_club_league",
-      "gfrLeague": "Serie A Women",
-      "country": "Italy",
-      "confederation": "UEFA"
+      "rating": 84.53,
+      "area": "womens_club_competition",
+      "confederation": "UEFA",
+      "rosterMatched": 14,
+      "rosterTotal": 14
     },
     "usl-league-one": {
       "rating": 42.72,
@@ -7647,10 +7559,9 @@
       "rosterTotal": 10
     },
     "national-league": {
-      "rating": 62.63,
-      "area": "mens_club_league",
-      "gfrLeague": "National League",
-      "country": "England",
+      "rating": 62.62,
+      "area": "mens_club_competition",
+      "confederation": "UEFA",
       "rosterMatched": 24,
       "rosterTotal": 24
     },
@@ -7680,11 +7591,11 @@
       "rosterTotal": 12
     },
     "a-league-women": {
-      "rating": 67.93,
-      "area": "womens_club_league",
-      "gfrLeague": "A-League Women",
-      "country": "Australia",
-      "confederation": "AFC"
+      "rating": 72.52,
+      "area": "womens_club_competition",
+      "confederation": "AFC",
+      "rosterMatched": 12,
+      "rosterTotal": 12
     },
     "copa-del-rey": {
       "rating": 51.85,
