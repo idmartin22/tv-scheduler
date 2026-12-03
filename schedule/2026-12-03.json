@@ -316,37 +316,6 @@
       "_score": 0
     },
     {
-      "id": 68231504,
-      "lgId": 2019,
-      "lgSlug": "pga-tour-champions",
-      "time": "12:00",
-      "name": "World Champions Cup",
-      "sport": "Golf",
-      "league": "PGA Tour Champions",
-      "ch": [
-        "ESPN2",
-        "ESPN Unlimited"
-      ],
-      "dur": 240,
-      "_st": {
-        "v": 15,
-        "l": "Golf event +15"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": 15
-    },
-    {
       "id": 45917797,
       "lgId": 2890,
       "lgSlug": "ncaa-college-volleyball-women",
@@ -445,37 +414,6 @@
         "l": ""
       },
       "_score": 15
-    },
-    {
-      "id": 18885100,
-      "lgId": 2181,
-      "lgSlug": "alpine-world-cup",
-      "time": "13:00",
-      "name": "Downhill (Men)",
-      "sport": "Wintersports",
-      "league": "Alpine World Cup",
-      "ch": [
-        "Peacock",
-        "NBC Sports Network Extra"
-      ],
-      "dur": 120,
-      "_st": {
-        "v": 0,
-        "l": "Alpine World Cup not yet approved for baseline scoring \u2014 flat mod"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": 0
     },
     {
       "id": 83787880,
@@ -669,6 +607,37 @@
         1297,
         55
       ]
+    },
+    {
+      "id": 98691120,
+      "lgId": 2181,
+      "lgSlug": "alpine-world-cup",
+      "time": "15:00",
+      "name": "Downhill (Men)",
+      "sport": "Wintersports",
+      "league": "Alpine World Cup",
+      "ch": [
+        "Peacock",
+        "NBC Sports Network Extra"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "Alpine World Cup not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
     },
     {
       "id": 40517234,
@@ -4917,6 +4886,16 @@
       "channel": "Sling TV, FOX Sports 2, FOX One, FOX Sports Racing",
       "reason": "marquee",
       "detail": "Horse Racing is marquee-only and this matchup isn't on the marquee list"
+    },
+    {
+      "name": "World Champions Cup",
+      "league": "PGA Tour Champions",
+      "sport": "Golf",
+      "time": "12:00",
+      "date": "2026-12-03",
+      "channel": "TSN+",
+      "reason": "channel",
+      "detail": "airs on TSN+ \u2014 none in channels.txt"
     },
     {
       "name": "Extreme Fighting Championship",

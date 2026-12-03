@@ -165,9 +165,7 @@
       "sport": "Golf",
       "league": "PGA Tour Champions",
       "ch": [
-        "Golf Channel USA",
-        "ESPN Unlimited",
-        "ESPN Select"
+        "Golf Channel USA"
       ],
       "dur": 240,
       "_st": {
@@ -435,37 +433,6 @@
         164,
         26
       ]
-    },
-    {
-      "id": 68231504,
-      "lgId": 2019,
-      "lgSlug": "pga-tour-champions",
-      "time": "12:00",
-      "name": "World Champions Cup",
-      "sport": "Golf",
-      "league": "PGA Tour Champions",
-      "ch": [
-        "ESPN2",
-        "ESPN Unlimited"
-      ],
-      "dur": 240,
-      "_st": {
-        "v": 15,
-        "l": "Golf event +15"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": 15
     },
     {
       "id": 64377210,
@@ -4144,6 +4111,16 @@
       "detail": "Horse Racing is marquee-only and this matchup isn't on the marquee list"
     },
     {
+      "name": "World Champions Cup",
+      "league": "PGA Tour Champions",
+      "sport": "Golf",
+      "time": "12:00",
+      "date": "2026-12-04",
+      "channel": "TSN+",
+      "reason": "channel",
+      "detail": "airs on TSN+ \u2014 none in channels.txt"
+    },
+    {
       "name": "Adam Azim - Gabriel Valenzuela",
       "league": "Boxing",
       "sport": "Fighting",
@@ -4879,9 +4856,9 @@
       "sport": "Fighting",
       "time": "20:00",
       "date": "2026-12-04",
-      "channel": "DAZN US, fubo Sports Network, Fight Network Canada, DAZN Canada",
+      "channel": "DAZN US, Fight Network USA, fubo Sports Network, Fight Network Canada, DAZN Canada",
       "reason": "channel",
-      "detail": "airs on DAZN US, fubo Sports Network, Fight Network Canada, DAZN Canada \u2014 none in channels.txt"
+      "detail": "airs on DAZN US, Fight Network USA, fubo Sports Network, Fight Network Canada, DAZN Canada \u2014 none in channels.txt"
     },
     {
       "name": "Dripping Springs - Austin Westlake",

@@ -1170,6 +1170,37 @@
       ]
     },
     {
+      "id": 83681104,
+      "lgId": 3103,
+      "lgSlug": "college-track-and-field",
+      "time": "11:30",
+      "name": "Penn Opener",
+      "sport": "Athletics",
+      "league": "College Track and Field",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "College Track and Field not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
       "id": 56068727,
       "lgId": 410,
       "lgSlug": "serie-a",
@@ -1244,6 +1275,45 @@
       "_rk": [
         8,
         5
+      ]
+    },
+    {
+      "id": 46002466,
+      "lgId": 2158,
+      "lgSlug": "world-cup-women-qualification",
+      "time": "12:00",
+      "name": "Slovenia @ Netherlands",
+      "sport": "Soccer",
+      "league": "Women's World Cup Qualification",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 9.041082345549288,
+        "l": "Quality +9.0 (FIFA women Slovenia 1589 vs Netherlands 1918, UEFA baseline 2972)"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 9.041082345549288,
+      "cat": "national_women",
+      "area": "womens_national",
+      "espn": "",
+      "lgR": 1797.79,
+      "_rk": [
+        36,
+        11
       ]
     },
     {
@@ -1616,6 +1686,37 @@
       "_score": 15
     },
     {
+      "id": 58460245,
+      "lgId": 3103,
+      "lgSlug": "college-track-and-field",
+      "time": "12:00",
+      "name": "HBCU & New England Challenge",
+      "sport": "Athletics",
+      "league": "College Track and Field",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "College Track and Field not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
       "id": 85161441,
       "lgId": 263,
       "lgSlug": "fa-cup",
@@ -1843,11 +1944,42 @@
       "cat": "national_women",
       "area": "womens_national",
       "espn": "",
-      "lgR": 1841.82,
+      "lgR": 1797.79,
       "_rk": [
         32,
         4
       ]
+    },
+    {
+      "id": 55000212,
+      "lgId": 2181,
+      "lgSlug": "alpine-world-cup",
+      "time": "12:30",
+      "name": "Super G (Men)",
+      "sport": "Wintersports",
+      "league": "Alpine World Cup",
+      "ch": [
+        "Peacock",
+        "NBC Sports Network Extra"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "Alpine World Cup not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
     },
     {
       "id": 9474198,
@@ -1882,6 +2014,36 @@
         153,
         125
       ]
+    },
+    {
+      "id": 33395571,
+      "lgId": 2045,
+      "lgSlug": "high-school-basketball",
+      "time": "12:30",
+      "name": "Spire - Academy of Central Florida",
+      "sport": "Basketball",
+      "league": "High School Basketball",
+      "ch": [
+        "NBA TV"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 0,
+        "l": "High School Basketball not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
     },
     {
       "id": 56111736,
@@ -9679,10 +9841,30 @@
       "detail": "Horse Racing is marquee-only and this matchup isn't on the marquee list"
     },
     {
+      "name": "Penn State - Virginia",
+      "league": "College Swimming",
+      "sport": "Swimming",
+      "time": "11:00",
+      "date": "2026-12-05",
+      "channel": "Big Ten Plus",
+      "reason": "channel",
+      "detail": "airs on Big Ten Plus \u2014 none in channels.txt"
+    },
+    {
       "name": "Conah Walker - Alexis Rocha",
       "league": "Boxing",
       "sport": "Fighting",
       "time": "11:30",
+      "date": "2026-12-05",
+      "channel": "DAZN US, DAZN Canada",
+      "reason": "channel",
+      "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
+    },
+    {
+      "name": "Oktagon MMA",
+      "league": "MMA",
+      "sport": "Fighting",
+      "time": "11:45",
       "date": "2026-12-05",
       "channel": "DAZN US, DAZN Canada",
       "reason": "channel",
@@ -9707,16 +9889,6 @@
       "channel": "DAZN US, DAZN Canada",
       "reason": "channel",
       "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
-    },
-    {
-      "name": "CHSAA Class 3A",
-      "league": "High School Football",
-      "sport": "Football",
-      "time": "12:00",
-      "date": "2026-12-05",
-      "channel": "Altitude",
-      "reason": "channel",
-      "detail": "airs on Altitude \u2014 none in channels.txt"
     },
     {
       "name": "Grand Slam of Curling",
@@ -9767,6 +9939,16 @@
       "channel": "DAZN US, DAZN Canada",
       "reason": "channel",
       "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
+    },
+    {
+      "name": "Palmer Ridge  - Timnath",
+      "league": "High School Football",
+      "sport": "Football",
+      "time": "12:00",
+      "date": "2026-12-05",
+      "channel": "Altitude, Altitude 2",
+      "reason": "channel",
+      "detail": "airs on Altitude, Altitude 2 \u2014 none in channels.txt"
     },
     {
       "name": "Tennessee Tech @ Youngstown State",
@@ -9827,6 +10009,16 @@
       "channel": "Sportsnet+",
       "reason": "channel",
       "detail": "airs on Sportsnet+ \u2014 none in channels.txt"
+    },
+    {
+      "name": "Galatasaray @ Tofas",
+      "league": "S\u00fcper Lig",
+      "sport": "Basketball",
+      "time": "12:30",
+      "date": "2026-12-05",
+      "channel": "DAZN Canada",
+      "reason": "channel",
+      "detail": "airs on DAZN Canada \u2014 none in channels.txt"
     },
     {
       "name": "Holy Cross @ Stonehill",
@@ -12640,10 +12832,10 @@
       "rosterTotal": 146
     },
     "women-s-world-cup-qualification": {
-      "rating": 1841.82,
+      "rating": 1797.79,
       "area": "womens_national",
-      "fixturesResolved": 1,
-      "fixturesSeen": 1
+      "fixturesResolved": 2,
+      "fixturesSeen": 2
     },
     "a-league-women": {
       "rating": 67.93,
