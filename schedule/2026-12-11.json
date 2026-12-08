@@ -431,7 +431,8 @@
       "sport": "Wintersports",
       "league": "Alpine World Cup",
       "ch": [
-        "Peacock"
+        "Peacock",
+        "NBC Sports Network Extra"
       ],
       "dur": 120,
       "_st": {
@@ -587,6 +588,44 @@
       "_rk": [
         98,
         16
+      ]
+    },
+    {
+      "id": 15282387,
+      "lgId": 488,
+      "lgSlug": "ekstraklasa",
+      "time": "14:30",
+      "name": "Pogo\u0144 Szczecin @ Legia Warszawa",
+      "sport": "Soccer",
+      "league": "Ekstraklasa",
+      "ch": [
+        "beIN SPORTS 4"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 11.789313750316506,
+        "l": "Quality +11.8 (GFR 81.3-83.8 vs tier1 baseline 159.5 (Ekstraklasa (Poland)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 11.789313750316506,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "",
+      "lgR": 79.76,
+      "_rk": [
+        284,
+        141
       ]
     },
     {
@@ -2978,9 +3017,9 @@
       "sport": "Football",
       "time": "19:00",
       "date": "2026-12-11",
-      "channel": "Spectrum SportsNet",
+      "channel": "NBC Sports Bay Area, Spectrum SportsNet",
       "reason": "channel",
-      "detail": "airs on Spectrum SportsNet \u2014 none in channels.txt"
+      "detail": "airs on NBC Sports Bay Area, Spectrum SportsNet \u2014 none in channels.txt"
     },
     {
       "name": "Indy Fuel @ Cincinnati Cyclones",
@@ -3571,6 +3610,16 @@
       "channel": "YouTube US",
       "reason": "channel",
       "detail": "airs on YouTube US \u2014 none in channels.txt"
+    },
+    {
+      "name": "Junipero Serra - Cathedral Catholic",
+      "league": "High School Football",
+      "sport": "Football",
+      "time": "23:00",
+      "date": "2026-12-11",
+      "channel": "NBC Sports Bay Area, Spectrum SportsNet",
+      "reason": "channel",
+      "detail": "airs on NBC Sports Bay Area, Spectrum SportsNet \u2014 none in channels.txt"
     },
     {
       "name": "Sydney @ Brisbane",
@@ -4672,8 +4721,8 @@
       "gfrLeague": "Ekstraklasa",
       "country": "Poland",
       "confederation": "UEFA",
-      "fixturesResolved": 1,
-      "fixturesSeen": 1
+      "fixturesResolved": 2,
+      "fixturesSeen": 2
     },
     "scottish-championship": {
       "rating": 66.68,

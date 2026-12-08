@@ -401,7 +401,8 @@
       "sport": "Soccer",
       "league": "Premier League",
       "ch": [
-        "Peacock"
+        "Peacock",
+        "NBC Sports Network Extra"
       ],
       "dur": 120,
       "_st": {
@@ -748,6 +749,7 @@
       "sport": "Soccer",
       "league": "Ligue 1",
       "ch": [
+        "beIN SPORTS 4",
         "beIN Sport USA Espanol"
       ],
       "dur": 120,
@@ -775,6 +777,44 @@
       "_rk": [
         51,
         139
+      ]
+    },
+    {
+      "id": 84549999,
+      "lgId": 488,
+      "lgSlug": "ekstraklasa",
+      "time": "11:30",
+      "name": "Wis\u0142a Krak\u00f3w @ GKS Katowice",
+      "sport": "Soccer",
+      "league": "Ekstraklasa",
+      "ch": [
+        "beIN SPORTS 5"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 7.02456318055205,
+        "l": "Quality +7.0 (GFR 81.7-81.2 vs tier1 baseline 159.5 (Ekstraklasa (Poland)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 7.02456318055205,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "",
+      "lgR": 79.76,
+      "_rk": [
+        258,
+        298
       ]
     },
     {
@@ -3701,6 +3741,44 @@
         "l": ""
       },
       "_score": 0
+    },
+    {
+      "id": 96165277,
+      "lgId": 495,
+      "lgSlug": "liga-portugal",
+      "time": "15:30",
+      "name": "Estrela Amadora @ Porto",
+      "sport": "Soccer",
+      "league": "Liga Portugal",
+      "ch": [
+        "beIN SPORTS 4"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 7.394868139700607,
+        "l": "Quality +7.4 (GFR 78.9-91.6 vs tier1 baseline 163.6 (Liga Portugal (Portugal)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 7.394868139700607,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "por.1",
+      "lgR": 81.8,
+      "_rk": [
+        464,
+        16
+      ]
     },
     {
       "id": 943094,
@@ -6705,6 +6783,7 @@
         "League One (Scotland)",
         "League Two (England)",
         "Liga MX (Mexico)",
+        "Liga Portugal (Portugal)",
         "Ligue 1 (Algeria)",
         "Ligue 1 (France)",
         "Ligue 1 (Tunisia)",
@@ -7295,8 +7374,8 @@
       "gfrLeague": "Ekstraklasa",
       "country": "Poland",
       "confederation": "UEFA",
-      "fixturesResolved": 1,
-      "fixturesSeen": 1
+      "fixturesResolved": 5,
+      "fixturesSeen": 5
     },
     "scottish-championship": {
       "rating": 66.68,
@@ -7393,7 +7472,10 @@
       "country": "Portugal",
       "confederation": "UEFA",
       "rosterMatched": 18,
-      "rosterTotal": 18
+      "rosterTotal": 18,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
+      "rosterCode": "por.1"
     },
     "pro-league": {
       "rating": 76.43,
@@ -7415,8 +7497,8 @@
       "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
-      "fixturesResolved": 1,
-      "fixturesSeen": 1,
+      "fixturesResolved": 2,
+      "fixturesSeen": 2,
       "rosterCode": "tur.1"
     },
     "ligue-2": {
@@ -7448,8 +7530,8 @@
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18,
-      "fixturesResolved": 7,
-      "fixturesSeen": 7,
+      "fixturesResolved": 8,
+      "fixturesSeen": 8,
       "rosterCode": "fra.1"
     },
     "serie-b": {
