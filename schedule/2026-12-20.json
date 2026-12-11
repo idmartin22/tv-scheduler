@@ -807,6 +807,78 @@
       ]
     },
     {
+      "id": 92559185,
+      "lgId": 356,
+      "lgSlug": "caf-champions-league",
+      "time": "11:00",
+      "name": "Orlando Pirates @ Colombe",
+      "sport": "Soccer",
+      "league": "CAF Champions League",
+      "ch": [
+        "beIN SPORTS 6"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -20.0,
+        "l": "Quality -20.0 (GFR 81.7-37.5 (not rated yet) vs tier1 baseline 146.9 (PSL (South Africa) \u2014 opponent not in GFR))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -20.0,
+      "cat": "club_competition",
+      "area": "mens_club_competition",
+      "espn": "caf.champions",
+      "lgR": 43.75,
+      "_rk": [
+        251,
+        null
+      ]
+    },
+    {
+      "id": 7625815,
+      "lgId": 357,
+      "lgSlug": "caf-confederation-cup",
+      "time": "11:00",
+      "name": "Black Bulls Maputo @ AS Real Bamako",
+      "sport": "Soccer",
+      "league": "CAF Confederation Cup",
+      "ch": [
+        "beIN SPORTS 5"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -20.0,
+        "l": "neither team rated by GFR and the league has no coverage \u2014 both sides at the unrated default 37.5"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -20.0,
+      "cat": "club_competition",
+      "area": "mens_club_competition",
+      "espn": "caf.confed",
+      "lgR": 43.19
+    },
+    {
       "id": 81719755,
       "lgId": 357,
       "lgSlug": "caf-confederation-cup",
@@ -951,6 +1023,43 @@
       "_rk": [
         55,
         414
+      ]
+    },
+    {
+      "id": 44212899,
+      "lgId": 293,
+      "lgSlug": "coupe-de-france",
+      "time": "11:30",
+      "name": "Monaco @ Riviera",
+      "sport": "Soccer",
+      "league": "Coupe de France",
+      "ch": [
+        "beIN Sport USA"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -20.0,
+        "l": "Quality -20.0 (GFR 88.2-37.5 (not rated yet) vs tier1 baseline 170.5 (Ligue 1 (France) \u2014 opponent not in GFR))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -20.0,
+      "cat": "club_competition",
+      "area": "mens_club_competition",
+      "espn": "fra.coupe_de_france",
+      "_rk": [
+        47,
+        null
       ]
     },
     {
@@ -3634,6 +3743,43 @@
       "_score": 0
     },
     {
+      "id": 35341596,
+      "lgId": 293,
+      "lgSlug": "coupe-de-france",
+      "time": "15:00",
+      "name": "Reipertswiller @ Lens",
+      "sport": "Soccer",
+      "league": "Coupe de France",
+      "ch": [
+        "beIN SPORTS 4"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -20.0,
+        "l": "Quality -20.0 (GFR 37.5 (not rated yet)-86.0 vs tier1 baseline 170.5 (Ligue 1 (France) \u2014 opponent not in GFR))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -20.0,
+      "cat": "club_competition",
+      "area": "mens_club_competition",
+      "espn": "fra.coupe_de_france",
+      "_rk": [
+        null,
+        83
+      ]
+    },
+    {
       "id": 98065189,
       "lgId": 1799,
       "lgSlug": "lbprc",
@@ -5754,9 +5900,9 @@
       "sport": "Hockey",
       "time": "16:00",
       "date": "2026-12-20",
-      "channel": "YouTube US, Sportsnet One, Sportsnet NOW",
+      "channel": "YouTube US, KPIX+, Sportsnet One, Sportsnet NOW",
       "reason": "channel",
-      "detail": "airs on YouTube US, Sportsnet One, Sportsnet NOW \u2014 none in channels.txt"
+      "detail": "airs on YouTube US, KPIX+, Sportsnet One, Sportsnet NOW \u2014 none in channels.txt"
     },
     {
       "name": "UC Riverside @ Boise State",
@@ -6556,6 +6702,7 @@
         "Premier League (England)",
         "Premier League (Russia)",
         "Premier League (Ukraine)",
+        "Primera A (Colombia)",
         "Primera Division (Bolivia)",
         "Primera Division (Chile)",
         "Primera Division (Costa Rica)",
@@ -6965,6 +7112,18 @@
       "fixturesResolved": 8,
       "fixturesSeen": 9
     },
+    "primera-a": {
+      "rating": 79.85,
+      "area": "mens_club_league",
+      "rosterMatched": 19,
+      "rosterTotal": 20,
+      "rosterCode": "col.1",
+      "fixturesResolved": 2,
+      "fixturesSeen": 2,
+      "gfrLeague": "Primera A",
+      "country": "Colombia",
+      "confederation": "CONMEBOL"
+    },
     "mls": {
       "rating": 80.07,
       "area": "mens_club_league",
@@ -7178,8 +7337,8 @@
       "gfrLeague": "Ekstraklasa",
       "country": "Poland",
       "confederation": "UEFA",
-      "fixturesResolved": 5,
-      "fixturesSeen": 5
+      "fixturesResolved": 7,
+      "fixturesSeen": 7
     },
     "scottish-championship": {
       "rating": 66.68,
@@ -7243,15 +7402,6 @@
       "fixturesResolved": 20,
       "fixturesSeen": 20,
       "rosterCode": "ita.1"
-    },
-    "primera-a": {
-      "rating": 79.85,
-      "area": "mens_club_league",
-      "gfrLeague": "Primera A",
-      "country": "Colombia",
-      "confederation": "CONMEBOL",
-      "rosterMatched": 19,
-      "rosterTotal": 20
     },
     "super-league": {
       "rating": 78.87,
@@ -7566,8 +7716,8 @@
       "rosterMatched": 51,
       "rosterTotal": 146,
       "rosterCode": "por.taca.portugal",
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
+      "fixturesResolved": 3,
+      "fixturesSeen": 3,
       "confederation": "UEFA"
     },
     "a-league-women": {
@@ -7649,7 +7799,7 @@
       "rosterTotal": 56,
       "rosterCode": "caf.confed",
       "fixturesResolved": 2,
-      "fixturesSeen": 2
+      "fixturesSeen": 5
     },
     "caf-champions-league": {
       "rating": 43.75,
@@ -7658,8 +7808,8 @@
       "rosterMatched": 9,
       "rosterTotal": 61,
       "rosterCode": "caf.champions",
-      "fixturesResolved": 0,
-      "fixturesSeen": 3
+      "fixturesResolved": 1,
+      "fixturesSeen": 6
     },
     "knvb-beker": {
       "rating": 50.2,
@@ -7689,15 +7839,15 @@
     "coupe-de-france": {
       "area": "mens_club_competition",
       "fixturesResolved": 2,
-      "fixturesSeen": 4
+      "fixturesSeen": 7
     }
   },
   "confedAnchors": {
-    "UEFA": 2025.0,
+    "UEFA": 2024.9,
     "CONMEBOL": 1846.1,
     "CONCACAF": 1627.6,
     "CAF": 1707.6,
-    "AFC": 1667.6,
+    "AFC": 1667.7,
     "OFC": 1054.0
   }
 }

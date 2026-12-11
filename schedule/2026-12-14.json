@@ -2513,6 +2513,7 @@
         "Premier League (England)",
         "Premier League (Russia)",
         "Premier League (Ukraine)",
+        "Primera A (Colombia)",
         "Primera Division (Bolivia)",
         "Primera Division (Chile)",
         "Primera Division (Costa Rica)",
@@ -2909,6 +2910,18 @@
       "fixturesResolved": 1,
       "fixturesSeen": 1
     },
+    "primera-a": {
+      "rating": 79.85,
+      "area": "mens_club_league",
+      "rosterMatched": 19,
+      "rosterTotal": 20,
+      "rosterCode": "col.1",
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
+      "gfrLeague": "Primera A",
+      "country": "Colombia",
+      "confederation": "CONMEBOL"
+    },
     "mls": {
       "rating": 80.07,
       "area": "mens_club_league",
@@ -3172,15 +3185,6 @@
       "fixturesResolved": 10,
       "fixturesSeen": 10,
       "rosterCode": "ita.1"
-    },
-    "primera-a": {
-      "rating": 79.85,
-      "area": "mens_club_league",
-      "gfrLeague": "Primera A",
-      "country": "Colombia",
-      "confederation": "CONMEBOL",
-      "rosterMatched": 19,
-      "rosterTotal": 20
     },
     "super-league": {
       "rating": 78.87,
@@ -3604,11 +3608,11 @@
     }
   },
   "confedAnchors": {
-    "UEFA": 2025.0,
+    "UEFA": 2024.9,
     "CONMEBOL": 1846.1,
     "CONCACAF": 1627.6,
     "CAF": 1707.6,
-    "AFC": 1667.6,
+    "AFC": 1667.7,
     "OFC": 1054.0
   }
 }

@@ -717,6 +717,43 @@
       ]
     },
     {
+      "id": 19605410,
+      "lgId": 293,
+      "lgSlug": "coupe-de-france",
+      "time": "14:45",
+      "name": "Strasbourg @ Oberlauterbach",
+      "sport": "Soccer",
+      "league": "Coupe de France",
+      "ch": [
+        "beIN SPORTS 4"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -20.0,
+        "l": "Quality -20.0 (GFR 82.1-37.5 (not rated yet) vs tier1 baseline 170.5 (Ligue 1 (France) \u2014 opponent not in GFR))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -20.0,
+      "cat": "club_competition",
+      "area": "mens_club_competition",
+      "espn": "fra.coupe_de_france",
+      "_rk": [
+        230,
+        null
+      ]
+    },
+    {
       "id": 46535783,
       "lgId": 293,
       "lgSlug": "coupe-de-france",
@@ -4761,6 +4798,7 @@
         "Premier League (England)",
         "Premier League (Russia)",
         "Premier League (Ukraine)",
+        "Primera A (Colombia)",
         "Primera Division (Bolivia)",
         "Primera Division (Chile)",
         "Primera Division (Costa Rica)",
@@ -5169,6 +5207,18 @@
       "fixturesResolved": 8,
       "fixturesSeen": 9
     },
+    "primera-a": {
+      "rating": 79.85,
+      "area": "mens_club_league",
+      "rosterMatched": 19,
+      "rosterTotal": 20,
+      "rosterCode": "col.1",
+      "fixturesResolved": 2,
+      "fixturesSeen": 2,
+      "gfrLeague": "Primera A",
+      "country": "Colombia",
+      "confederation": "CONMEBOL"
+    },
     "mls": {
       "rating": 80.07,
       "area": "mens_club_league",
@@ -5379,8 +5429,8 @@
       "gfrLeague": "Ekstraklasa",
       "country": "Poland",
       "confederation": "UEFA",
-      "fixturesResolved": 5,
-      "fixturesSeen": 5
+      "fixturesResolved": 7,
+      "fixturesSeen": 7
     },
     "scottish-championship": {
       "rating": 66.68,
@@ -5444,15 +5494,6 @@
       "fixturesResolved": 12,
       "fixturesSeen": 12,
       "rosterCode": "ita.1"
-    },
-    "primera-a": {
-      "rating": 79.85,
-      "area": "mens_club_league",
-      "gfrLeague": "Primera A",
-      "country": "Colombia",
-      "confederation": "CONMEBOL",
-      "rosterMatched": 19,
-      "rosterTotal": 20
     },
     "super-league": {
       "rating": 78.87,
@@ -5767,8 +5808,8 @@
       "rosterMatched": 51,
       "rosterTotal": 146,
       "rosterCode": "por.taca.portugal",
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
+      "fixturesResolved": 3,
+      "fixturesSeen": 3,
       "confederation": "UEFA"
     },
     "a-league-women": {
@@ -5882,15 +5923,15 @@
     "coupe-de-france": {
       "area": "mens_club_competition",
       "fixturesResolved": 1,
-      "fixturesSeen": 2
+      "fixturesSeen": 3
     }
   },
   "confedAnchors": {
-    "UEFA": 2025.0,
+    "UEFA": 2024.9,
     "CONMEBOL": 1846.1,
     "CONCACAF": 1627.6,
     "CAF": 1707.6,
-    "AFC": 1667.6,
+    "AFC": 1667.7,
     "OFC": 1054.0
   }
 }

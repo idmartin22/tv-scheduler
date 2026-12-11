@@ -369,6 +369,44 @@
       ]
     },
     {
+      "id": 54491099,
+      "lgId": 491,
+      "lgSlug": "taca-de-portugal",
+      "time": "13:00",
+      "name": "Lusit\u00e2nia Lourosa @ Mar\u00edtimo",
+      "sport": "Soccer",
+      "league": "Ta\u00e7a de Portugal",
+      "ch": [
+        "beIN SPORTS 4"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0.014866444388159582,
+        "l": "Quality +0.0 (GFR 75.5-74.4 vs tier2 baseline 149.9 (Portugal (cross-tier)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0.014866444388159582,
+      "cat": "club_competition",
+      "area": "mens_club_competition",
+      "espn": "por.taca.portugal",
+      "lgR": 50.89,
+      "_rk": [
+        768,
+        872
+      ]
+    },
+    {
       "id": 91096857,
       "lgId": 539,
       "lgSlug": "copa-del-rey",
@@ -483,6 +521,44 @@
       "_rk": [
         167,
         null
+      ]
+    },
+    {
+      "id": 13631038,
+      "lgId": 488,
+      "lgSlug": "ekstraklasa",
+      "time": "14:00",
+      "name": "Pogo\u0144 Szczecin @ Jagiellonia Bia\u0142ystok",
+      "sport": "Soccer",
+      "league": "Ekstraklasa",
+      "ch": [
+        "beIN SPORTS 5"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 7.128939303846648,
+        "l": "Quality +7.1 (GFR 81.3-82.1 vs tier1 baseline 159.7 (Ekstraklasa (Poland)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 7.128939303846648,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "",
+      "lgR": 79.76,
+      "_rk": [
+        285,
+        228
       ]
     },
     {
@@ -3441,6 +3517,44 @@
       ]
     },
     {
+      "id": 91035183,
+      "lgId": 230,
+      "lgSlug": "primera-a",
+      "time": "19:30",
+      "name": "Santa Fe @ Atl\u00e9tico Bucaramanga",
+      "sport": "Soccer",
+      "league": "Primera A",
+      "ch": [
+        "FOX Deportes"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 19.497928956947362,
+        "l": "Quality +19.5 (GFR 83.8-83.7 vs tier1 baseline 159.7 (Primera A (Colombia)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 19.497928956947362,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "col.1",
+      "lgR": 79.85,
+      "_rk": [
+        146,
+        150
+      ]
+    },
+    {
       "id": 66254822,
       "lgId": 958,
       "lgSlug": "nba",
@@ -3575,6 +3689,37 @@
         30,
         5
       ]
+    },
+    {
+      "id": 39177818,
+      "lgId": 3423,
+      "lgSlug": "lovb",
+      "time": "20:00",
+      "name": "LOVB Nebraska @ LOVB Austin",
+      "sport": "Volleyball",
+      "league": "League One Volleyball (LOVB)",
+      "ch": [
+        "ESPN U",
+        "ESPN Unlimited"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "League One Volleyball (LOVB) not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
     },
     {
       "id": 77700205,
@@ -4521,16 +4666,6 @@
       "channel": "MyNetworkTV",
       "reason": "channel",
       "detail": "airs on MyNetworkTV \u2014 none in channels.txt"
-    },
-    {
-      "name": "Lusit\u00e2nia Lourosa @ Mar\u00edtimo",
-      "league": "Ta\u00e7a de Portugal",
-      "sport": "Soccer",
-      "time": "13:00",
-      "date": "2026-12-16",
-      "channel": "beIN SPORTS Xtra (Canada)",
-      "reason": "channel",
-      "detail": "airs on beIN SPORTS Xtra (Canada) \u2014 none in channels.txt"
     },
     {
       "name": "Joventut Badalona @ Telekom Baskets Bonn",
@@ -5610,6 +5745,7 @@
         "Premier League (England)",
         "Premier League (Russia)",
         "Premier League (Ukraine)",
+        "Primera A (Colombia)",
         "Primera Division (Bolivia)",
         "Primera Division (Chile)",
         "Primera Division (Costa Rica)",
@@ -6018,6 +6154,18 @@
       "fixturesResolved": 8,
       "fixturesSeen": 9
     },
+    "primera-a": {
+      "rating": 79.85,
+      "area": "mens_club_league",
+      "rosterMatched": 19,
+      "rosterTotal": 20,
+      "rosterCode": "col.1",
+      "fixturesResolved": 2,
+      "fixturesSeen": 2,
+      "gfrLeague": "Primera A",
+      "country": "Colombia",
+      "confederation": "CONMEBOL"
+    },
     "mls": {
       "rating": 80.07,
       "area": "mens_club_league",
@@ -6228,8 +6376,8 @@
       "gfrLeague": "Ekstraklasa",
       "country": "Poland",
       "confederation": "UEFA",
-      "fixturesResolved": 5,
-      "fixturesSeen": 5
+      "fixturesResolved": 6,
+      "fixturesSeen": 6
     },
     "scottish-championship": {
       "rating": 66.68,
@@ -6293,15 +6441,6 @@
       "fixturesResolved": 10,
       "fixturesSeen": 10,
       "rosterCode": "ita.1"
-    },
-    "primera-a": {
-      "rating": 79.85,
-      "area": "mens_club_league",
-      "gfrLeague": "Primera A",
-      "country": "Colombia",
-      "confederation": "CONMEBOL",
-      "rosterMatched": 19,
-      "rosterTotal": 20
     },
     "super-league": {
       "rating": 78.87,
@@ -6613,8 +6752,8 @@
       "rosterMatched": 51,
       "rosterTotal": 146,
       "rosterCode": "por.taca.portugal",
-      "fixturesResolved": 1,
-      "fixturesSeen": 1,
+      "fixturesResolved": 2,
+      "fixturesSeen": 2,
       "confederation": "UEFA"
     },
     "a-league-women": {
@@ -6724,11 +6863,11 @@
     }
   },
   "confedAnchors": {
-    "UEFA": 2025.0,
+    "UEFA": 2024.9,
     "CONMEBOL": 1846.1,
     "CONCACAF": 1627.6,
     "CAF": 1707.6,
-    "AFC": 1667.6,
+    "AFC": 1667.7,
     "OFC": 1054.0
   }
 }

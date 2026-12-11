@@ -5071,6 +5071,41 @@
       ]
     },
     {
+      "id": 46387568,
+      "lgId": 1149,
+      "lgSlug": "ncaa-basketball",
+      "time": "16:30",
+      "name": "Mississippi University for Women @ Troy",
+      "sport": "Basketball",
+      "league": "Men's College Basketball",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -15.013226070357241,
+        "l": "Quality -15.0 (Troy Trojans -3.500 vs unlisted opponent -26.480 (not in BPI pool))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -15.013226070357241,
+      "_rk": [
+        null,
+        209
+      ]
+    },
+    {
       "id": 14924339,
       "lgId": 1149,
       "lgSlug": "ncaa-basketball",
@@ -7288,6 +7323,37 @@
       "_score": 0
     },
     {
+      "id": 29071271,
+      "lgId": 3362,
+      "lgSlug": "tauihi-basketball-aotearoa",
+      "time": "21:00",
+      "name": "Tauranga Whai - Mainland Pouakai",
+      "sport": "Basketball",
+      "league": "Tauihi Basketball",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 0,
+        "l": "Tauihi Basketball not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
       "id": 99188158,
       "lgId": 958,
       "lgSlug": "nba",
@@ -8303,16 +8369,6 @@
       "detail": "airs on FloHockey \u2014 none in channels.txt"
     },
     {
-      "name": "Mississippi University for Women @ Troy",
-      "league": "Men's College Basketball",
-      "sport": "Basketball",
-      "time": "16:30",
-      "date": "2026-12-12",
-      "channel": "BallerTV",
-      "reason": "channel",
-      "detail": "airs on BallerTV \u2014 none in channels.txt"
-    },
-    {
       "name": "Toronto Marlies @ Hamilton Hammers",
       "league": "AHL",
       "sport": "Hockey",
@@ -8431,6 +8487,16 @@
       "channel": "Hudl TV",
       "reason": "channel",
       "detail": "airs on Hudl TV \u2014 none in channels.txt"
+    },
+    {
+      "name": "National Duals Invitational",
+      "league": "College Wrestling",
+      "sport": "Fighting",
+      "time": "18:00",
+      "date": "2026-12-12",
+      "channel": "FloSports",
+      "reason": "channel",
+      "detail": "airs on FloSports \u2014 none in channels.txt"
     },
     {
       "name": "Orlando Solar Bears @ Rapid City Rush",
@@ -10704,11 +10770,11 @@
     }
   },
   "confedAnchors": {
-    "UEFA": 2025.0,
+    "UEFA": 2024.9,
     "CONMEBOL": 1846.1,
     "CONCACAF": 1627.6,
     "CAF": 1707.6,
-    "AFC": 1667.6,
+    "AFC": 1667.7,
     "OFC": 1054.0
   }
 }

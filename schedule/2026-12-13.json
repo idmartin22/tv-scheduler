@@ -4353,8 +4353,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 15.757460050783711,
-        "l": "Quality +15.8 (Elo Jamaica 1570 vs United States 1810, CONCACAF baseline 2373)"
+        "v": 15.744810744810744,
+        "l": "Quality +15.7 (Elo Jamaica 1570 vs United States 1810, CONCACAF baseline 2374)"
       },
       "_sk": {
         "v": 0,
@@ -4368,7 +4368,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 15.757460050783711,
+      "_score": 15.744810744810744,
       "cat": "national_men",
       "area": "mens_national",
       "espn": "fifa.friendly",
@@ -5680,6 +5680,44 @@
       ]
     },
     {
+      "id": 11085114,
+      "lgId": 230,
+      "lgSlug": "primera-a",
+      "time": "18:30",
+      "name": "Atl\u00e9tico Bucaramanga @ Santa Fe",
+      "sport": "Soccer",
+      "league": "Primera A",
+      "ch": [
+        "FOX Deportes"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 19.497928956947362,
+        "l": "Quality +19.5 (GFR 83.7-83.8 vs tier1 baseline 159.7 (Primera A (Colombia)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 19.497928956947362,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "col.1",
+      "lgR": 79.85,
+      "_rk": [
+        150,
+        146
+      ]
+    },
+    {
       "id": 25086301,
       "lgId": 958,
       "lgSlug": "nba",
@@ -6273,6 +6311,16 @@
       "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
     },
     {
+      "name": "Stormers @ Bordeaux Begles",
+      "league": "European Rugby Champions Cup",
+      "sport": "Rugby Union",
+      "time": "10:15",
+      "date": "2026-12-13",
+      "channel": "FloSports",
+      "reason": "channel",
+      "detail": "airs on FloSports \u2014 none in channels.txt"
+    },
+    {
       "name": "Murcia @ MoraBanc Andorra",
       "league": "ACB",
       "sport": "Basketball",
@@ -6328,7 +6376,7 @@
       "sport": "Equestrian",
       "time": "11:30",
       "date": "2026-12-13",
-      "channel": "Sling TV, FOX Sports 2, FOX One",
+      "channel": "Sling TV, FOX Sports 2, FOX One, FOX Sports Racing",
       "reason": "marquee",
       "detail": "Horse Racing is marquee-only and this matchup isn't on the marquee list"
     },
@@ -7598,6 +7646,7 @@
         "Premier League (England)",
         "Premier League (Russia)",
         "Premier League (Ukraine)",
+        "Primera A (Colombia)",
         "Primera Division (Bolivia)",
         "Primera Division (Chile)",
         "Primera Division (Costa Rica)",
@@ -7994,6 +8043,18 @@
       "fixturesResolved": 1,
       "fixturesSeen": 1
     },
+    "primera-a": {
+      "rating": 79.85,
+      "area": "mens_club_league",
+      "rosterMatched": 19,
+      "rosterTotal": 20,
+      "rosterCode": "col.1",
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
+      "gfrLeague": "Primera A",
+      "country": "Colombia",
+      "confederation": "CONMEBOL"
+    },
     "mls": {
       "rating": 80.07,
       "area": "mens_club_league",
@@ -8257,15 +8318,6 @@
       "fixturesResolved": 8,
       "fixturesSeen": 8,
       "rosterCode": "ita.1"
-    },
-    "primera-a": {
-      "rating": 79.85,
-      "area": "mens_club_league",
-      "gfrLeague": "Primera A",
-      "country": "Colombia",
-      "confederation": "CONMEBOL",
-      "rosterMatched": 19,
-      "rosterTotal": 20
     },
     "super-league": {
       "rating": 78.87,
@@ -8689,11 +8741,11 @@
     }
   },
   "confedAnchors": {
-    "UEFA": 2025.0,
+    "UEFA": 2024.9,
     "CONMEBOL": 1846.1,
     "CONCACAF": 1627.6,
     "CAF": 1707.6,
-    "AFC": 1667.6,
+    "AFC": 1667.7,
     "OFC": 1054.0
   }
 }
