@@ -3383,11 +3383,11 @@
       ]
     },
     {
-      "id": 63995672,
+      "id": 73560308,
       "lgId": 1149,
       "lgSlug": "ncaa-basketball",
       "time": "14:30",
-      "name": "VCU @ Florida Atlantic",
+      "name": "Florida Atlantic @ VCU",
       "sport": "Basketball",
       "league": "Men's College Basketball",
       "ch": [
@@ -3397,7 +3397,7 @@
       "dur": 120,
       "_st": {
         "v": 4.51535552891266,
-        "l": "Quality +4.5 (VCU Rams 12.600 vs Florida Atlantic Owls -1.000)"
+        "l": "Quality +4.5 (Florida Atlantic Owls -1.000 vs VCU Rams 12.600)"
       },
       "_sk": {
         "v": 0,
@@ -3413,8 +3413,8 @@
       },
       "_score": 4.51535552891266,
       "_rk": [
-        43,
-        170
+        170,
+        43
       ]
     },
     {
@@ -7813,16 +7813,6 @@
       "detail": "airs on CBC Gem \u2014 none in channels.txt"
     },
     {
-      "name": "Parallel Giant Slalom (Men)",
-      "league": "Snowboard World Cup",
-      "sport": "Wintersports",
-      "time": "11:30",
-      "date": "2026-12-12",
-      "channel": "CBC, CBC Gem",
-      "reason": "channel",
-      "detail": "airs on CBC, CBC Gem \u2014 none in channels.txt"
-    },
-    {
       "name": "America's Day at the Races",
       "league": "Horse Racing",
       "sport": "Equestrian",
@@ -7831,6 +7821,16 @@
       "channel": "Sling TV, FOX Sports 2, FOX One",
       "reason": "marquee",
       "detail": "Horse Racing is marquee-only and this matchup isn't on the marquee list"
+    },
+    {
+      "name": "Parallel Giant Slalom (Men)",
+      "league": "Snowboard World Cup",
+      "sport": "Wintersports",
+      "time": "11:45",
+      "date": "2026-12-12",
+      "channel": "CBC Gem",
+      "reason": "channel",
+      "detail": "airs on CBC Gem \u2014 none in channels.txt"
     },
     {
       "name": "FC Como Women @ Juventus",
@@ -10723,7 +10723,7 @@
   "confedAnchors": {
     "UEFA": 2024.9,
     "CONMEBOL": 1846.1,
-    "CONCACAF": 1627.6,
+    "CONCACAF": 1627.8,
     "CAF": 1707.6,
     "AFC": 1667.7,
     "OFC": 1054.0
