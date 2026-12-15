@@ -3,6 +3,44 @@
   "label": "Thursday, December 17",
   "events": [
     {
+      "id": 31533436,
+      "lgId": 514,
+      "lgSlug": "pro-league",
+      "time": "11:00",
+      "name": "Abha @ Al Hilal",
+      "sport": "Soccer",
+      "league": "Pro League",
+      "ch": [
+        "FOX Deportes"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 3.9110988784146294,
+        "l": "Quality +3.9 (GFR 70.8-85.5 vs tier1 baseline 153.1 (Pro League (Saudi Arabia)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 3.9110988784146294,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "ksa.1",
+      "lgR": 76.55,
+      "_rk": [
+        1171,
+        93
+      ]
+    },
+    {
       "id": 55576907,
       "lgId": 2009,
       "lgSlug": "ncaa-basketball-women",
@@ -188,7 +226,7 @@
       "cat": "club_competition",
       "area": "mens_club_competition",
       "espn": "esp.copa_del_rey",
-      "lgR": 51.87,
+      "lgR": 53.15,
       "_rk": [
         450,
         522
@@ -227,7 +265,7 @@
       "cat": "club_competition",
       "area": "mens_club_competition",
       "espn": "esp.copa_del_rey",
-      "lgR": 51.87,
+      "lgR": 53.15,
       "_rk": [
         433,
         681
@@ -1189,7 +1227,7 @@
       "cat": "club_competition",
       "area": "mens_club_competition",
       "espn": "esp.copa_del_rey",
-      "lgR": 51.87,
+      "lgR": 53.15,
       "_rk": [
         44,
         314
@@ -1229,7 +1267,7 @@
       "cat": "club_competition",
       "area": "mens_club_competition",
       "espn": "esp.copa_del_rey",
-      "lgR": 51.87,
+      "lgR": 53.15,
       "_rk": [
         3,
         null
@@ -1265,6 +1303,44 @@
         "l": ""
       },
       "_score": 0
+    },
+    {
+      "id": 20434160,
+      "lgId": 317,
+      "lgSlug": "liga-nacional",
+      "time": "16:00",
+      "name": "Municipal @ Xelaj\u00fa",
+      "sport": "Soccer",
+      "league": "Liga Nacional",
+      "ch": [
+        "FOX Deportes"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -20.0,
+        "l": "Quality -20.0 (GFR 76.1-37.5 (not rated yet) vs tier1 baseline 150.9 (Primera Division (Costa Rica) \u2014 opponent not in GFR))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -20.0,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "",
+      "lgR": 73.61,
+      "_rk": [
+        712,
+        null
+      ]
     },
     {
       "id": 75607682,
@@ -1524,6 +1600,37 @@
       "lgSlug": "ncaa-basketball-women",
       "time": "18:00",
       "name": "Penn State Brandywine @ Lafayette",
+      "sport": "Basketball",
+      "league": "Women's College Basketball",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 0,
+        "l": "Women's College Basketball not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
+      "id": 52557906,
+      "lgId": 2009,
+      "lgSlug": "ncaa-basketball-women",
+      "time": "18:00",
+      "name": "Lyon College @ Central Arkansas",
       "sport": "Basketball",
       "league": "Women's College Basketball",
       "ch": [
@@ -3862,6 +3969,7 @@
         "League One (England)",
         "League One (Scotland)",
         "League Two (England)",
+        "Liga Nacional (Honduras)",
         "Primera A (Colombia)",
         "Pro League (Belgium)",
         "Pro League (Saudi Arabia)",
@@ -4061,13 +4169,13 @@
         "Leagues Cup": 80.64,
         "Conmebol Libertadores": 79.92,
         "Conmebol Sudamericana": 79.53,
-        "English Fa Cup": 63.49,
+        "English Fa Cup": 71.31,
         "Carabao Cup": 78.22,
         "Copa De La Reina": 66.42,
-        "Copa Del Rey": 51.87,
+        "Copa Del Rey": 53.15,
         "Club World Cup": 85.3,
         "German Cup": 64.08,
-        "Coppa Italia": 70.33,
+        "Coppa Italia": 71.82,
         "Knvb Beker": 50.27,
         "Uefa Champions League": 89.03,
         "Uefa Europa League": 83.65,
@@ -4251,6 +4359,17 @@
       "gfrLeague": "Primera A",
       "country": "Colombia",
       "confederation": "CONMEBOL"
+    },
+    "liga-nacional": {
+      "rating": 73.61,
+      "area": "mens_club_league",
+      "fixturesResolved": 0,
+      "fixturesSeen": 1,
+      "gfrLeague": "Liga Nacional",
+      "country": "Honduras",
+      "confederation": "CONCACAF",
+      "rosterMatched": 10,
+      "rosterTotal": 12
     },
     "league-one": {
       "rating": 75.37,
@@ -4441,15 +4560,6 @@
       "country": "Switzerland",
       "confederation": "UEFA"
     },
-    "liga-nacional": {
-      "rating": 73.61,
-      "area": "mens_club_league",
-      "gfrLeague": "Liga Nacional",
-      "country": "Honduras",
-      "confederation": "CONCACAF",
-      "rosterMatched": 10,
-      "rosterTotal": 14
-    },
     "liga-mx-femenil": {
       "rating": 71.26,
       "area": "womens_club_league",
@@ -4476,8 +4586,8 @@
       "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
+      "fixturesResolved": 4,
+      "fixturesSeen": 4,
       "rosterCode": "ksa.1"
     },
     "s-per-lig": {
@@ -4681,11 +4791,11 @@
       "rosterTotal": 2
     },
     "coppa-italia": {
-      "rating": 70.33,
+      "rating": 71.82,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 34,
-      "rosterTotal": 46,
+      "rosterTotal": 44,
       "fixturesResolved": 2,
       "fixturesSeen": 2,
       "rosterCode": "ita.coppa_italia"
@@ -4783,21 +4893,21 @@
       "confederation": "AFC"
     },
     "copa-del-rey": {
-      "rating": 51.87,
+      "rating": 53.15,
       "area": "mens_club_competition",
-      "rosterMatched": 40,
-      "rosterTotal": 122,
+      "rosterMatched": 44,
+      "rosterTotal": 126,
       "rosterCode": "esp.copa_del_rey",
       "fixturesResolved": 7,
       "fixturesSeen": 16,
       "confederation": "UEFA"
     },
     "fa-cup": {
-      "rating": 63.49,
+      "rating": 71.31,
       "area": "mens_club_competition",
       "confederation": "UEFA",
-      "rosterMatched": 63,
-      "rosterTotal": 80
+      "rosterMatched": 107,
+      "rosterTotal": 124
     },
     "high-school-football": {
       "rating": 42.3,

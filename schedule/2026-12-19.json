@@ -6833,6 +6833,36 @@
       "_score": 0
     },
     {
+      "id": 30049037,
+      "lgId": 3035,
+      "lgSlug": "wrestling",
+      "time": "20:00",
+      "name": "AEW Worlds End",
+      "sport": "Fighting",
+      "league": "Wrestling",
+      "ch": [
+        "HBO Max (US)"
+      ],
+      "dur": 180,
+      "_st": {
+        "v": 30,
+        "l": "Boxing: world +30"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 30
+    },
+    {
       "id": 20399909,
       "lgId": 1820,
       "lgSlug": "nfl",
@@ -7727,6 +7757,16 @@
       "detail": "airs on MyNetworkTV \u2014 none in channels.txt"
     },
     {
+      "name": "International Swimming League All-Star Match",
+      "league": "Other Swimming Events",
+      "sport": "Swimming",
+      "time": "12:00",
+      "date": "2026-12-19",
+      "channel": "CBC Gem",
+      "reason": "channel",
+      "detail": "airs on CBC Gem \u2014 none in channels.txt"
+    },
+    {
       "name": "Baldwin Wallace @ Cortland",
       "league": "College Football",
       "sport": "Football",
@@ -7835,16 +7875,6 @@
       "channel": "Sling TV, FOX Sports 2, FOX One, FOX Sports Racing",
       "reason": "marquee",
       "detail": "Horse Racing is marquee-only and this matchup isn't on the marquee list"
-    },
-    {
-      "name": "International Swimming League All-Star Match",
-      "league": "Other Swimming Events",
-      "sport": "Swimming",
-      "time": "13:00",
-      "date": "2026-12-19",
-      "channel": "CBC Gem",
-      "reason": "channel",
-      "detail": "airs on CBC Gem \u2014 none in channels.txt"
     },
     {
       "name": "Joventut Badalona @ Unicaja",
@@ -8095,6 +8125,16 @@
       "channel": "FloHockey",
       "reason": "channel",
       "detail": "airs on FloHockey \u2014 none in channels.txt"
+    },
+    {
+      "name": "Fight Clubbing 46 - San Marino",
+      "league": "MMA",
+      "sport": "Fighting",
+      "time": "15:30",
+      "date": "2026-12-19",
+      "channel": "DAZN US, DAZN Canada",
+      "reason": "channel",
+      "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
     },
     {
       "name": "Sioux City @ Chicago Steel",
@@ -8357,6 +8397,16 @@
       "detail": "airs on Sportsnet NOW, Sportsnet+, CBC Gem \u2014 none in channels.txt"
     },
     {
+      "name": "AEW Worlds End",
+      "league": "Wrestling",
+      "sport": "Fighting",
+      "time": "19:00",
+      "date": "2026-12-19",
+      "channel": "DAZN US, DAZN Canada",
+      "reason": "channel",
+      "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
+    },
+    {
       "name": "Idaho Steelheads @ Kansas City",
       "league": "ECHL",
       "sport": "Hockey",
@@ -8539,16 +8589,6 @@
     {
       "name": "Liam Paro @ Devin Haney",
       "league": "Boxing",
-      "sport": "Fighting",
-      "time": "20:00",
-      "date": "2026-12-19",
-      "channel": "DAZN US, DAZN Canada",
-      "reason": "channel",
-      "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
-    },
-    {
-      "name": "AEW Worlds End",
-      "league": "Wrestling",
       "sport": "Fighting",
       "time": "20:00",
       "date": "2026-12-19",
@@ -9259,6 +9299,7 @@
         "League One (England)",
         "League One (Scotland)",
         "League Two (England)",
+        "Liga Nacional (Honduras)",
         "MLS (USA)",
         "Premier League (Azerbaijan)",
         "Premier League (Bosnia-Herzegovina)",
@@ -9474,13 +9515,13 @@
         "Leagues Cup": 80.64,
         "Conmebol Libertadores": 79.92,
         "Conmebol Sudamericana": 79.53,
-        "English Fa Cup": 63.49,
+        "English Fa Cup": 71.31,
         "Carabao Cup": 78.22,
         "Copa De La Reina": 66.42,
-        "Copa Del Rey": 51.87,
+        "Copa Del Rey": 53.15,
         "Club World Cup": 85.3,
         "German Cup": 64.08,
-        "Coppa Italia": 70.33,
+        "Coppa Italia": 71.82,
         "Knvb Beker": 50.27,
         "Uefa Champions League": 89.03,
         "Uefa Europa League": 83.65,
@@ -9676,6 +9717,17 @@
       "gfrLeague": "MLS",
       "country": "USA",
       "confederation": "CONCACAF"
+    },
+    "liga-nacional": {
+      "rating": 73.61,
+      "area": "mens_club_league",
+      "fixturesResolved": 0,
+      "fixturesSeen": 1,
+      "gfrLeague": "Liga Nacional",
+      "country": "Honduras",
+      "confederation": "CONCACAF",
+      "rosterMatched": 10,
+      "rosterTotal": 12
     },
     "laliga2": {
       "rating": 78.62,
@@ -9899,15 +9951,6 @@
       "country": "Switzerland",
       "confederation": "UEFA"
     },
-    "liga-nacional": {
-      "rating": 73.61,
-      "area": "mens_club_league",
-      "gfrLeague": "Liga Nacional",
-      "country": "Honduras",
-      "confederation": "CONCACAF",
-      "rosterMatched": 10,
-      "rosterTotal": 14
-    },
     "liga-mx-femenil": {
       "rating": 71.26,
       "area": "womens_club_league",
@@ -9934,8 +9977,8 @@
       "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
+      "fixturesResolved": 4,
+      "fixturesSeen": 4,
       "rosterCode": "ksa.1"
     },
     "s-per-lig": {
@@ -10129,11 +10172,11 @@
       "rosterTotal": 2
     },
     "coppa-italia": {
-      "rating": 70.33,
+      "rating": 71.82,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 34,
-      "rosterTotal": 46,
+      "rosterTotal": 44,
       "fixturesResolved": 2,
       "fixturesSeen": 2,
       "rosterCode": "ita.coppa_italia"
@@ -10244,21 +10287,21 @@
       "confederation": "AFC"
     },
     "copa-del-rey": {
-      "rating": 51.87,
+      "rating": 53.15,
       "area": "mens_club_competition",
-      "rosterMatched": 40,
-      "rosterTotal": 122,
+      "rosterMatched": 44,
+      "rosterTotal": 126,
       "rosterCode": "esp.copa_del_rey",
       "fixturesResolved": 7,
       "fixturesSeen": 16,
       "confederation": "UEFA"
     },
     "fa-cup": {
-      "rating": 63.49,
+      "rating": 71.31,
       "area": "mens_club_competition",
       "confederation": "UEFA",
-      "rosterMatched": 63,
-      "rosterTotal": 80
+      "rosterMatched": 107,
+      "rosterTotal": 124
     },
     "high-school-football": {
       "rating": 42.3,

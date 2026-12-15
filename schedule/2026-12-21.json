@@ -895,6 +895,44 @@
       "_score": 0
     },
     {
+      "id": 45443459,
+      "lgId": 495,
+      "lgSlug": "liga-portugal",
+      "time": "13:45",
+      "name": "Benfica @ Rio Ave",
+      "sport": "Soccer",
+      "league": "Liga Portugal",
+      "ch": [
+        "beIN Sport USA Espanol"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 4.648463409241655,
+        "l": "Quality +4.6 (GFR 91.2-77.3 vs tier1 baseline 163.8 (Liga Portugal (Portugal)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 4.648463409241655,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "por.1",
+      "lgR": 81.9,
+      "_rk": [
+        22,
+        609
+      ]
+    },
+    {
       "id": 9334384,
       "lgId": 707,
       "lgSlug": "nhl",
@@ -1588,7 +1626,8 @@
       "sport": "Soccer",
       "league": "Liga Portugal",
       "ch": [
-        "beIN Sport USA"
+        "beIN Sport USA",
+        "beIN Sport USA Espanol"
       ],
       "dur": 120,
       "_st": {
@@ -5026,13 +5065,13 @@
         "Leagues Cup": 80.64,
         "Conmebol Libertadores": 79.92,
         "Conmebol Sudamericana": 79.53,
-        "English Fa Cup": 63.49,
+        "English Fa Cup": 71.31,
         "Carabao Cup": 78.22,
         "Copa De La Reina": 66.42,
-        "Copa Del Rey": 51.87,
+        "Copa Del Rey": 53.15,
         "Club World Cup": 85.3,
         "German Cup": 64.08,
-        "Coppa Italia": 70.33,
+        "Coppa Italia": 71.82,
         "Knvb Beker": 50.27,
         "Uefa Champions League": 89.03,
         "Uefa Europa League": 83.65,
@@ -5233,12 +5272,12 @@
       "rating": 73.61,
       "area": "mens_club_league",
       "fixturesResolved": 0,
-      "fixturesSeen": 1,
+      "fixturesSeen": 2,
       "gfrLeague": "Liga Nacional",
       "country": "Honduras",
       "confederation": "CONCACAF",
       "rosterMatched": 10,
-      "rosterTotal": 14
+      "rosterTotal": 12
     },
     "laliga2": {
       "rating": 78.62,
@@ -5482,8 +5521,8 @@
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18,
-      "fixturesResolved": 1,
-      "fixturesSeen": 1,
+      "fixturesResolved": 2,
+      "fixturesSeen": 2,
       "rosterCode": "por.1"
     },
     "pro-league": {
@@ -5494,8 +5533,8 @@
       "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
-      "fixturesResolved": 4,
-      "fixturesSeen": 4,
+      "fixturesResolved": 6,
+      "fixturesSeen": 6,
       "rosterCode": "ksa.1"
     },
     "s-per-lig": {
@@ -5689,11 +5728,11 @@
       "rosterTotal": 2
     },
     "coppa-italia": {
-      "rating": 70.33,
+      "rating": 71.82,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 34,
-      "rosterTotal": 46,
+      "rosterTotal": 44,
       "fixturesResolved": 2,
       "fixturesSeen": 2,
       "rosterCode": "ita.coppa_italia"
@@ -5804,21 +5843,21 @@
       "confederation": "AFC"
     },
     "copa-del-rey": {
-      "rating": 51.87,
+      "rating": 53.15,
       "area": "mens_club_competition",
-      "rosterMatched": 40,
-      "rosterTotal": 122,
+      "rosterMatched": 44,
+      "rosterTotal": 126,
       "rosterCode": "esp.copa_del_rey",
       "fixturesResolved": 7,
       "fixturesSeen": 16,
       "confederation": "UEFA"
     },
     "fa-cup": {
-      "rating": 63.49,
+      "rating": 71.31,
       "area": "mens_club_competition",
       "confederation": "UEFA",
-      "rosterMatched": 63,
-      "rosterTotal": 80
+      "rosterMatched": 107,
+      "rosterTotal": 124
     },
     "high-school-football": {
       "rating": 42.3,

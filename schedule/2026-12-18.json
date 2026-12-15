@@ -3043,6 +3043,47 @@
       "_score": 0
     },
     {
+      "id": 51152119,
+      "lgId": 587,
+      "lgSlug": "mls",
+      "time": "20:00",
+      "name": "New England Revolution @ Vancouver Whitecaps",
+      "sport": "Soccer",
+      "league": "MLS",
+      "ch": [
+        "FOX",
+        "Apple TV",
+        "FOX One",
+        "FOX Deportes"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 16.353467561521263,
+        "l": "Quality +16.4 (GFR 83.0-84.5 vs tier1 baseline 160.1 (MLS (USA)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 16.353467561521263,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "usa.1",
+      "lgR": 80.07,
+      "_rk": [
+        181,
+        123
+      ]
+    },
+    {
       "id": 48570082,
       "lgId": 2009,
       "lgSlug": "ncaa-basketball-women",
@@ -3478,47 +3519,6 @@
       "_rk": [
         185,
         85
-      ]
-    },
-    {
-      "id": 68244348,
-      "lgId": 587,
-      "lgSlug": "mls",
-      "time": "22:00",
-      "name": "New England Revolution @ Vancouver Whitecaps",
-      "sport": "Soccer",
-      "league": "MLS",
-      "ch": [
-        "FOX",
-        "Apple TV",
-        "FOX One",
-        "FOX Deportes"
-      ],
-      "dur": 120,
-      "_st": {
-        "v": 16.353467561521263,
-        "l": "Quality +16.4 (GFR 83.0-84.5 vs tier1 baseline 160.1 (MLS (USA)))"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": 16.353467561521263,
-      "cat": "club_league",
-      "area": "mens_club_league",
-      "espn": "usa.1",
-      "lgR": 80.07,
-      "_rk": [
-        181,
-        123
       ]
     },
     {
@@ -4128,6 +4128,16 @@
       "detail": "airs on Big Ten Plus \u2014 none in channels.txt"
     },
     {
+      "name": "Buenos Aires Gauchos - Miami Monsters",
+      "league": "MMA",
+      "sport": "Fighting",
+      "time": "19:00",
+      "date": "2026-12-18",
+      "channel": "In Demand 1",
+      "reason": "channel",
+      "detail": "airs on In Demand 1 \u2014 none in channels.txt"
+    },
+    {
       "name": "Wheeling Nailers @ Cincinnati Cyclones",
       "league": "ECHL",
       "sport": "Hockey",
@@ -4193,9 +4203,9 @@
       "sport": "Lacrosse",
       "time": "19:30",
       "date": "2026-12-18",
-      "channel": "FloSports, TSN+, TSN4",
+      "channel": "FloSports, TSN+, TSN5",
       "reason": "channel",
-      "detail": "airs on FloSports, TSN+, TSN4 \u2014 none in channels.txt"
+      "detail": "airs on FloSports, TSN+, TSN5 \u2014 none in channels.txt"
     },
     {
       "name": "Grand Slam of Curling Players' Cup",
@@ -4443,9 +4453,9 @@
       "sport": "Hockey",
       "time": "20:30",
       "date": "2026-12-18",
-      "channel": "TSN+, TSN1, RDS Info",
+      "channel": "TSN+, TSN4, RDS Info",
       "reason": "channel",
-      "detail": "airs on TSN+, TSN1, RDS Info \u2014 none in channels.txt"
+      "detail": "airs on TSN+, TSN4, RDS Info \u2014 none in channels.txt"
     },
     {
       "name": "Victoria Royals @ Vancouver Giants",
@@ -5119,6 +5129,7 @@
         "League One (England)",
         "League One (Scotland)",
         "League Two (England)",
+        "Liga Nacional (Honduras)",
         "MLS (USA)",
         "Primera A (Colombia)",
         "Pro League (Belgium)",
@@ -5324,13 +5335,13 @@
         "Leagues Cup": 80.64,
         "Conmebol Libertadores": 79.92,
         "Conmebol Sudamericana": 79.53,
-        "English Fa Cup": 63.49,
+        "English Fa Cup": 71.31,
         "Carabao Cup": 78.22,
         "Copa De La Reina": 66.42,
-        "Copa Del Rey": 51.87,
+        "Copa Del Rey": 53.15,
         "Club World Cup": 85.3,
         "German Cup": 64.08,
-        "Coppa Italia": 70.33,
+        "Coppa Italia": 71.82,
         "Knvb Beker": 50.27,
         "Uefa Champions League": 89.03,
         "Uefa Europa League": 83.65,
@@ -5527,6 +5538,17 @@
       "country": "USA",
       "confederation": "CONCACAF"
     },
+    "liga-nacional": {
+      "rating": 73.61,
+      "area": "mens_club_league",
+      "fixturesResolved": 0,
+      "fixturesSeen": 1,
+      "gfrLeague": "Liga Nacional",
+      "country": "Honduras",
+      "confederation": "CONCACAF",
+      "rosterMatched": 10,
+      "rosterTotal": 12
+    },
     "league-one": {
       "rating": 75.37,
       "area": "mens_club_league",
@@ -5716,15 +5738,6 @@
       "country": "Switzerland",
       "confederation": "UEFA"
     },
-    "liga-nacional": {
-      "rating": 73.61,
-      "area": "mens_club_league",
-      "gfrLeague": "Liga Nacional",
-      "country": "Honduras",
-      "confederation": "CONCACAF",
-      "rosterMatched": 10,
-      "rosterTotal": 14
-    },
     "liga-mx-femenil": {
       "rating": 71.26,
       "area": "womens_club_league",
@@ -5751,8 +5764,8 @@
       "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
+      "fixturesResolved": 4,
+      "fixturesSeen": 4,
       "rosterCode": "ksa.1"
     },
     "s-per-lig": {
@@ -5962,11 +5975,11 @@
       "rosterTotal": 2
     },
     "coppa-italia": {
-      "rating": 70.33,
+      "rating": 71.82,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 34,
-      "rosterTotal": 46,
+      "rosterTotal": 44,
       "fixturesResolved": 2,
       "fixturesSeen": 2,
       "rosterCode": "ita.coppa_italia"
@@ -6072,21 +6085,21 @@
       "confederation": "AFC"
     },
     "copa-del-rey": {
-      "rating": 51.87,
+      "rating": 53.15,
       "area": "mens_club_competition",
-      "rosterMatched": 40,
-      "rosterTotal": 122,
+      "rosterMatched": 44,
+      "rosterTotal": 126,
       "rosterCode": "esp.copa_del_rey",
       "fixturesResolved": 7,
       "fixturesSeen": 16,
       "confederation": "UEFA"
     },
     "fa-cup": {
-      "rating": 63.49,
+      "rating": 71.31,
       "area": "mens_club_competition",
       "confederation": "UEFA",
-      "rosterMatched": 63,
-      "rosterTotal": 80
+      "rosterMatched": 107,
+      "rosterTotal": 124
     },
     "high-school-football": {
       "rating": 42.3,

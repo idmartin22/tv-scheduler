@@ -2906,6 +2906,68 @@
       ]
     },
     {
+      "id": 85169604,
+      "lgId": 2536,
+      "lgSlug": "ski-freestyle-world-cup",
+      "time": "14:00",
+      "name": "Freeski Halfpipe (Men)",
+      "sport": "Wintersports",
+      "league": "Ski Freestyle World Cup",
+      "ch": [
+        "Peacock",
+        "NBC Sports Network Extra"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "Ski Freestyle World Cup not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
+      "id": 60457666,
+      "lgId": 2536,
+      "lgSlug": "ski-freestyle-world-cup",
+      "time": "14:00",
+      "name": "Freeski Halfpipe (Women)",
+      "sport": "Wintersports",
+      "league": "Ski Freestyle World Cup",
+      "ch": [
+        "Peacock",
+        "NBC Sports Network Extra"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "Ski Freestyle World Cup not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
       "id": 45936441,
       "lgId": 2009,
       "lgSlug": "ncaa-basketball-women",
@@ -6405,26 +6467,6 @@
       "detail": "airs on YouTube US, WWAX, TSN+, TSN5, RDS 2 \u2014 none in channels.txt"
     },
     {
-      "name": "Freeski Halfpipe (Men)",
-      "league": "Ski Freestyle World Cup",
-      "sport": "Wintersports",
-      "time": "14:00",
-      "date": "2026-12-20",
-      "channel": "CBC Gem",
-      "reason": "channel",
-      "detail": "airs on CBC Gem \u2014 none in channels.txt"
-    },
-    {
-      "name": "Freeski Halfpipe (Women)",
-      "league": "Ski Freestyle World Cup",
-      "sport": "Wintersports",
-      "time": "14:00",
-      "date": "2026-12-20",
-      "channel": "CBC Gem",
-      "reason": "channel",
-      "detail": "airs on CBC Gem \u2014 none in channels.txt"
-    },
-    {
       "name": "Idaho State @ North Dakota State",
       "league": "Men's College Basketball",
       "sport": "Basketball",
@@ -6730,9 +6772,9 @@
       "sport": "Hockey",
       "time": "19:00",
       "date": "2026-12-20",
-      "channel": "YouTube US, Vegas 34",
+      "channel": "YouTube US, MyNetworkTV, Vegas 34",
       "reason": "channel",
-      "detail": "airs on YouTube US, Vegas 34 \u2014 none in channels.txt"
+      "detail": "airs on YouTube US, MyNetworkTV, Vegas 34 \u2014 none in channels.txt"
     },
     {
       "name": "Nebraska-Omaha @ Kent State",
@@ -7583,13 +7625,13 @@
         "Leagues Cup": 80.64,
         "Conmebol Libertadores": 79.92,
         "Conmebol Sudamericana": 79.53,
-        "English Fa Cup": 63.49,
+        "English Fa Cup": 71.31,
         "Carabao Cup": 78.22,
         "Copa De La Reina": 66.42,
-        "Copa Del Rey": 51.87,
+        "Copa Del Rey": 53.15,
         "Club World Cup": 85.3,
         "German Cup": 64.08,
-        "Coppa Italia": 70.33,
+        "Coppa Italia": 71.82,
         "Knvb Beker": 50.27,
         "Uefa Champions League": 89.03,
         "Uefa Europa League": 83.65,
@@ -7790,12 +7832,12 @@
       "rating": 73.61,
       "area": "mens_club_league",
       "fixturesResolved": 0,
-      "fixturesSeen": 1,
+      "fixturesSeen": 2,
       "gfrLeague": "Liga Nacional",
       "country": "Honduras",
       "confederation": "CONCACAF",
       "rosterMatched": 10,
-      "rosterTotal": 14
+      "rosterTotal": 12
     },
     "laliga2": {
       "rating": 78.62,
@@ -8048,8 +8090,8 @@
       "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
+      "fixturesResolved": 4,
+      "fixturesSeen": 4,
       "rosterCode": "ksa.1"
     },
     "s-per-lig": {
@@ -8243,11 +8285,11 @@
       "rosterTotal": 2
     },
     "coppa-italia": {
-      "rating": 70.33,
+      "rating": 71.82,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 34,
-      "rosterTotal": 46,
+      "rosterTotal": 44,
       "fixturesResolved": 2,
       "fixturesSeen": 2,
       "rosterCode": "ita.coppa_italia"
@@ -8358,21 +8400,21 @@
       "confederation": "AFC"
     },
     "copa-del-rey": {
-      "rating": 51.87,
+      "rating": 53.15,
       "area": "mens_club_competition",
-      "rosterMatched": 40,
-      "rosterTotal": 122,
+      "rosterMatched": 44,
+      "rosterTotal": 126,
       "rosterCode": "esp.copa_del_rey",
       "fixturesResolved": 7,
       "fixturesSeen": 16,
       "confederation": "UEFA"
     },
     "fa-cup": {
-      "rating": 63.49,
+      "rating": 71.31,
       "area": "mens_club_competition",
       "confederation": "UEFA",
-      "rosterMatched": 63,
-      "rosterTotal": 80
+      "rosterMatched": 107,
+      "rosterTotal": 124
     },
     "high-school-football": {
       "rating": 42.3,
