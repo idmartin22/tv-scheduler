@@ -4580,41 +4580,6 @@
       ]
     },
     {
-      "id": 1503112,
-      "lgId": 1149,
-      "lgSlug": "ncaa-basketball",
-      "time": "15:30",
-      "name": "West Virginia @ Wake Forest",
-      "sport": "Basketball",
-      "league": "Men's College Basketball",
-      "ch": [
-        "ESPN2",
-        "ESPN Unlimited"
-      ],
-      "dur": 120,
-      "_st": {
-        "v": 10.884914135599267,
-        "l": "Quality +10.9 (West Virginia Mountaineers 17.700 vs Wake Forest Demon Deacons 10.100)"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": 10.884914135599267,
-      "_rk": [
-        16,
-        60
-      ]
-    },
-    {
       "id": 12353377,
       "lgId": 2009,
       "lgSlug": "ncaa-basketball-women",
@@ -4674,6 +4639,41 @@
         "l": ""
       },
       "_score": 15
+    },
+    {
+      "id": 85578176,
+      "lgId": 1149,
+      "lgSlug": "ncaa-basketball",
+      "time": "15:45",
+      "name": "West Virginia @ Wake Forest",
+      "sport": "Basketball",
+      "league": "Men's College Basketball",
+      "ch": [
+        "ESPN2",
+        "ESPN Unlimited"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 10.884914135599267,
+        "l": "Quality +10.9 (West Virginia Mountaineers 17.700 vs Wake Forest Demon Deacons 10.100)"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 10.884914135599267,
+      "_rk": [
+        16,
+        60
+      ]
     },
     {
       "id": 5474526,
@@ -5850,20 +5850,20 @@
       ]
     },
     {
-      "id": 52363647,
-      "lgId": 958,
-      "lgSlug": "nba",
-      "time": "18:00",
-      "name": "Portland Trail Blazers @ Charlotte Hornets",
-      "sport": "Basketball",
-      "league": "NBA",
+      "id": 73331493,
+      "lgId": 1421,
+      "lgSlug": "trofeo-de-campeones-de-la-superliga",
+      "time": "17:30",
+      "name": "Belgrano @ River Plate",
+      "sport": "Soccer",
+      "league": "Trofeo de Campeones de la Superliga",
       "ch": [
-        "NBA League Pass"
+        "ViX"
       ],
-      "dur": 150,
+      "dur": 120,
       "_st": {
-        "v": -1.767411300919842,
-        "l": "Quality -1.8 (Portland Trail Blazers 1.600 vs Charlotte Hornets -3.400)"
+        "v": 9.51439784386973,
+        "l": "Quality +9.5 (GFR 82.1-87.5 vs tier1 baseline 163.3 (Liga Profesional (Argentina)))"
       },
       "_sk": {
         "v": 0,
@@ -5877,7 +5877,44 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.767411300919842,
+      "_score": 9.51439784386973,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "arg.trofeo_de_la_campeones",
+      "_rk": [
+        233,
+        54
+      ]
+    },
+    {
+      "id": 52363647,
+      "lgId": 958,
+      "lgSlug": "nba",
+      "time": "18:00",
+      "name": "Portland Trail Blazers @ Charlotte Hornets",
+      "sport": "Basketball",
+      "league": "NBA",
+      "ch": [
+        "NBA League Pass"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": -1.7853626517886445,
+        "l": "Quality -1.8 (Portland Trail Blazers 1.700 vs Charlotte Hornets -3.500)"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -1.7853626517886445,
       "_rk": [
         11,
         23
@@ -6151,43 +6188,6 @@
       "_score": 0
     },
     {
-      "id": 24783024,
-      "lgId": 1421,
-      "lgSlug": "trofeo-de-campeones-de-la-superliga",
-      "time": "18:00",
-      "name": "Belgrano @ River Plate",
-      "sport": "Soccer",
-      "league": "Trofeo de Campeones de la Superliga",
-      "ch": [
-        "ViX"
-      ],
-      "dur": 120,
-      "_st": {
-        "v": 9.51439784386973,
-        "l": "Quality +9.5 (GFR 82.1-87.5 vs tier1 baseline 163.3 (Liga Profesional (Argentina)))"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": 9.51439784386973,
-      "cat": "club_league",
-      "area": "mens_club_league",
-      "espn": "arg.trofeo_de_la_campeones",
-      "_rk": [
-        233,
-        54
-      ]
-    },
-    {
       "id": 3458543,
       "lgId": 1799,
       "lgSlug": "lbprc",
@@ -6300,8 +6300,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -0.6833114323258871,
-        "l": "Quality -0.7 (Orlando Magic -1.600 vs Atlanta Hawks 0.900)"
+        "v": -0.8007876599934362,
+        "l": "Quality -0.8 (Orlando Magic -1.600 vs Atlanta Hawks 0.800)"
       },
       "_sk": {
         "v": 0,
@@ -6315,7 +6315,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -0.6833114323258871,
+      "_score": -0.8007876599934362,
       "_rk": [
         20,
         13
@@ -6713,8 +6713,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -4.42838370565046,
-        "l": "Quality -4.4 (Chicago Bulls -4.500 vs Dallas Mavericks 0.000)"
+        "v": -4.2468001312766654,
+        "l": "Quality -4.2 (Chicago Bulls -4.500 vs Dallas Mavericks 0.200)"
       },
       "_sk": {
         "v": 0,
@@ -6728,7 +6728,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -4.42838370565046,
+      "_score": -4.2468001312766654,
       "_rk": [
         24,
         17
@@ -7012,8 +7012,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 6.550888529886914,
-        "l": "Quality +6.6 (Los Angeles Lakers 4.000 vs Denver Nuggets 1.400)"
+        "v": 6.534573392640516,
+        "l": "Quality +6.5 (Los Angeles Lakers 4.100 vs Denver Nuggets 1.300)"
       },
       "_sk": {
         "v": 0,
@@ -7027,9 +7027,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 6.550888529886914,
+      "_score": 6.534573392640516,
       "_rk": [
-        8,
+        7,
         12
       ]
     },
