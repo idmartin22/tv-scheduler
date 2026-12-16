@@ -79,8 +79,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 15.677233429394814,
-        "l": "Quality +15.7 (San Antonio Spurs 8.700 vs New York Knicks 4.000)"
+        "v": 15.638126009693051,
+        "l": "Quality +15.6 (San Antonio Spurs 8.800 vs New York Knicks 4.100)"
       },
       "_sk": {
         "v": 0,
@@ -94,7 +94,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 15.677233429394814,
+      "_score": 15.638126009693051,
       "_rk": [
         1,
         7
@@ -149,8 +149,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 12.095512556607662,
-        "l": "Quality +12.1 (Miami Heat 2.300 vs Boston Celtics 7.500)"
+        "v": 12.487883683360257,
+        "l": "Quality +12.5 (Miami Heat 2.600 vs Boston Celtics 7.700)"
       },
       "_sk": {
         "v": 0,
@@ -164,9 +164,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 12.095512556607662,
+      "_score": 12.487883683360257,
       "_rk": [
-        11,
+        9,
         2
       ]
     },
@@ -219,8 +219,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 5.426101276245369,
-        "l": "Quality +5.4 (Philadelphia 76ers 0.600 vs Los Angeles Lakers 3.800)"
+        "v": 5.945072697899839,
+        "l": "Quality +5.9 (Philadelphia 76ers 0.900 vs Los Angeles Lakers 4.000)"
       },
       "_sk": {
         "v": 0,
@@ -234,19 +234,149 @@
         "v": 0,
         "l": ""
       },
-      "_score": 5.426101276245369,
+      "_score": 5.945072697899839,
       "_rk": [
-        15,
-        9
+        13,
+        8
+      ]
+    },
+    {
+      "id": 73440296,
+      "lgId": 958,
+      "lgSlug": "nba",
+      "time": "20:00",
+      "name": "Oklahoma City Thunder @ Minnesota Timberwolves",
+      "sport": "Basketball",
+      "league": "NBA",
+      "ch": [
+        "ABC",
+        "ESPN",
+        "ESPN Unlimited"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 13.578352180936992,
+        "l": "Quality +13.6 (Oklahoma City Thunder 4.800 vs Minnesota Timberwolves 6.400)"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 13.578352180936992,
+      "_rk": [
+        5,
+        3
+      ]
+    },
+    {
+      "id": 26870639,
+      "lgId": 1820,
+      "lgSlug": "nfl",
+      "time": "20:15",
+      "name": "Los Angeles Rams @ Seattle Seahawks",
+      "sport": "Football",
+      "league": "NFL",
+      "ch": [
+        "FOX",
+        "FOX One",
+        "FOX Deportes"
+      ],
+      "dur": 180,
+      "_st": {
+        "v": 14.011695906432752,
+        "l": "Quality +14.0 (Los Angeles Rams 4.300 vs Seattle Seahawks 5.000)"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 14.011695906432752,
+      "_rk": [
+        5,
+        4
+      ]
+    },
+    {
+      "id": 2535470,
+      "lgId": 958,
+      "lgSlug": "nba",
+      "time": "22:30",
+      "name": "Denver Nuggets @ Golden State Warriors",
+      "sport": "Basketball",
+      "league": "NBA",
+      "ch": [
+        "ABC",
+        "ESPN",
+        "ESPN Unlimited"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 1.5831987075928917,
+        "l": "Quality +1.6 (Denver Nuggets 1.400 vs Golden State Warriors -0.100)"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 1.5831987075928917,
+      "_rk": [
+        12,
+        18
       ]
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "name": "Riyadh Season Horse Racing",
+      "league": "Horse Racing",
+      "sport": "Equestrian",
+      "time": "07:30",
+      "date": "2026-12-25",
+      "channel": "DAZN US, DAZN Canada",
+      "reason": "marquee",
+      "detail": "Horse Racing is marquee-only and this matchup isn't on the marquee list"
+    },
+    {
+      "name": "Trabzonspor @ Bahcesehir Kol.",
+      "league": "S\u00fcper Lig",
+      "sport": "Basketball",
+      "time": "11:00",
+      "date": "2026-12-25",
+      "channel": "DAZN US, DAZN Canada",
+      "reason": "channel",
+      "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
+    }
+  ],
   "areas": {
     "mens_club_league": {
       "leagues": {
         "Superliga (Denmark)": 79.13,
         "SuperLiga (Romania)": 75.61,
+        "Super Liga (Serbia)": 74.27,
         "2. Bundesliga (Germany)": 78.9,
         "LaLiga 2 (Spain)": 78.62,
         "HNL (Croatia)": 78.33,
@@ -287,7 +417,6 @@
         "Liga Profesional (Argentina)": 81.63,
         "Championship (England)": 81.17,
         "Championship (Scotland)": 66.7,
-        "Super Liga (Serbia)": 74.27,
         "1. Liga (Czechia)": 80.0,
         "1. Liga (Slovakia)": 74.38,
         "1. Liga (Latvia)": 52.71,
@@ -359,6 +488,10 @@
         },
         "SuperLiga (Romania)": {
           "country": "Romania",
+          "confederation": "UEFA"
+        },
+        "Super Liga (Serbia)": {
+          "country": "Serbia",
           "confederation": "UEFA"
         },
         "2. Bundesliga (Germany)": {
@@ -519,10 +652,6 @@
         },
         "Championship (Scotland)": {
           "country": "Scotland",
-          "confederation": "UEFA"
-        },
-        "Super Liga (Serbia)": {
-          "country": "Serbia",
           "confederation": "UEFA"
         },
         "1. Liga (Czechia)": {
@@ -1002,17 +1131,17 @@
     },
     "mens_club_competition": {
       "leagues": {
-        "Afc Champions League Elite": 67.99,
+        "Afc Champions League Elite": 68.02,
         "Copa Do Brazil": 51.44,
         "Caf Champions League": 43.75,
-        "Caf Confederation Cup": 43.2,
+        "Caf Confederation Cup": 43.17,
         "Concacaf Central American Cup": 55.86,
         "Concacaf Champions Cup": 71.72,
         "Leagues Cup": 80.64,
         "Conmebol Libertadores": 79.92,
-        "Conmebol Sudamericana": 79.53,
-        "English Fa Cup": 71.31,
-        "Carabao Cup": 78.22,
+        "Conmebol Sudamericana": 79.54,
+        "English Fa Cup": 71.32,
+        "Carabao Cup": 78.23,
         "Copa De La Reina": 66.42,
         "Copa Del Rey": 53.15,
         "Club World Cup": 85.3,
@@ -1020,7 +1149,7 @@
         "Coppa Italia": 71.82,
         "Knvb Beker": 50.27,
         "Uefa Champions League": 89.03,
-        "Uefa Europa League": 83.65,
+        "Uefa Europa League": 83.64,
         "Uefa Conference League": 76.32,
         "U.S. Open Cup": 54.22,
         "Usl Cup": 57.39
@@ -1117,9 +1246,9 @@
       },
       "label": "Men's club competitions",
       "top": 89.03,
-      "worst": 43.2,
+      "worst": 43.17,
       "anchored": true,
-      "span": 45.83,
+      "span": 45.86,
       "seen": [
         "Coppa Italia"
       ]
@@ -1127,7 +1256,7 @@
     "mens_oneoff": {
       "leagues": {
         "Campeones Cup": 83.57,
-        "Community Shield": 94.95,
+        "Community Shield": 94.97,
         "Trophee Des Champions": 91.88,
         "Uefa Super Cup": 94.4
       },
@@ -1150,10 +1279,10 @@
         }
       },
       "label": "Men's one-off finals",
-      "top": 94.95,
+      "top": 94.97,
       "worst": 83.57,
       "anchored": true,
-      "span": 11.38,
+      "span": 11.4,
       "seen": []
     },
     "womens_club_competition": {
@@ -1197,7 +1326,10 @@
       "rosterTotal": 20,
       "rosterCode": "col.1",
       "fixturesResolved": 1,
-      "fixturesSeen": 1
+      "fixturesSeen": 1,
+      "gfrLeague": "Primera A",
+      "country": "Colombia",
+      "confederation": "CONMEBOL"
     },
     "mls": {
       "rating": 80.07,
@@ -1215,33 +1347,48 @@
       "rating": 73.61,
       "area": "mens_club_league",
       "fixturesResolved": 0,
-      "fixturesSeen": 2
+      "fixturesSeen": 2,
+      "gfrLeague": "Liga Nacional",
+      "country": "Honduras",
+      "confederation": "CONCACAF",
+      "rosterMatched": 10,
+      "rosterTotal": 12
     },
     "laliga2": {
-      "rating": 77.37,
-      "area": "mens_club_competition",
+      "rating": 78.62,
+      "area": "mens_club_league",
       "rosterMatched": 21,
       "rosterTotal": 22,
       "rosterCode": "esp.2",
       "fixturesResolved": 5,
       "fixturesSeen": 5,
+      "gfrLeague": "LaLiga 2",
+      "country": "Spain",
       "confederation": "UEFA"
     },
     "women-s-super-league": {
-      "rating": 84.54,
-      "area": "womens_club_competition",
+      "rating": 63.85,
+      "area": "womens_club_league",
       "rosterMatched": 14,
       "rosterTotal": 14,
       "rosterCode": "eng.w.1",
       "fixturesResolved": 7,
       "fixturesSeen": 7,
+      "gfrLeague": "Women's Super League",
+      "country": "Switzerland",
       "confederation": "UEFA"
     },
     "league-one": {
-      "rating": 59.74,
+      "rating": 75.37,
       "area": "mens_club_league",
-      "fixturesResolved": 0,
-      "fixturesSeen": 3
+      "rosterMatched": 24,
+      "rosterTotal": 24,
+      "rosterCode": "eng.3",
+      "fixturesResolved": 2,
+      "fixturesSeen": 2,
+      "gfrLeague": "League One",
+      "country": "England",
+      "confederation": "UEFA"
     },
     "league-two": {
       "rating": 70.3,
@@ -1250,7 +1397,10 @@
       "rosterTotal": 24,
       "rosterCode": "eng.4",
       "fixturesResolved": 1,
-      "fixturesSeen": 2
+      "fixturesSeen": 2,
+      "gfrLeague": "League Two",
+      "country": "England",
+      "confederation": "UEFA"
     },
     "la-liga": {
       "rating": 86.28,
@@ -1374,6 +1524,8 @@
     "premier-league": {
       "rating": 90.78,
       "area": "mens_club_league",
+      "gfrLeague": "Premier League",
+      "country": "England",
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
@@ -1382,8 +1534,10 @@
       "rosterCode": "eng.1"
     },
     "usl-champ": {
-      "rating": 67.37,
-      "area": "mens_club_competition",
+      "rating": 68.58,
+      "area": "mens_club_league",
+      "gfrLeague": "USL Championship",
+      "country": "USA",
       "confederation": "CONCACAF",
       "rosterMatched": 24,
       "rosterTotal": 25
@@ -1391,6 +1545,8 @@
     "serie-a": {
       "rating": 85.64,
       "area": "mens_club_league",
+      "gfrLeague": "Serie A",
+      "country": "Italy",
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
@@ -1408,15 +1564,26 @@
       "rosterTotal": 30
     },
     "liga-mx": {
-      "rating": 80.21,
-      "area": "mens_club_competition",
+      "rating": 80.01,
+      "area": "mens_club_league",
+      "gfrLeague": "Liga MX",
+      "country": "Mexico",
       "confederation": "CONCACAF",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
+    "super-league": {
+      "rating": 78.84,
+      "area": "mens_club_league",
+      "gfrLeague": "Super League",
+      "country": "Switzerland",
+      "confederation": "UEFA"
+    },
     "liga-mx-femenil": {
-      "rating": 69.77,
-      "area": "womens_club_competition",
+      "rating": 71.26,
+      "area": "womens_club_league",
+      "gfrLeague": "Liga MX Femenil",
+      "country": "Mexico",
       "confederation": "CONCACAF",
       "rosterMatched": 17,
       "rosterTotal": 18
@@ -1424,6 +1591,8 @@
     "liga-portugal": {
       "rating": 81.9,
       "area": "mens_club_league",
+      "gfrLeague": "Liga Portugal",
+      "country": "Portugal",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18,
@@ -1432,52 +1601,74 @@
       "rosterCode": "por.1"
     },
     "pro-league": {
-      "fixturesResolved": 6,
-      "fixturesSeen": 6,
       "rating": 76.55,
       "area": "mens_club_league",
+      "gfrLeague": "Pro League",
+      "country": "Belgium",
+      "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
+      "fixturesResolved": 4,
+      "fixturesSeen": 4,
       "rosterCode": "ksa.1"
     },
     "s-per-lig": {
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
       "rating": 79.37,
       "area": "mens_club_league",
+      "gfrLeague": "Super Lig",
+      "country": "Turkiye",
+      "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
+      "fixturesResolved": 3,
+      "fixturesSeen": 3,
       "rosterCode": "tur.1"
     },
     "ligue-2": {
-      "rating": 76.58,
-      "area": "mens_club_competition",
+      "rating": 76.36,
+      "area": "mens_club_league",
+      "gfrLeague": "Ligue 2",
+      "country": "France",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
     "usl-super-league": {
-      "rating": 58.43,
-      "area": "mens_club_competition",
+      "rating": 62.73,
+      "area": "womens_club_league",
+      "gfrLeague": "USL Super League",
+      "country": "USA",
       "confederation": "CONCACAF",
-      "rosterMatched": 5,
+      "rosterMatched": 8,
       "rosterTotal": 8
     },
     "ligue-1": {
       "rating": 85.3,
-      "area": "mens_club_competition",
+      "area": "mens_club_league",
+      "gfrLeague": "Ligue 1",
+      "country": "France",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
     "serie-b": {
-      "fixturesResolved": 1,
-      "fixturesSeen": 3,
       "rating": 76.13,
       "area": "mens_club_league",
+      "gfrLeague": "Serie B",
+      "country": "Italy",
+      "confederation": "UEFA",
       "rosterMatched": 13,
       "rosterTotal": 20,
+      "fixturesResolved": 1,
+      "fixturesSeen": 3,
       "rosterCode": "ita.2"
+    },
+    "serie-a-women": {
+      "rating": 75.86,
+      "area": "womens_club_league",
+      "gfrLeague": "Serie A Women",
+      "country": "Italy",
+      "confederation": "UEFA"
     },
     "usl-league-one": {
       "rating": 42.72,
@@ -1515,7 +1706,7 @@
       "rosterTotal": 36
     },
     "copa-sudamericana": {
-      "rating": 79.53,
+      "rating": 79.54,
       "area": "mens_club_competition",
       "confederation": "CONMEBOL",
       "rosterMatched": 55,
@@ -1532,13 +1723,13 @@
       "rosterCode": "uefa.europa.conf"
     },
     "english-league-cup": {
-      "rating": 78.22,
+      "rating": 78.23,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 90,
       "rosterTotal": 92,
-      "fixturesResolved": 4,
-      "fixturesSeen": 4,
+      "fixturesResolved": 3,
+      "fixturesSeen": 3,
       "rosterCode": "eng.league_cup"
     },
     "copa-do-brasil": {
@@ -1556,7 +1747,7 @@
       "rosterTotal": 20
     },
     "uefa-europa-league": {
-      "rating": 83.65,
+      "rating": 83.64,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 35,
@@ -1598,7 +1789,7 @@
       "rosterTotal": 42
     },
     "fa-community-shield": {
-      "rating": 94.95,
+      "rating": 94.97,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
@@ -1617,8 +1808,8 @@
       "confederation": "UEFA",
       "rosterMatched": 34,
       "rosterTotal": 44,
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
       "rosterCode": "ita.coppa_italia"
     },
     "dfb-super-cup": {
@@ -1675,8 +1866,9 @@
     },
     "national-league": {
       "rating": 62.58,
-      "area": "mens_club_competition",
-      "confederation": "UEFA",
+      "area": "mens_club_league",
+      "gfrLeague": "National League",
+      "country": "England",
       "rosterMatched": 24,
       "rosterTotal": 24
     },
@@ -1707,7 +1899,7 @@
       "confederation": "AFC"
     },
     "ta-a-de-portugal": {
-      "rating": 50.9,
+      "rating": 50.89,
       "area": "mens_club_competition",
       "rosterMatched": 51,
       "rosterTotal": 146,
@@ -1717,13 +1909,15 @@
       "confederation": "UEFA"
     },
     "a-league-women": {
-      "rating": 72.53,
-      "area": "womens_club_competition",
-      "rosterMatched": 12,
+      "rating": 68.0,
+      "area": "womens_club_league",
+      "rosterMatched": 10,
       "rosterTotal": 12,
       "rosterCode": "aus.1",
       "fixturesResolved": 1,
       "fixturesSeen": 1,
+      "gfrLeague": "A-League Women",
+      "country": "Australia",
       "confederation": "AFC"
     },
     "copa-del-rey": {
@@ -1732,12 +1926,12 @@
       "rosterMatched": 44,
       "rosterTotal": 126,
       "rosterCode": "esp.copa_del_rey",
-      "fixturesResolved": 7,
-      "fixturesSeen": 16,
+      "fixturesResolved": 6,
+      "fixturesSeen": 11,
       "confederation": "UEFA"
     },
     "fa-cup": {
-      "rating": 71.31,
+      "rating": 71.32,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 107,
@@ -1786,7 +1980,7 @@
       "rosterTotal": 10
     },
     "caf-confederation-cup": {
-      "rating": 43.2,
+      "rating": 43.17,
       "area": "mens_club_competition",
       "confederation": "CAF",
       "rosterMatched": 8,
