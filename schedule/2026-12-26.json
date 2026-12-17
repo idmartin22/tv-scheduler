@@ -586,8 +586,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -3.639947437582129,
-        "l": "Quality -3.6 (Portland Trail Blazers 1.500 vs Washington Wizards -5.200)"
+        "v": -3.552199606040708,
+        "l": "Quality -3.6 (Portland Trail Blazers 1.500 vs Washington Wizards -5.100)"
       },
       "_sk": {
         "v": 0,
@@ -601,7 +601,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -3.639947437582129,
+      "_score": -3.552199606040708,
       "_rk": [
         11,
         25
@@ -723,8 +723,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -1.7674113009198422,
-        "l": "Quality -1.8 (Charlotte Hornets -2.600 vs Atlanta Hawks 0.800)"
+        "v": -2.5673013788575174,
+        "l": "Quality -2.6 (Charlotte Hornets -3.400 vs Atlanta Hawks 0.800)"
       },
       "_sk": {
         "v": 0,
@@ -738,7 +738,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.7674113009198422,
+      "_score": -2.5673013788575174,
       "_rk": [
         22,
         14
@@ -887,7 +887,7 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -1.3731931668856765,
+        "v": -1.3854235062376885,
         "l": "Quality -1.4 (Indiana Pacers 2.200 vs Utah Jazz -3.600)"
       },
       "_sk": {
@@ -902,9 +902,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.3731931668856765,
+      "_score": -1.3854235062376885,
       "_rk": [
-        9,
+        10,
         23
       ]
     },
@@ -956,8 +956,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -11.819973718791063,
-        "l": "Quality -11.8 (New Orleans Pelicans -6.100 vs Brooklyn Nets -5.900)"
+        "v": -11.726854891661194,
+        "l": "Quality -11.7 (New Orleans Pelicans -6.000 vs Brooklyn Nets -5.900)"
       },
       "_sk": {
         "v": 0,
@@ -971,7 +971,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -11.819973718791063,
+      "_score": -11.726854891661194,
       "_rk": [
         28,
         27
@@ -1115,7 +1115,7 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -0.0919842312746383,
+        "v": -0.10505581089954011,
         "l": "Quality -0.1 (Toronto Raptors 1.100 vs Orlando Magic -1.200)"
       },
       "_sk": {
@@ -1130,7 +1130,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -0.0919842312746383,
+      "_score": -0.10505581089954011,
       "_rk": [
         12,
         20
@@ -1424,8 +1424,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 0.6291390728476829,
-        "l": "Quality +0.6 (Detroit Pistons 4.400 vs Chicago Bulls -3.900)"
+        "v": 0.7283142389525377,
+        "l": "Quality +0.7 (Detroit Pistons 4.400 vs Chicago Bulls -3.800)"
       },
       "_sk": {
         "v": 0,
@@ -1439,7 +1439,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.6291390728476829,
+      "_score": 0.7283142389525377,
       "_rk": [
         6,
         24
@@ -1458,7 +1458,7 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -1.2746386333771351,
+        "v": -1.2869336835193692,
         "l": "Quality -1.3 (Phoenix Suns -1.400 vs Dallas Mavericks 0.100)"
       },
       "_sk": {
@@ -1473,7 +1473,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.2746386333771351,
+      "_score": -1.2869336835193692,
       "_rk": [
         21,
         18
@@ -1728,8 +1728,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -5.019710906701709,
-        "l": "Quality -5.0 (Memphis Grizzlies 0.600 vs LA Clippers -5.700)"
+        "v": -4.931057124097176,
+        "l": "Quality -4.9 (Memphis Grizzlies 0.700 vs LA Clippers -5.700)"
       },
       "_sk": {
         "v": 0,
@@ -1743,9 +1743,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -5.019710906701709,
+      "_score": -4.931057124097176,
       "_rk": [
-        17,
+        16,
         26
       ]
     },
@@ -2099,6 +2099,16 @@
       "channel": "Sportsnet World, Sportsnet NOW, Sportsnet+",
       "reason": "channel",
       "detail": "airs on Sportsnet World, Sportsnet NOW, Sportsnet+ \u2014 none in channels.txt"
+    },
+    {
+      "name": "America's Day at the Races",
+      "league": "Horse Racing",
+      "sport": "Equestrian",
+      "time": "11:30",
+      "date": "2026-12-26",
+      "channel": "Sling TV, FOX Sports 1, FOX One, FOX Sports Racing",
+      "reason": "marquee",
+      "detail": "Horse Racing is marquee-only and this matchup isn't on the marquee list"
     },
     {
       "name": "America's Day at the Races",
