@@ -86,8 +86,8 @@
       ],
       "dur": 180,
       "_st": {
-        "v": -5.437997724687145,
-        "l": "Quality -5.4 (Houston Texans 2.000 vs Philadelphia Eagles -8.400)"
+        "v": -5.327775672603259,
+        "l": "Quality -5.3 (Houston Texans 2.000 vs Philadelphia Eagles -8.300)"
       },
       "_sk": {
         "v": 0,
@@ -101,7 +101,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -5.437997724687145,
+      "_score": -5.327775672603259,
       "_rk": [
         12,
         28
@@ -677,7 +677,6 @@
         "Bundesliga (Germany)",
         "Championship (England)",
         "Championship (Scotland)",
-        "Ekstraklasa (Poland)",
         "Eredivisie (Netherlands)",
         "League One (England)",
         "League One (Scotland)",
@@ -901,14 +900,14 @@
         "Conmebol Sudamericana": 79.54,
         "English Fa Cup": 71.32,
         "Carabao Cup": 78.23,
-        "Copa De La Reina": 66.42,
-        "Copa Del Rey": 53.15,
+        "Copa De La Reina": 66.45,
+        "Copa Del Rey": 53.16,
         "Club World Cup": 85.3,
         "German Cup": 64.08,
-        "Coppa Italia": 71.82,
+        "Coppa Italia": 71.83,
         "Knvb Beker": 50.27,
-        "Uefa Champions League": 89.05,
-        "Uefa Europa League": 83.64,
+        "Uefa Champions League": 89.06,
+        "Uefa Europa League": 83.63,
         "Uefa Conference League": 76.32,
         "U.S. Open Cup": 54.22,
         "Usl Cup": 57.39
@@ -1004,10 +1003,10 @@
         }
       },
       "label": "Men's club competitions",
-      "top": 89.05,
+      "top": 89.06,
       "worst": 43.17,
       "anchored": true,
-      "span": 45.88,
+      "span": 45.89,
       "seen": []
     },
     "mens_oneoff": {
@@ -1090,7 +1089,7 @@
       "rating": 73.62,
       "area": "mens_club_league",
       "fixturesResolved": 0,
-      "fixturesSeen": 2,
+      "fixturesSeen": 1,
       "gfrLeague": "Liga Nacional",
       "country": "Honduras",
       "confederation": "CONCACAF",
@@ -1139,8 +1138,8 @@
       "rosterMatched": 22,
       "rosterTotal": 24,
       "rosterCode": "eng.4",
-      "fixturesResolved": 1,
-      "fixturesSeen": 2,
+      "fixturesResolved": 0,
+      "fixturesSeen": 1,
       "gfrLeague": "League Two",
       "country": "England",
       "confederation": "UEFA"
@@ -1242,9 +1241,7 @@
       "area": "mens_club_league",
       "gfrLeague": "Ekstraklasa",
       "country": "Poland",
-      "confederation": "UEFA",
-      "fixturesResolved": 1,
-      "fixturesSeen": 1
+      "confederation": "UEFA"
     },
     "scottish-championship": {
       "rating": 66.69,
@@ -1363,8 +1360,8 @@
       "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
+      "fixturesResolved": 2,
+      "fixturesSeen": 2,
       "rosterCode": "ksa.1"
     },
     "s-per-lig": {
@@ -1447,14 +1444,14 @@
       "rosterTotal": 6
     },
     "scottish-league-cup": {
-      "rating": 60.21,
+      "rating": 60.24,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 32,
       "rosterTotal": 45
     },
     "uefa-champions-league": {
-      "rating": 89.05,
+      "rating": 89.06,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 36,
@@ -1472,20 +1469,14 @@
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 31,
-      "rosterTotal": 36,
-      "fixturesResolved": 13,
-      "fixturesSeen": 18,
-      "rosterCode": "uefa.europa.conf"
+      "rosterTotal": 36
     },
     "english-league-cup": {
       "rating": 78.23,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 90,
-      "rosterTotal": 92,
-      "fixturesResolved": 1,
-      "fixturesSeen": 1,
-      "rosterCode": "eng.league_cup"
+      "rosterTotal": 92
     },
     "copa-do-brasil": {
       "rating": 51.44,
@@ -1502,7 +1493,7 @@
       "rosterTotal": 20
     },
     "uefa-europa-league": {
-      "rating": 83.64,
+      "rating": 83.63,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 35,
@@ -1558,7 +1549,7 @@
       "rosterTotal": 2
     },
     "coppa-italia": {
-      "rating": 71.82,
+      "rating": 71.83,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 34,
@@ -1653,12 +1644,9 @@
     "ta-a-de-portugal": {
       "rating": 50.89,
       "area": "mens_club_competition",
+      "confederation": "UEFA",
       "rosterMatched": 51,
-      "rosterTotal": 146,
-      "rosterCode": "por.taca.portugal",
-      "fixturesResolved": 1,
-      "fixturesSeen": 1,
-      "confederation": "UEFA"
+      "rosterTotal": 146
     },
     "a-league-women": {
       "rating": 68.0,
@@ -1673,14 +1661,11 @@
       "confederation": "AFC"
     },
     "copa-del-rey": {
-      "rating": 53.15,
+      "rating": 53.16,
       "area": "mens_club_competition",
+      "confederation": "UEFA",
       "rosterMatched": 44,
-      "rosterTotal": 126,
-      "rosterCode": "esp.copa_del_rey",
-      "fixturesResolved": 3,
-      "fixturesSeen": 4,
-      "confederation": "UEFA"
+      "rosterTotal": 126
     },
     "fa-cup": {
       "rating": 71.32,
@@ -1711,7 +1696,7 @@
       "rosterTotal": 11
     },
     "copa-de-la-reina": {
-      "rating": 66.42,
+      "rating": 66.45,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 30,
@@ -1739,7 +1724,7 @@
       "rosterTotal": 56,
       "rosterCode": "caf.confed",
       "fixturesResolved": 2,
-      "fixturesSeen": 5
+      "fixturesSeen": 4
     },
     "caf-champions-league": {
       "rating": 43.74,
@@ -1782,6 +1767,14 @@
       "area": "mens_club_league",
       "fixturesResolved": 1,
       "fixturesSeen": 1
+    },
+    "concacaf-champions-cup": {
+      "rating": 71.72,
+      "area": "mens_club_competition",
+      "confederation": "CONCACAF",
+      "rosterMatched": 22,
+      "rosterTotal": 27,
+      "rosterCode": "concacaf.champions"
     }
   },
   "confedAnchors": {
