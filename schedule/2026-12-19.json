@@ -42,36 +42,6 @@
       ]
     },
     {
-      "id": 41006190,
-      "lgId": 2181,
-      "lgSlug": "alpine-world-cup",
-      "time": "06:00",
-      "name": "Downhill (Men)",
-      "sport": "Wintersports",
-      "league": "Alpine World Cup",
-      "ch": [
-        "Peacock"
-      ],
-      "dur": 120,
-      "_st": {
-        "v": 0,
-        "l": "Alpine World Cup not yet approved for baseline scoring \u2014 flat mod"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": 0
-    },
-    {
       "id": 29175261,
       "lgId": 2478,
       "lgSlug": "mma",
@@ -219,6 +189,36 @@
       ]
     },
     {
+      "id": 77663688,
+      "lgId": 2181,
+      "lgSlug": "alpine-world-cup",
+      "time": "07:30",
+      "name": "Downhill (Men)",
+      "sport": "Wintersports",
+      "league": "Alpine World Cup",
+      "ch": [
+        "Peacock"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "Alpine World Cup not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
       "id": 82699973,
       "lgId": 271,
       "lgSlug": "womens-super-league",
@@ -250,7 +250,7 @@
       "cat": "club_league",
       "area": "womens_club_league",
       "espn": "eng.w.1",
-      "lgR": 63.83,
+      "lgR": 84.58,
       "_rk": [
         2,
         26
@@ -288,7 +288,7 @@
       "cat": "club_league",
       "area": "womens_club_league",
       "espn": "eng.w.1",
-      "lgR": 63.83,
+      "lgR": 84.58,
       "_rk": [
         22,
         45
@@ -404,7 +404,7 @@
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "ita.1",
-      "lgR": 85.65,
+      "lgR": 85.63,
       "_rk": [
         241,
         301
@@ -618,8 +618,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 5.9007592606794805,
-        "l": "Quality +5.9 (GFR 76.7-77.3 vs tier1 baseline 150.8 (League One (England)))"
+        "v": -20.0,
+        "l": "Quality -20.0 (GFR 37.5 (not rated yet)-37.5 (not rated yet) vs tier4 baseline 140.0 (League One \u2014 league tracked by GFR, but neither team rated yet))"
       },
       "_sk": {
         "v": 0,
@@ -633,14 +633,14 @@
         "v": 0,
         "l": ""
       },
-      "_score": 5.9007592606794805,
+      "_score": -20.0,
       "cat": "club_league",
       "area": "mens_club_league",
-      "espn": "eng.3",
-      "lgR": 75.41,
+      "espn": "sco.3",
+      "lgR": 59.74,
       "_rk": [
-        664,
-        605
+        null,
+        null
       ]
     },
     {
@@ -1223,44 +1223,6 @@
       ]
     },
     {
-      "id": 4478391,
-      "lgId": 357,
-      "lgSlug": "caf-confederation-cup",
-      "time": "11:00",
-      "name": "Al Ahli Tripoli @ Durban City",
-      "sport": "Soccer",
-      "league": "CAF Confederation Cup",
-      "ch": [
-        "beIN SPORTS 6"
-      ],
-      "dur": 120,
-      "_st": {
-        "v": -20.0,
-        "l": "Quality -20.0 (GFR 37.5 (not rated yet)-70.1 vs tier1 baseline 146.9 (PSL (South Africa) \u2014 opponent not in GFR))"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": -20.0,
-      "cat": "club_competition",
-      "area": "mens_club_competition",
-      "espn": "caf.confed",
-      "lgR": 43.17,
-      "_rk": [
-        null,
-        1228
-      ]
-    },
-    {
       "id": 39760585,
       "lgId": 2009,
       "lgSlug": "ncaa-basketball-women",
@@ -1394,7 +1356,7 @@
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "ita.1",
-      "lgR": 85.65,
+      "lgR": 85.63,
       "_rk": [
         27,
         21
@@ -1419,8 +1381,8 @@
       ],
       "dur": 210,
       "_st": {
-        "v": 12.374754420432222,
-        "l": "Quality +12.4 (Iowa Hawkeyes 17.300 vs Tennessee Volunteers 18.900)"
+        "v": 12.309240891682215,
+        "l": "Quality +12.3 (Iowa Hawkeyes 17.200 vs Tennessee Volunteers 18.800)"
       },
       "_sk": {
         "v": 0,
@@ -1434,9 +1396,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 12.374754420432222,
+      "_score": 12.309240891682215,
       "_rk": [
-        15,
+        16,
         12
       ]
     },
@@ -1489,8 +1451,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 13.18287324430242,
-        "l": "Quality +13.2 (Kansas Jayhawks 20.100 vs Ohio State Buckeyes 13.600)"
+        "v": 13.181180078614316,
+        "l": "Quality +13.2 (Kansas Jayhawks 20.000 vs Ohio State Buckeyes 13.700)"
       },
       "_sk": {
         "v": 0,
@@ -1504,10 +1466,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 13.18287324430242,
+      "_score": 13.181180078614316,
       "_rk": [
-        8,
-        37
+        9,
+        38
       ]
     },
     {
@@ -1524,8 +1486,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 6.483962559512888,
-        "l": "Quality +6.5 (Seton Hall Pirates 10.300 vs Georgetown Hoyas 6.400)"
+        "v": 6.441190445337136,
+        "l": "Quality +6.4 (Seton Hall Pirates 10.300 vs Georgetown Hoyas 6.300)"
       },
       "_sk": {
         "v": 0,
@@ -1539,10 +1501,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 6.483962559512888,
+      "_score": 6.441190445337136,
       "_rk": [
         61,
-        89
+        91
       ]
     },
     {
@@ -1559,8 +1521,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -4.068114335755235,
-        "l": "Quality -4.1 (Mercyhurst Lakers -9.600 vs St. Bonaventure Bonnies 1.700)"
+        "v": -4.228616321319845,
+        "l": "Quality -4.2 (Mercyhurst Lakers -9.700 vs St. Bonaventure Bonnies 1.700)"
       },
       "_sk": {
         "v": 0,
@@ -1574,9 +1536,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -4.068114335755235,
+      "_score": -4.228616321319845,
       "_rk": [
-        324,
+        326,
         127
       ]
     },
@@ -1594,7 +1556,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 8.730067906765846,
+        "v": 8.727268800483781,
         "l": "Quality +8.7 (Syracuse Orange 11.100 vs Providence Friars 11.300)"
       },
       "_sk": {
@@ -1609,10 +1571,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 8.730067906765846,
+      "_score": 8.727268800483781,
       "_rk": [
-        56,
-        52
+        55,
+        50
       ]
     },
     {
@@ -1913,7 +1875,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -2.2701585868122516,
+        "v": -2.3340020482316453,
         "l": "Quality -2.3 (Monmouth Hawks -4.700 vs Pennsylvania Quakers 0.400)"
       },
       "_sk": {
@@ -1928,10 +1890,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.2701585868122516,
+      "_score": -2.3340020482316453,
       "_rk": [
-        238,
-        145
+        239,
+        146
       ]
     },
     {
@@ -1948,7 +1910,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 2.5040215056085184,
+        "v": 2.499676039911884,
         "l": "Quality +2.5 (Murray State Racers 8.900 vs Indiana State Sycamores -2.300)"
       },
       "_sk": {
@@ -1963,7 +1925,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 2.5040215056085184,
+      "_score": 2.499676039911884,
       "_rk": [
         73,
         195
@@ -1983,8 +1945,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 6.365746488604835,
-        "l": "Quality +6.4 (South Carolina Gamecocks 6.500 vs Maryland Terrapins 9.900)"
+        "v": 6.441190445337136,
+        "l": "Quality +6.4 (South Carolina Gamecocks 6.600 vs Maryland Terrapins 10.000)"
       },
       "_sk": {
         "v": 0,
@@ -1998,10 +1960,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 6.365746488604835,
+      "_score": 6.441190445337136,
       "_rk": [
-        87,
-        65
+        86,
+        64
       ]
     },
     {
@@ -2018,8 +1980,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -2.719647524047997,
-        "l": "Quality -2.7 (Tennessee Tech Golden Eagles 1.600 vs The Citadel Bulldogs -6.800)"
+        "v": -2.794854168712559,
+        "l": "Quality -2.8 (Tennessee Tech Golden Eagles 1.600 vs The Citadel Bulldogs -6.800)"
       },
       "_sk": {
         "v": 0,
@@ -2033,10 +1995,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.719647524047997,
+      "_score": -2.794854168712559,
       "_rk": [
         130,
-        280
+        281
       ]
     },
     {
@@ -2053,8 +2015,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -17.727583706197066,
-        "l": "Quality -17.7 (Stonehill Skyhawks -9.200 vs unlisted opponent -26.050 (not in BPI pool))"
+        "v": -17.618930710848616,
+        "l": "Quality -17.6 (Stonehill Skyhawks -9.200 vs unlisted opponent -24.950 (not in BPI pool))"
       },
       "_sk": {
         "v": 0,
@@ -2068,9 +2030,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -17.727583706197066,
+      "_score": -17.618930710848616,
       "_rk": [
-        315,
+        318,
         null
       ]
     },
@@ -2088,8 +2050,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -1.8206696495765056,
-        "l": "Quality -1.8 (Ball State Cardinals -5.100 vs Miami (OH) RedHawks 1.700)"
+        "v": -1.873149927750732,
+        "l": "Quality -1.9 (Ball State Cardinals -5.000 vs Miami (OH) RedHawks 1.600)"
       },
       "_sk": {
         "v": 0,
@@ -2103,10 +2065,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.8206696495765056,
+      "_score": -1.873149927750732,
       "_rk": [
-        246,
-        127
+        245,
+        130
       ]
     },
     {
@@ -2464,7 +2426,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 5.341207207401731,
+        "v": 5.337566411818065,
         "l": "Quality +5.3 (Eastern Michigan Eagles -1.500 vs Louisville Cardinals 15.300)"
       },
       "_sk": {
@@ -2479,9 +2441,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 5.341207207401731,
+      "_score": 5.337566411818065,
       "_rk": [
-        175,
+        174,
         28
       ]
     },
@@ -2602,8 +2564,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 2.228184006823067,
-        "l": "Quality +2.2 (Wright State Raiders 4.300 vs Temple Owls 1.600)"
+        "v": 2.1843548874778635,
+        "l": "Quality +2.2 (Wright State Raiders 4.300 vs Temple Owls 1.500)"
       },
       "_sk": {
         "v": 0,
@@ -2617,10 +2579,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 2.228184006823067,
+      "_score": 2.1843548874778635,
       "_rk": [
         106,
-        130
+        132
       ]
     },
     {
@@ -2637,8 +2599,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -4.317830411997316,
-        "l": "Quality -4.3 (Tarleton State Texans -5.200 vs Florida Gulf Coast Eagles -3.200)"
+        "v": -4.43343948597803,
+        "l": "Quality -4.4 (Tarleton State Texans -5.200 vs Florida Gulf Coast Eagles -3.200)"
       },
       "_sk": {
         "v": 0,
@@ -2652,10 +2614,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -4.317830411997316,
+      "_score": -4.43343948597803,
       "_rk": [
         248,
-        205
+        206
       ]
     },
     {
@@ -2672,8 +2634,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -6.315559021933963,
-        "l": "Quality -6.3 (Presbyterian Blue Hose -3.800 vs Navy Midshipmen -8.600)"
+        "v": -6.4816711325598675,
+        "l": "Quality -6.5 (Presbyterian Blue Hose -3.800 vs Navy Midshipmen -8.600)"
       },
       "_sk": {
         "v": 0,
@@ -2687,10 +2649,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -6.315559021933963,
+      "_score": -6.4816711325598675,
       "_rk": [
-        214,
-        307
+        217,
+        309
       ]
     },
     {
@@ -2707,8 +2669,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -4.617489703487813,
-        "l": "Quality -4.6 (Coppin State Eagles -11.900 vs Saint Joseph's Hawks 2.900)"
+        "v": -4.791880024129852,
+        "l": "Quality -4.8 (Coppin State Eagles -12.000 vs Saint Joseph's Hawks 2.900)"
       },
       "_sk": {
         "v": 0,
@@ -2722,10 +2684,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -4.617489703487813,
+      "_score": -4.791880024129852,
       "_rk": [
         345,
-        115
+        112
       ]
     },
     {
@@ -2742,7 +2704,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 2.89807507530202,
+        "v": 2.893827480454409,
         "l": "Quality +2.9 (Kennesaw State Owls 1.300 vs South Florida Bulls 6.300)"
       },
       "_sk": {
@@ -2757,10 +2719,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 2.89807507530202,
+      "_score": 2.893827480454409,
       "_rk": [
-        135,
-        93
+        134,
+        91
       ]
     },
     {
@@ -2777,8 +2739,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -6.465388667679211,
-        "l": "Quality -6.5 (Abilene Christian Wildcats -6.000 vs Stetson Hatters -6.700)"
+        "v": -6.584082714888961,
+        "l": "Quality -6.6 (Abilene Christian Wildcats -5.900 vs Stetson Hatters -6.700)"
       },
       "_sk": {
         "v": 0,
@@ -2792,10 +2754,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -6.465388667679211,
+      "_score": -6.584082714888961,
       "_rk": [
-        269,
-        279
+        266,
+        280
       ]
     },
     {
@@ -2812,8 +2774,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -9.761640874074683,
-        "l": "Quality -9.8 (West Florida Argonauts -9.000 vs West Georgia Wolves -10.300)"
+        "v": -10.014870722913535,
+        "l": "Quality -10.0 (West Florida Argonauts -9.100 vs West Georgia Wolves -10.200)"
       },
       "_sk": {
         "v": 0,
@@ -2827,9 +2789,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -9.761640874074683,
+      "_score": -10.014870722913535,
       "_rk": [
-        313,
+        317,
         334
       ]
     },
@@ -2847,7 +2809,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -2.6697043087995813,
+        "v": -2.743648377548013,
         "l": "Quality -2.7 (Mercer Bears -3.600 vs Chattanooga Mocs -1.500)"
       },
       "_sk": {
@@ -2862,10 +2824,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.6697043087995813,
+      "_score": -2.743648377548013,
       "_rk": [
         211,
-        175
+        174
       ]
     },
     {
@@ -2882,7 +2844,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -1.271294281843928,
+        "v": -1.3098862249407266,
         "l": "Quality -1.3 (Buffalo Bulls -2.700 vs Ohio Bobcats 0.400)"
       },
       "_sk": {
@@ -2897,10 +2859,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.271294281843928,
+      "_score": -1.3098862249407266,
       "_rk": [
-        199,
-        145
+        200,
+        146
       ]
     },
     {
@@ -2917,8 +2879,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 0.6519697280490593,
-        "l": "Quality +0.7 (Bowling Green Falcons -2.700 vs Akron Zips 4.600)"
+        "v": 0.6865794134162678,
+        "l": "Quality +0.7 (Bowling Green Falcons -2.600 vs Akron Zips 4.600)"
       },
       "_sk": {
         "v": 0,
@@ -2932,10 +2894,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.6519697280490593,
+      "_score": 0.6865794134162678,
       "_rk": [
         199,
-        105
+        104
       ]
     },
     {
@@ -3633,8 +3595,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -16.778662616477156,
-        "l": "Quality -16.8 (Purdue Fort Wayne Mastodons -7.300 vs unlisted opponent -26.050 (not in BPI pool))"
+        "v": -16.697226469886786,
+        "l": "Quality -16.7 (Purdue Fort Wayne Mastodons -7.400 vs unlisted opponent -24.950 (not in BPI pool))"
       },
       "_sk": {
         "v": 0,
@@ -3648,10 +3610,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -16.778662616477156,
+      "_score": -16.697226469886786,
       "_rk": [
         null,
-        292
+        294
       ]
     },
     {
@@ -3698,8 +3660,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -2.3201018020606674,
-        "l": "Quality -2.3 (Texas Southern Tigers -11.200 vs Texas State Bobcats 6.800)"
+        "v": -2.3340020482316453,
+        "l": "Quality -2.3 (Texas Southern Tigers -11.100 vs Texas State Bobcats 6.800)"
       },
       "_sk": {
         "v": 0,
@@ -3713,7 +3675,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.3201018020606674,
+      "_score": -2.3340020482316453,
       "_rk": [
         340,
         85
@@ -3732,8 +3694,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -1.2213510665955116,
-        "l": "Quality -1.2 (Lafayette Leopards -7.000 vs Penn State Nittany Lions 4.800)"
+        "v": -1.3098862249407264,
+        "l": "Quality -1.3 (Lafayette Leopards -7.000 vs Penn State Nittany Lions 4.700)"
       },
       "_sk": {
         "v": 0,
@@ -3747,10 +3709,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.2213510665955116,
+      "_score": -1.3098862249407264,
       "_rk": [
         288,
-        101
+        103
       ]
     },
     {
@@ -3767,7 +3729,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 9.636391117060903,
+        "v": 9.633817113731592,
         "l": "Quality +9.6 (North Carolina Tar Heels 12.300 vs Kentucky Wildcats 12.400)"
       },
       "_sk": {
@@ -3782,10 +3744,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 9.636391117060903,
+      "_score": 9.633817113731592,
       "_rk": [
-        46,
-        45
+        45,
+        44
       ]
     },
     {
@@ -3884,7 +3846,7 @@
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "ita.1",
-      "lgR": 85.65,
+      "lgR": 85.63,
       "_rk": [
         52,
         36
@@ -3983,8 +3945,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -13.931899347317437,
-        "l": "Quality -13.9 (UT Martin Skyhawks -1.600 vs unlisted opponent -26.050 (not in BPI pool))"
+        "v": -13.778496373507668,
+        "l": "Quality -13.8 (UT Martin Skyhawks -1.700 vs unlisted opponent -24.950 (not in BPI pool))"
       },
       "_sk": {
         "v": 0,
@@ -3998,10 +3960,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -13.931899347317437,
+      "_score": -13.778496373507668,
       "_rk": [
         null,
-        179
+        184
       ]
     },
     {
@@ -4018,8 +3980,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -9.661754443577848,
-        "l": "Quality -9.7 (Morgan State Bears -14.700 vs Longwood Lancers -4.400)"
+        "v": -9.912459140584447,
+        "l": "Quality -9.9 (Morgan State Bears -14.800 vs Longwood Lancers -4.300)"
       },
       "_sk": {
         "v": 0,
@@ -4033,7 +3995,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -9.661754443577848,
+      "_score": -9.912459140584447,
       "_rk": [
         359,
         234
@@ -4053,8 +4015,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -2.619761093551165,
-        "l": "Quality -2.6 (Rice Owls -1.500 vs Denver Pioneers -3.500)"
+        "v": -2.6924425863834673,
+        "l": "Quality -2.7 (Rice Owls -1.500 vs Denver Pioneers -3.500)"
       },
       "_sk": {
         "v": 0,
@@ -4068,10 +4030,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.619761093551165,
+      "_score": -2.6924425863834673,
       "_rk": [
-        175,
-        209
+        174,
+        210
       ]
     },
     {
@@ -4088,8 +4050,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -7.564139403144368,
-        "l": "Quality -7.6 (Eastern Illinois Panthers -13.200 vs Northern Illinois Huskies -1.700)"
+        "v": -7.710610120508971,
+        "l": "Quality -7.7 (Eastern Illinois Panthers -13.100 vs Northern Illinois Huskies -1.700)"
       },
       "_sk": {
         "v": 0,
@@ -4103,10 +4065,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -7.564139403144368,
+      "_score": -7.710610120508971,
       "_rk": [
-        356,
-        185
+        355,
+        184
       ]
     },
     {
@@ -4123,8 +4085,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 9.36055361827545,
-        "l": "Quality +9.4 (VCU Rams 12.800 vs Mississippi State Bulldogs 11.200)"
+        "v": 9.357911105351821,
+        "l": "Quality +9.4 (VCU Rams 12.700 vs Mississippi State Bulldogs 11.300)"
       },
       "_sk": {
         "v": 0,
@@ -4138,10 +4100,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 9.36055361827545,
+      "_score": 9.357911105351821,
       "_rk": [
-        42,
-        55
+        43,
+        50
       ]
     },
     {
@@ -4158,8 +4120,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -6.665161528672877,
-        "l": "Quality -6.7 (Bellarmine Knights -7.000 vs Austin Peay Governors -6.100)"
+        "v": -6.788905879547144,
+        "l": "Quality -6.8 (Bellarmine Knights -6.900 vs Austin Peay Governors -6.100)"
       },
       "_sk": {
         "v": 0,
@@ -4173,9 +4135,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -6.665161528672877,
+      "_score": -6.788905879547144,
       "_rk": [
-        288,
+        287,
         270
       ]
     },
@@ -4193,8 +4155,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -1.7707264343280895,
-        "l": "Quality -1.8 (James Madison Dukes 2.200 vs Southern Miss Golden Eagles -5.500)"
+        "v": -1.8219441365861861,
+        "l": "Quality -1.8 (James Madison Dukes 2.300 vs Southern Miss Golden Eagles -5.600)"
       },
       "_sk": {
         "v": 0,
@@ -4208,10 +4170,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.7707264343280895,
+      "_score": -1.8219441365861861,
       "_rk": [
-        120,
-        258
+        119,
+        260
       ]
     },
     {
@@ -4228,7 +4190,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 2.7798590043939693,
+        "v": 2.7755820482916516,
         "l": "Quality +2.8 (Butler Bulldogs 7.500 vs Georgia Tech Yellow Jackets -0.200)"
       },
       "_sk": {
@@ -4243,10 +4205,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 2.7798590043939693,
+      "_score": 2.7755820482916516,
       "_rk": [
         80,
-        157
+        156
       ]
     },
     {
@@ -4480,8 +4442,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -3.6685686137679054,
-        "l": "Quality -3.7 (Georgia Southern Eagles -6.800 vs Arkansas State Red Wolves -0.300)"
+        "v": -3.7165584096743864,
+        "l": "Quality -3.7 (Georgia Southern Eagles -6.800 vs Arkansas State Red Wolves -0.200)"
       },
       "_sk": {
         "v": 0,
@@ -4495,10 +4457,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -3.6685686137679054,
+      "_score": -3.7165584096743864,
       "_rk": [
-        280,
-        158
+        281,
+        156
       ]
     },
     {
@@ -4585,8 +4547,8 @@
       ],
       "dur": 210,
       "_st": {
-        "v": 11.493614931237719,
-        "l": "Quality +11.5 (Boise State Broncos 9.200 vs Texas Longhorns 24.400)"
+        "v": 11.462240989885101,
+        "l": "Quality +11.5 (Boise State Broncos 9.200 vs Texas Longhorns 24.300)"
       },
       "_sk": {
         "v": 0,
@@ -4600,7 +4562,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 11.493614931237719,
+      "_score": 11.462240989885101,
       "_rk": [
         36,
         4
@@ -4655,8 +4617,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -4.51760327299098,
-        "l": "Quality -4.5 (Alabama A&M Bulldogs -8.200 vs Tennessee State Tigers -0.600)"
+        "v": -4.6382626506362135,
+        "l": "Quality -4.6 (Alabama A&M Bulldogs -8.200 vs Tennessee State Tigers -0.600)"
       },
       "_sk": {
         "v": 0,
@@ -4670,9 +4632,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -4.51760327299098,
+      "_score": -4.6382626506362135,
       "_rk": [
-        301,
+        302,
         163
       ]
     },
@@ -4690,8 +4652,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 5.735260777095234,
-        "l": "Quality +5.7 (SMU Mustangs 10.000 vs UNLV Rebels 4.800)"
+        "v": 5.771132996414842,
+        "l": "Quality +5.8 (SMU Mustangs 10.100 vs UNLV Rebels 4.800)"
       },
       "_sk": {
         "v": 0,
@@ -4705,7 +4667,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 5.735260777095234,
+      "_score": 5.771132996414842,
       "_rk": [
         63,
         101
@@ -4787,8 +4749,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 10.700335755233358,
-        "l": "Quality +10.7 (West Virginia Mountaineers 17.200 vs Wake Forest Demon Deacons 10.200)"
+        "v": 10.658610859142154,
+        "l": "Quality +10.7 (West Virginia Mountaineers 17.100 vs Wake Forest Demon Deacons 10.200)"
       },
       "_sk": {
         "v": 0,
@@ -4802,9 +4764,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 10.700335755233358,
+      "_score": 10.658610859142154,
       "_rk": [
-        22,
+        23,
         62
       ]
     },
@@ -4853,8 +4815,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -13.082864688094357,
-        "l": "Quality -13.1 (Yale Bulldogs 0.100 vs unlisted opponent -26.050 (not in BPI pool))"
+        "v": -12.85679213254584,
+        "l": "Quality -12.9 (Yale Bulldogs 0.100 vs unlisted opponent -24.950 (not in BPI pool))"
       },
       "_sk": {
         "v": 0,
@@ -4868,10 +4830,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -13.082864688094357,
+      "_score": -12.85679213254584,
       "_rk": [
         null,
-        149
+        151
       ]
     },
     {
@@ -4888,8 +4850,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -5.916013299946635,
-        "l": "Quality -5.9 (Queens University Royals -1.800 vs North Alabama Lions -9.800)"
+        "v": -6.020819012078955,
+        "l": "Quality -6.0 (Queens University Royals -1.800 vs North Alabama Lions -9.700)"
       },
       "_sk": {
         "v": 0,
@@ -4903,10 +4865,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -5.916013299946635,
+      "_score": -6.020819012078955,
       "_rk": [
         187,
-        327
+        326
       ]
     },
     {
@@ -4923,8 +4885,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 10.660930398264005,
-        "l": "Quality +10.7 (Wisconsin Badgers 9.800 vs Auburn Tigers 17.500)"
+        "v": 10.619195715087901,
+        "l": "Quality +10.6 (Wisconsin Badgers 9.800 vs Auburn Tigers 17.400)"
       },
       "_sk": {
         "v": 0,
@@ -4938,10 +4900,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 10.660930398264005,
+      "_score": 10.619195715087901,
       "_rk": [
-        67,
-        19
+        66,
+        20
       ]
     },
     {
@@ -4958,8 +4920,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -2.6697043087995813,
-        "l": "Quality -2.7 (Marshall Thundering Herd 0.100 vs Louisiana Ragin' Cajuns -5.200)"
+        "v": -2.6924425863834673,
+        "l": "Quality -2.7 (Marshall Thundering Herd 0.200 vs Louisiana Ragin' Cajuns -5.200)"
       },
       "_sk": {
         "v": 0,
@@ -4973,7 +4935,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.6697043087995813,
+      "_score": -2.6924425863834673,
       "_rk": [
         149,
         248
@@ -4993,8 +4955,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 0.13970008744750714,
-        "l": "Quality +0.1 (App State Mountaineers 2.200 vs Louisiana Tech Bulldogs -1.600)"
+        "v": 0.17418254071098538,
+        "l": "Quality +0.2 (App State Mountaineers 2.200 vs Louisiana Tech Bulldogs -1.500)"
       },
       "_sk": {
         "v": 0,
@@ -5008,10 +4970,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.13970008744750714,
+      "_score": 0.17418254071098538,
       "_rk": [
         120,
-        179
+        174
       ]
     },
     {
@@ -5028,7 +4990,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 0.37613222926360823,
+        "v": 0.3712582609822479,
         "l": "Quality +0.4 (Western Carolina Catamounts -0.800 vs Furman Paladins 2.000)"
       },
       "_sk": {
@@ -5043,10 +5005,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.37613222926360823,
+      "_score": 0.3712582609822479,
       "_rk": [
         165,
-        122
+        124
       ]
     },
     {
@@ -5063,8 +5025,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -3.86834147476157,
-        "l": "Quality -3.9 (UNC Greensboro Spartans -5.800 vs East Tennessee State Buccaneers -1.700)"
+        "v": -3.972587365497116,
+        "l": "Quality -4.0 (UNC Greensboro Spartans -5.800 vs East Tennessee State Buccaneers -1.700)"
       },
       "_sk": {
         "v": 0,
@@ -5078,10 +5040,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -3.86834147476157,
+      "_score": -3.972587365497116,
       "_rk": [
         264,
-        185
+        184
       ]
     },
     {
@@ -5344,7 +5306,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 4.513694711045377,
+        "v": 4.509848386678762,
         "l": "Quality +4.5 (Quinnipiac Bobcats -6.800 vs UCLA Bruins 18.500)"
       },
       "_sk": {
@@ -5359,9 +5321,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 4.513694711045377,
+      "_score": 4.509848386678762,
       "_rk": [
-        280,
+        281,
         14
       ]
     },
@@ -5378,8 +5340,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 4.040830427413175,
-        "l": "Quality +4.0 (Jacksonville Dolphins -5.400 vs USC Trojans 15.900)"
+        "v": 4.076281802081984,
+        "l": "Quality +4.1 (Jacksonville Dolphins -5.400 vs USC Trojans 16.000)"
       },
       "_sk": {
         "v": 0,
@@ -5393,7 +5355,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 4.040830427413175,
+      "_score": 4.076281802081984,
       "_rk": [
         256,
         27
@@ -5413,8 +5375,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -1.3711807123407602,
-        "l": "Quality -1.4 (McNeese Cowboys 3.000 vs Northwestern State Demons -5.500)"
+        "v": -1.4635035984343645,
+        "l": "Quality -1.5 (McNeese Cowboys 2.900 vs Northwestern State Demons -5.500)"
       },
       "_sk": {
         "v": 0,
@@ -5428,7 +5390,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.3711807123407602,
+      "_score": -1.4635035984343645,
       "_rk": [
         112,
         258
@@ -5448,8 +5410,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -13.931899347317437,
-        "l": "Quality -13.9 (Lamar Cardinals -1.600 vs unlisted opponent -26.050 (not in BPI pool))"
+        "v": -13.727290582343121,
+        "l": "Quality -13.7 (Lamar Cardinals -1.600 vs unlisted opponent -24.950 (not in BPI pool))"
       },
       "_sk": {
         "v": 0,
@@ -5463,9 +5425,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -13.931899347317437,
+      "_score": -13.727290582343121,
       "_rk": [
-        179,
+        180,
         null
       ]
     },
@@ -5483,8 +5445,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -7.314423326902287,
-        "l": "Quality -7.3 (LSU New Orleans Privateers -10.600 vs Houston Christian Huskies -3.800)"
+        "v": -7.454581164686242,
+        "l": "Quality -7.5 (LSU New Orleans Privateers -10.500 vs Houston Christian Huskies -3.800)"
       },
       "_sk": {
         "v": 0,
@@ -5498,10 +5460,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -7.314423326902287,
+      "_score": -7.454581164686242,
       "_rk": [
-        338,
-        214
+        337,
+        217
       ]
     },
     {
@@ -5518,8 +5480,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -7.963685125131699,
-        "l": "Quality -8.0 (Morehead State Eagles -9.800 vs UNC Asheville Bulldogs -5.900)"
+        "v": -8.22266803215443,
+        "l": "Quality -8.2 (Morehead State Eagles -9.800 vs UNC Asheville Bulldogs -6.000)"
       },
       "_sk": {
         "v": 0,
@@ -5533,10 +5495,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -7.963685125131699,
+      "_score": -8.22266803215443,
       "_rk": [
-        327,
-        267
+        329,
+        269
       ]
     },
     {
@@ -5553,8 +5515,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 7.0750429140531415,
-        "l": "Quality +7.1 (Virginia Tech Hokies 11.300 vs UCF Knights 6.900)"
+        "v": 7.032417606150924,
+        "l": "Quality +7.0 (Virginia Tech Hokies 11.200 vs UCF Knights 6.900)"
       },
       "_sk": {
         "v": 0,
@@ -5568,9 +5530,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 7.0750429140531415,
+      "_score": 7.032417606150924,
       "_rk": [
-        52,
+        54,
         84
       ]
     },
@@ -5587,8 +5549,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -5.31669471696564,
-        "l": "Quality -5.3 (Sacramento State Hornets -6.200 vs Fresno State Bulldogs -4.200)"
+        "v": -5.45755530926895,
+        "l": "Quality -5.5 (Sacramento State Hornets -6.200 vs Fresno State Bulldogs -4.200)"
       },
       "_sk": {
         "v": 0,
@@ -5602,10 +5564,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -5.31669471696564,
+      "_score": -5.45755530926895,
       "_rk": [
         271,
-        226
+        227
       ]
     },
     {
@@ -5622,8 +5584,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -5.56641079320772,
-        "l": "Quality -5.6 (Coastal Carolina Chanticleers -5.600 vs Troy Trojans -5.300)"
+        "v": -5.7135842650916775,
+        "l": "Quality -5.7 (Coastal Carolina Chanticleers -5.600 vs Troy Trojans -5.300)"
       },
       "_sk": {
         "v": 0,
@@ -5637,9 +5599,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -5.56641079320772,
+      "_score": -5.7135842650916775,
       "_rk": [
-        261,
+        260,
         253
       ]
     },
@@ -5657,8 +5619,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -2.9693636002900785,
-        "l": "Quality -3.0 (Old Dominion Monarchs -0.400 vs South Alabama Jaguars -5.300)"
+        "v": -3.050883124535289,
+        "l": "Quality -3.1 (Old Dominion Monarchs -0.400 vs South Alabama Jaguars -5.300)"
       },
       "_sk": {
         "v": 0,
@@ -5672,9 +5634,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.9693636002900785,
+      "_score": -3.050883124535289,
       "_rk": [
-        159,
+        161,
         253
       ]
     },
@@ -5759,7 +5721,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 13.458710743087872,
+        "v": 13.457086086994085,
         "l": "Quality +13.5 (Gonzaga Bulldogs 16.800 vs Michigan State Spartans 17.600)"
       },
       "_sk": {
@@ -5774,9 +5736,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 13.458710743087872,
+      "_score": 13.457086086994085,
       "_rk": [
-        23,
+        24,
         18
       ]
     },
@@ -5794,8 +5756,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -9.91147051981993,
-        "l": "Quality -9.9 (Nicholls Colonels -9.800 vs Incarnate Word Cardinals -9.800)"
+        "v": -10.219693887571724,
+        "l": "Quality -10.2 (Nicholls Colonels -9.900 vs Incarnate Word Cardinals -9.800)"
       },
       "_sk": {
         "v": 0,
@@ -5809,10 +5771,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -9.91147051981993,
+      "_score": -10.219693887571724,
       "_rk": [
-        327,
-        327
+        331,
+        329
       ]
     },
     {
@@ -5829,8 +5791,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -6.565275098176045,
-        "l": "Quality -6.6 (Southeast Missouri State Redhawks -8.200 vs Lipscomb Bisons -4.700)"
+        "v": -6.7377000883825975,
+        "l": "Quality -6.7 (Southeast Missouri State Redhawks -8.200 vs Lipscomb Bisons -4.700)"
       },
       "_sk": {
         "v": 0,
@@ -5844,10 +5806,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -6.565275098176045,
+      "_score": -6.7377000883825975,
       "_rk": [
-        301,
-        238
+        302,
+        239
       ]
     },
     {
@@ -5864,7 +5826,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 0.5337536571410089,
+        "v": 0.5289188371992579,
         "l": "Quality +0.5 (Holy Cross Crusaders -13.000 vs TCU Horned Frogs 14.600)"
       },
       "_sk": {
@@ -5879,7 +5841,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.5337536571410089,
+      "_score": 0.5289188371992579,
       "_rk": [
         354,
         34
@@ -5899,8 +5861,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -3.3189661070289924,
-        "l": "Quality -3.3 (Wofford Terriers -3.900 vs Samford Bulldogs -2.500)"
+        "v": -3.409323662687111,
+        "l": "Quality -3.4 (Wofford Terriers -3.900 vs Samford Bulldogs -2.500)"
       },
       "_sk": {
         "v": 0,
@@ -5914,10 +5876,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -3.3189661070289924,
+      "_score": -3.409323662687111,
       "_rk": [
-        218,
-        196
+        220,
+        198
       ]
     },
     {
@@ -5996,7 +5958,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -0.9716349903534307,
+        "v": -1.0026514779534508,
         "l": "Quality -1.0 (Stephen F. Austin Lumberjacks 1.900 vs UT Rio Grande Valley Vaqueros -3.600)"
       },
       "_sk": {
@@ -6011,9 +5973,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -0.9716349903534307,
+      "_score": -1.0026514779534508,
       "_rk": [
-        125,
+        126,
         211
       ]
     },
@@ -6031,8 +5993,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 8.020771481317544,
-        "l": "Quality +8.0 (Colorado Buffaloes 7.500 vs Purdue Boilermakers 13.100)"
+        "v": 7.978381063452984,
+        "l": "Quality +8.0 (Colorado Buffaloes 7.500 vs Purdue Boilermakers 13.000)"
       },
       "_sk": {
         "v": 0,
@@ -6046,10 +6008,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 8.020771481317544,
+      "_score": 7.978381063452984,
       "_rk": [
         80,
-        40
+        42
       ]
     },
     {
@@ -6132,8 +6094,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -0.7070707070707063,
-        "l": "Quality -0.7 (Portland Trail Blazers 1.800 vs Charlotte Hornets -2.500)"
+        "v": -0.5142083897158316,
+        "l": "Quality -0.5 (Portland Trail Blazers 1.800 vs Charlotte Hornets -2.300)"
       },
       "_sk": {
         "v": 0,
@@ -6147,7 +6109,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -0.7070707070707063,
+      "_score": -0.5142083897158316,
       "_rk": [
         10,
         21
@@ -6167,8 +6129,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -6.5153318829276285,
-        "l": "Quality -6.5 (North Florida Ospreys -8.600 vs UT Arlington Mavericks -4.200)"
+        "v": -6.6864942972180526,
+        "l": "Quality -6.7 (North Florida Ospreys -8.600 vs UT Arlington Mavericks -4.200)"
       },
       "_sk": {
         "v": 0,
@@ -6182,10 +6144,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -6.5153318829276285,
+      "_score": -6.6864942972180526,
       "_rk": [
-        307,
-        226
+        309,
+        227
       ]
     },
     {
@@ -6202,8 +6164,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -7.863798694634866,
-        "l": "Quality -7.9 (SE Louisiana Lions -7.800 vs East Texas A&M Lions -7.700)"
+        "v": -8.069050658660794,
+        "l": "Quality -8.1 (SE Louisiana Lions -7.800 vs East Texas A&M Lions -7.700)"
       },
       "_sk": {
         "v": 0,
@@ -6217,10 +6179,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -7.863798694634866,
+      "_score": -8.069050658660794,
       "_rk": [
         298,
-        297
+        296
       ]
     },
     {
@@ -6236,7 +6198,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 3.4103447159035727,
+        "v": 3.4062243531596916,
         "l": "Quality +3.4 (San Francisco Dons 1.700 vs George Washington Revolutionaries 7.200)"
       },
       "_sk": {
@@ -6251,7 +6213,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 3.4103447159035727,
+      "_score": 3.4062243531596916,
       "_rk": [
         127,
         83
@@ -6271,8 +6233,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 2.9374804322713706,
-        "l": "Quality +2.9 (Dayton Flyers 4.700 vs Liberty Flames 3.000)"
+        "v": 2.8544123364001566,
+        "l": "Quality +2.9 (Dayton Flyers 4.600 vs Liberty Flames 2.900)"
       },
       "_sk": {
         "v": 0,
@@ -6286,9 +6248,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 2.9374804322713706,
+      "_score": 2.8544123364001566,
       "_rk": [
-        103,
+        104,
         112
       ]
     },
@@ -6459,8 +6421,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 13.340494672179819,
-        "l": "Quality +13.3 (Arkansas Razorbacks 14.400 vs Arizona Wildcats 19.700)"
+        "v": 13.417670942939829,
+        "l": "Quality +13.4 (Arkansas Razorbacks 14.600 vs Arizona Wildcats 19.700)"
       },
       "_sk": {
         "v": 0,
@@ -6474,10 +6436,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 13.340494672179819,
+      "_score": 13.417670942939829,
       "_rk": [
-        36,
-        11
+        34,
+        10
       ]
     },
     {
@@ -6494,8 +6456,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 11.724875036436462,
-        "l": "Quality +11.7 (Xavier Musketeers 11.500 vs Marquette Golden Eagles 18.500)"
+        "v": 11.68340460455272,
+        "l": "Quality +11.7 (Xavier Musketeers 11.500 vs Marquette Golden Eagles 18.400)"
       },
       "_sk": {
         "v": 0,
@@ -6509,10 +6471,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 11.724875036436462,
+      "_score": 11.68340460455272,
       "_rk": [
-        49,
-        14
+        48,
+        15
       ]
     },
     {
@@ -6558,8 +6520,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 1.5757575757575768,
-        "l": "Quality +1.6 (Orlando Magic -0.200 vs Atlanta Hawks 1.500)"
+        "v": 1.710310965630115,
+        "l": "Quality +1.7 (Orlando Magic -0.100 vs Atlanta Hawks 1.500)"
       },
       "_sk": {
         "v": 0,
@@ -6573,7 +6535,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 1.5757575757575768,
+      "_score": 1.710310965630115,
       "_rk": [
         17,
         11
@@ -6830,8 +6792,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 0.6913750850184097,
-        "l": "Quality +0.7 (Sam Houston Bearkats 1.000 vs Utah Utes 1.000)"
+        "v": 0.7259945574705206,
+        "l": "Quality +0.7 (Sam Houston Bearkats 1.100 vs Utah Utes 1.000)"
       },
       "_sk": {
         "v": 0,
@@ -6845,10 +6807,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.6913750850184097,
+      "_score": 0.7259945574705206,
       "_rk": [
-        139,
-        139
+        136,
+        140
       ]
     },
     {
@@ -6865,8 +6827,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 11.60665896552841,
-        "l": "Quality +11.6 (NC State Wolfpack 13.200 vs Ole Miss Rebels 16.500)"
+        "v": 11.68340460455272,
+        "l": "Quality +11.7 (NC State Wolfpack 13.300 vs Ole Miss Rebels 16.600)"
       },
       "_sk": {
         "v": 0,
@@ -6880,9 +6842,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 11.60665896552841,
+      "_score": 11.68340460455272,
       "_rk": [
-        39,
+        40,
         25
       ]
     },
@@ -6902,8 +6864,8 @@
       ],
       "dur": 210,
       "_st": {
-        "v": 14.238703339882122,
-        "l": "Quality +14.2 (Texas Tech Red Raiders 17.700 vs Miami Hurricanes 24.000)"
+        "v": 14.308160659923402,
+        "l": "Quality +14.3 (Texas Tech Red Raiders 17.900 vs Miami Hurricanes 24.000)"
       },
       "_sk": {
         "v": 0,
@@ -6917,7 +6879,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 14.238703339882122,
+      "_score": 14.308160659923402,
       "_rk": [
         14,
         5
@@ -6937,8 +6899,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 1.7553197231908648,
-        "l": "Quality +1.8 (Washington State Cougars 0.000 vs Seattle U Redhawks 4.700)"
+        "v": 1.7902034469353385,
+        "l": "Quality +1.8 (Washington State Cougars -0.000 vs Seattle U Redhawks 4.800)"
       },
       "_sk": {
         "v": 0,
@@ -6952,10 +6914,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 1.7553197231908648,
+      "_score": 1.7902034469353385,
       "_rk": [
         153,
-        103
+        101
       ]
     },
     {
@@ -6971,8 +6933,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -3.333333333333332,
-        "l": "Quality -3.3 (Chicago Bulls -3.400 vs Dallas Mavericks 0.100)"
+        "v": -3.152909336941812,
+        "l": "Quality -3.2 (Chicago Bulls -3.300 vs Dallas Mavericks 0.200)"
       },
       "_sk": {
         "v": 0,
@@ -6986,7 +6948,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -3.333333333333332,
+      "_score": -3.152909336941812,
       "_rk": [
         23,
         16
@@ -7006,8 +6968,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 9.478769689183501,
-        "l": "Quality +9.5 (Villanova Wildcats 10.900 vs Creighton Bluejays 13.400)"
+        "v": 9.47615653751458,
+        "l": "Quality +9.5 (Villanova Wildcats 10.800 vs Creighton Bluejays 13.500)"
       },
       "_sk": {
         "v": 0,
@@ -7021,10 +6983,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 9.478769689183501,
+      "_score": 9.47615653751458,
       "_rk": [
-        58,
-        38
+        56,
+        39
       ]
     },
     {
@@ -7041,7 +7003,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 0.7701857989571101,
+        "v": 0.7654097015247731,
         "l": "Quality +0.8 (Wyoming Cowboys 6.400 vs Portland Pilots -4.200)"
       },
       "_sk": {
@@ -7056,10 +7018,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.7701857989571101,
+      "_score": 0.7654097015247731,
       "_rk": [
         89,
-        226
+        227
       ]
     },
     {
@@ -7122,6 +7084,36 @@
         "l": ""
       },
       "_score": 30
+    },
+    {
+      "id": 32498792,
+      "lgId": 2037,
+      "lgSlug": "high-school-football",
+      "time": "20:00",
+      "name": "Katy at Allen",
+      "sport": "Football",
+      "league": "High School Football",
+      "ch": [
+        "NBC"
+      ],
+      "dur": 210,
+      "_st": {
+        "v": 0,
+        "l": "High School Football not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
     },
     {
       "id": 33824384,
@@ -7201,7 +7193,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 10.582119684325306,
+        "v": 10.57978057103365,
         "l": "Quality +10.6 (DePaul Blue Demons 9.800 vs St. John's Red Storm 17.300)"
       },
       "_sk": {
@@ -7216,10 +7208,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 10.582119684325306,
+      "_score": 10.57978057103365,
       "_rk": [
-        67,
-        21
+        66,
+        22
       ]
     },
     {
@@ -7235,7 +7227,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 9.3999589752448,
+        "v": 9.397326249406074,
         "l": "Quality +9.4 (Utah State Aggies 17.700 vs Tulsa Golden Hurricane 6.400)"
       },
       "_sk": {
@@ -7250,7 +7242,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 9.3999589752448,
+      "_score": 9.397326249406074,
       "_rk": [
         16,
         89
@@ -7330,8 +7322,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 6.787878787878788,
-        "l": "Quality +6.8 (Los Angeles Lakers 4.600 vs Denver Nuggets 1.000)"
+        "v": 6.620294599018004,
+        "l": "Quality +6.6 (Los Angeles Lakers 4.400 vs Denver Nuggets 1.000)"
       },
       "_sk": {
         "v": 0,
@@ -7345,7 +7337,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 6.787878787878788,
+      "_score": 6.620294599018004,
       "_rk": [
         7,
         12
@@ -7404,8 +7396,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 9.045310762520648,
-        "l": "Quality +9.0 (Clemson Tigers 8.000 vs Cincinnati Bearcats 15.200)"
+        "v": 9.082005096972054,
+        "l": "Quality +9.1 (Clemson Tigers 8.000 vs Cincinnati Bearcats 15.300)"
       },
       "_sk": {
         "v": 0,
@@ -7419,10 +7411,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 9.045310762520648,
+      "_score": 9.082005096972054,
       "_rk": [
         79,
-        30
+        28
       ]
     },
     {
@@ -7439,8 +7431,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -13.382523979584855,
-        "l": "Quality -13.4 (Loyola Marymount Lions -0.500 vs unlisted opponent -26.050 (not in BPI pool))"
+        "v": -13.164026879533115,
+        "l": "Quality -13.2 (Loyola Marymount Lions -0.500 vs unlisted opponent -24.950 (not in BPI pool))"
       },
       "_sk": {
         "v": 0,
@@ -7454,7 +7446,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -13.382523979584855,
+      "_score": -13.164026879533115,
       "_rk": [
         null,
         162
@@ -7508,8 +7500,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 11.252010752804258,
-        "l": "Quality +11.3 (BYU Cougars 17.400 vs San Diego State Aztecs 11.400)"
+        "v": 11.249838019955941,
+        "l": "Quality +11.2 (BYU Cougars 17.500 vs San Diego State Aztecs 11.300)"
       },
       "_sk": {
         "v": 0,
@@ -7523,9 +7515,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 11.252010752804258,
+      "_score": 11.249838019955941,
       "_rk": [
-        20,
+        19,
         50
       ]
     },
@@ -7543,8 +7535,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 8.375419694041696,
-        "l": "Quality +8.4 (Baylor Bears 15.000 vs Washington Huskies 6.500)"
+        "v": 8.411947648049763,
+        "l": "Quality +8.4 (Baylor Bears 15.100 vs Washington Huskies 6.500)"
       },
       "_sk": {
         "v": 0,
@@ -7558,9 +7550,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 8.375419694041696,
+      "_score": 8.411947648049763,
       "_rk": [
-        32,
+        31,
         87
       ]
     },
@@ -8918,16 +8910,6 @@
       "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
     },
     {
-      "name": "Katy at Allen",
-      "league": "High School Football",
-      "sport": "Football",
-      "time": "20:00",
-      "date": "2026-12-19",
-      "channel": "MyNetworkTV, CW 33, CW 39",
-      "reason": "channel",
-      "detail": "airs on MyNetworkTV, CW 33, CW 39 \u2014 none in channels.txt"
-    },
-    {
       "name": "Stephen F. Austin @ Montana State",
       "league": "College Football",
       "sport": "Football",
@@ -9083,8 +9065,7 @@
       "leagues": {
         "Superliga (Denmark)": 79.2,
         "SuperLiga (Romania)": 75.55,
-        "Super Liga (Serbia)": 74.31,
-        "2. Bundesliga (Germany)": 78.9,
+        "2. Bundesliga (Germany)": 78.91,
         "LaLiga 2 (Spain)": 78.58,
         "HNL (Croatia)": 78.36,
         "Super League 1 (Greece)": 78.14,
@@ -9112,7 +9093,7 @@
         "1. Division (Cyprus)": 77.66,
         "Bundesliga (Germany)": 86.38,
         "Bundesliga (Austria)": 78.82,
-        "Serie A (Italy)": 85.65,
+        "Serie A (Italy)": 85.63,
         "Serie A (Brazil)": 84.03,
         "Serie A (Ecuador)": 79.62,
         "Ligue 1 (France)": 85.3,
@@ -9124,6 +9105,7 @@
         "Liga Profesional (Argentina)": 81.63,
         "Championship (England)": 81.17,
         "Championship (Scotland)": 66.69,
+        "Super Liga (Serbia)": 74.31,
         "1. Liga (Czechia)": 80.01,
         "1. Liga (Slovakia)": 74.38,
         "1. Liga (Latvia)": 52.71,
@@ -9151,7 +9133,7 @@
         "Veikkausliiga (Finland)": 72.7,
         "A-League (Australia)": 72.52,
         "Liga Pro Serie B (Ecuador)": 72.48,
-        "Challenger Pro League (Belgium)": 71.65,
+        "Challenger Pro League (Belgium)": 71.67,
         "Erovnuli Liga (Georgia)": 70.96,
         "First League (Russia)": 70.69,
         "League Two (England)": 70.32,
@@ -9183,10 +9165,10 @@
         "FNL (Czechia)": 69.79,
         "Virsliga (Latvia)": 69.53,
         "CSL (China)": 69.15,
-        "Eerste Divisie (Netherlands)": 69.13,
+        "Eerste Divisie (Netherlands)": 69.12,
         "Liga 3 (Portugal)": 69.08,
         "K League 2 (South Korea)": 68.37,
-        "Liga Leumit (Israel)": 68.17
+        "Liga Leumit (Israel)": 68.19
       },
       "origin": {
         "Superliga (Denmark)": {
@@ -9195,10 +9177,6 @@
         },
         "SuperLiga (Romania)": {
           "country": "Romania",
-          "confederation": "UEFA"
-        },
-        "Super Liga (Serbia)": {
-          "country": "Serbia",
           "confederation": "UEFA"
         },
         "2. Bundesliga (Germany)": {
@@ -9359,6 +9337,10 @@
         },
         "Championship (Scotland)": {
           "country": "Scotland",
+          "confederation": "UEFA"
+        },
+        "Super Liga (Serbia)": {
+          "country": "Serbia",
           "confederation": "UEFA"
         },
         "1. Liga (Czechia)": {
@@ -10006,40 +9988,30 @@
   },
   "leagueGfr": {
     "laliga2": {
-      "rating": 78.58,
-      "area": "mens_club_league",
+      "rating": 77.32,
+      "area": "mens_club_competition",
       "rosterMatched": 21,
       "rosterTotal": 22,
       "rosterCode": "esp.2",
       "fixturesResolved": 2,
       "fixturesSeen": 2,
-      "gfrLeague": "LaLiga 2",
-      "country": "Spain",
       "confederation": "UEFA"
     },
     "women-s-super-league": {
-      "rating": 63.83,
-      "area": "womens_club_league",
+      "rating": 84.58,
+      "area": "womens_club_competition",
       "rosterMatched": 14,
       "rosterTotal": 14,
       "rosterCode": "eng.w.1",
       "fixturesResolved": 2,
       "fixturesSeen": 2,
-      "gfrLeague": "Women's Super League",
-      "country": "Switzerland",
       "confederation": "UEFA"
     },
     "league-one": {
-      "rating": 75.41,
+      "rating": 59.74,
       "area": "mens_club_league",
-      "rosterMatched": 24,
-      "rosterTotal": 24,
-      "rosterCode": "eng.3",
-      "fixturesResolved": 1,
-      "fixturesSeen": 1,
-      "gfrLeague": "League One",
-      "country": "England",
-      "confederation": "UEFA"
+      "fixturesResolved": 0,
+      "fixturesSeen": 1
     },
     "league-two": {
       "rating": 70.32,
@@ -10048,10 +10020,7 @@
       "rosterTotal": 24,
       "rosterCode": "eng.4",
       "fixturesResolved": 0,
-      "fixturesSeen": 1,
-      "gfrLeague": "League Two",
-      "country": "England",
-      "confederation": "UEFA"
+      "fixturesSeen": 1
     },
     "la-liga": {
       "rating": 86.39,
@@ -10179,8 +10148,6 @@
     "premier-league": {
       "rating": 90.77,
       "area": "mens_club_league",
-      "gfrLeague": "Premier League",
-      "country": "England",
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
@@ -10189,19 +10156,15 @@
       "rosterCode": "eng.1"
     },
     "usl-champ": {
-      "rating": 68.58,
-      "area": "mens_club_league",
-      "gfrLeague": "USL Championship",
-      "country": "USA",
+      "rating": 67.37,
+      "area": "mens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 24,
       "rosterTotal": 25
     },
     "serie-a": {
-      "rating": 85.65,
+      "rating": 85.63,
       "area": "mens_club_league",
-      "gfrLeague": "Serie A",
-      "country": "Italy",
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
@@ -10219,123 +10182,64 @@
       "rosterTotal": 30
     },
     "liga-mx": {
-      "rating": 80.01,
-      "area": "mens_club_league",
-      "gfrLeague": "Liga MX",
-      "country": "Mexico",
+      "rating": 80.21,
+      "area": "mens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
-    "primera-a": {
-      "rating": 79.85,
-      "area": "mens_club_league",
-      "gfrLeague": "Primera A",
-      "country": "Colombia",
-      "confederation": "CONMEBOL",
-      "rosterMatched": 19,
-      "rosterTotal": 20
-    },
-    "super-league": {
-      "rating": 78.85,
-      "area": "mens_club_league",
-      "gfrLeague": "Super League",
-      "country": "Switzerland",
-      "confederation": "UEFA"
-    },
-    "liga-nacional": {
-      "rating": 73.62,
-      "area": "mens_club_league",
-      "gfrLeague": "Liga Nacional",
-      "country": "Honduras",
-      "confederation": "CONCACAF",
-      "rosterMatched": 10,
-      "rosterTotal": 12
-    },
     "liga-mx-femenil": {
-      "rating": 71.26,
-      "area": "womens_club_league",
-      "gfrLeague": "Liga MX Femenil",
-      "country": "Mexico",
+      "rating": 69.77,
+      "area": "womens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 17,
       "rosterTotal": 18
     },
     "liga-portugal": {
       "rating": 81.98,
-      "area": "mens_club_league",
-      "gfrLeague": "Liga Portugal",
-      "country": "Portugal",
-      "confederation": "UEFA",
-      "rosterMatched": 18,
-      "rosterTotal": 18
-    },
-    "pro-league": {
-      "rating": 82.63,
-      "area": "mens_club_league",
-      "gfrLeague": "Pro League",
-      "country": "Belgium",
+      "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
     "s-per-lig": {
-      "rating": 79.34,
-      "area": "mens_club_league",
-      "gfrLeague": "Super Lig",
-      "country": "Turkiye",
-      "confederation": "UEFA",
-      "rosterMatched": 17,
-      "rosterTotal": 18,
       "fixturesResolved": 1,
       "fixturesSeen": 1,
+      "rating": 79.34,
+      "area": "mens_club_league",
+      "rosterMatched": 17,
+      "rosterTotal": 18,
       "rosterCode": "tur.1"
     },
     "ligue-2": {
-      "rating": 76.36,
-      "area": "mens_club_league",
-      "gfrLeague": "Ligue 2",
-      "country": "France",
+      "rating": 76.58,
+      "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
     "usl-super-league": {
-      "rating": 62.73,
-      "area": "womens_club_league",
-      "gfrLeague": "USL Super League",
-      "country": "USA",
+      "rating": 58.43,
+      "area": "mens_club_competition",
       "confederation": "CONCACAF",
-      "rosterMatched": 8,
+      "rosterMatched": 5,
       "rosterTotal": 8
     },
     "ligue-1": {
       "rating": 85.3,
-      "area": "mens_club_league",
-      "gfrLeague": "Ligue 1",
-      "country": "France",
+      "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
     "serie-b": {
-      "rating": 76.13,
-      "area": "mens_club_league",
-      "gfrLeague": "Serie B",
-      "country": "Italy",
-      "confederation": "UEFA",
-      "rosterMatched": 13,
-      "rosterTotal": 20,
       "fixturesResolved": 0,
       "fixturesSeen": 1,
+      "rating": 76.13,
+      "area": "mens_club_league",
+      "rosterMatched": 13,
+      "rosterTotal": 20,
       "rosterCode": "ita.2"
-    },
-    "serie-a-women": {
-      "rating": 75.77,
-      "area": "womens_club_league",
-      "gfrLeague": "Serie A Women",
-      "country": "Italy",
-      "confederation": "UEFA"
     },
     "usl-league-one": {
       "rating": 42.72,
@@ -10528,9 +10432,8 @@
     },
     "national-league": {
       "rating": 62.58,
-      "area": "mens_club_league",
-      "gfrLeague": "National League",
-      "country": "England",
+      "area": "mens_club_competition",
+      "confederation": "UEFA",
       "rosterMatched": 24,
       "rosterTotal": 24
     },
@@ -10565,15 +10468,13 @@
       "rosterTotal": 12
     },
     "a-league-women": {
-      "rating": 68.0,
-      "area": "womens_club_league",
+      "rating": 72.52,
+      "area": "womens_club_competition",
       "rosterMatched": 12,
       "rosterTotal": 12,
       "rosterCode": "aus.1",
       "fixturesResolved": 2,
       "fixturesSeen": 2,
-      "gfrLeague": "A-League Women",
-      "country": "Australia",
       "confederation": "AFC"
     },
     "copa-del-rey": {
@@ -10632,16 +10533,6 @@
       "rosterMatched": 2,
       "rosterTotal": 10
     },
-    "caf-confederation-cup": {
-      "rating": 43.17,
-      "area": "mens_club_competition",
-      "confederation": "CAF",
-      "rosterMatched": 8,
-      "rosterTotal": 56,
-      "rosterCode": "caf.confed",
-      "fixturesResolved": 0,
-      "fixturesSeen": 1
-    },
     "caf-champions-league": {
       "rating": 43.75,
       "area": "mens_club_competition",
@@ -10651,6 +10542,13 @@
       "rosterCode": "caf.champions",
       "fixturesResolved": 1,
       "fixturesSeen": 4
+    },
+    "caf-confederation-cup": {
+      "rating": 43.17,
+      "area": "mens_club_competition",
+      "confederation": "CAF",
+      "rosterMatched": 8,
+      "rosterTotal": 56
     },
     "concacaf-w-championship": {
       "rating": 38.16,
