@@ -116,8 +116,8 @@
       ],
       "dur": 180,
       "_st": {
-        "v": -4.452945677123182,
-        "l": "Quality -4.5 (Houston Texans 2.000 vs Philadelphia Eagles -7.700)"
+        "v": -4.235294117647058,
+        "l": "Quality -4.2 (Houston Texans 1.200 vs Philadelphia Eagles -6.500)"
       },
       "_sk": {
         "v": 0,
@@ -131,9 +131,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -4.452945677123182,
+      "_score": -4.235294117647058,
       "_rk": [
-        11,
+        13,
         28
       ]
     }
@@ -692,10 +692,6 @@
       "anchored": true,
       "span": 38.06,
       "seen": [
-        "Bundesliga (Austria)",
-        "Bundesliga (Germany)",
-        "Eredivisie (Netherlands)",
-        "Liga Nacional (Honduras)",
         "Liga Portugal (Portugal)",
         "Premier League (Azerbaijan)",
         "Premier League (Bosnia-Herzegovina)",
@@ -706,12 +702,7 @@
         "Premier League (Ukraine)",
         "Pro League (Belgium)",
         "Pro League (Saudi Arabia)",
-        "Pro League (UAE)",
-        "Serie A (Brazil)",
-        "Serie A (Ecuador)",
-        "Serie A (Italy)",
-        "Serie B (Brazil)",
-        "Serie B (Italy)"
+        "Pro League (UAE)"
       ]
     },
     "womens_club_league": {
@@ -895,8 +886,7 @@
       "anchored": true,
       "span": 32.34,
       "seen": [
-        "Liga MX Femenil (Mexico)",
-        "Women's Super League (Switzerland)"
+        "Liga MX Femenil (Mexico)"
       ]
     },
     "mens_club_competition": {
@@ -904,7 +894,7 @@
         "Afc Champions League Elite": 68.02,
         "Copa Do Brazil": 51.44,
         "Caf Champions League": 43.75,
-        "Caf Confederation Cup": 43.17,
+        "Caf Confederation Cup": 43.16,
         "Concacaf Central American Cup": 55.86,
         "Concacaf Champions Cup": 71.73,
         "Leagues Cup": 80.66,
@@ -912,16 +902,16 @@
         "Conmebol Sudamericana": 79.54,
         "English Fa Cup": 71.33,
         "Carabao Cup": 78.23,
-        "Copa De La Reina": 66.47,
+        "Copa De La Reina": 66.46,
         "Copa Del Rey": 53.15,
-        "Club World Cup": 85.39,
+        "Club World Cup": 85.41,
         "Coupe De France": 46.84,
         "German Cup": 64.08,
-        "Coppa Italia": 71.78,
+        "Coppa Italia": 71.79,
         "Knvb Beker": 50.26,
-        "Uefa Champions League": 89.05,
-        "Uefa Europa League": 83.71,
-        "Uefa Conference League": 76.32,
+        "Uefa Champions League": 89.03,
+        "Uefa Europa League": 83.77,
+        "Uefa Conference League": 76.31,
         "U.S. Open Cup": 54.21,
         "Usl Cup": 57.39
       },
@@ -1020,16 +1010,16 @@
         }
       },
       "label": "Men's club competitions",
-      "top": 89.05,
-      "worst": 43.17,
+      "top": 89.03,
+      "worst": 43.16,
       "anchored": true,
-      "span": 45.88,
+      "span": 45.87,
       "seen": []
     },
     "mens_oneoff": {
       "leagues": {
         "Campeones Cup": 83.38,
-        "Community Shield": 95.31,
+        "Community Shield": 95.36,
         "Trophee Des Champions": 91.9,
         "Uefa Super Cup": 94.41
       },
@@ -1052,16 +1042,16 @@
         }
       },
       "label": "Men's one-off finals",
-      "top": 95.31,
+      "top": 95.36,
       "worst": 83.38,
       "anchored": true,
-      "span": 11.93,
+      "span": 11.98,
       "seen": []
     },
     "womens_club_competition": {
       "leagues": {
         "Concacaf W Championship": 37.55,
-        "Uefa Women'S Champions League": 85.27
+        "Uefa Women'S Champions League": 85.28
       },
       "origin": {
         "Concacaf W Championship": {
@@ -1074,47 +1064,24 @@
         }
       },
       "label": "Women's club competitions",
-      "top": 85.27,
+      "top": 85.28,
       "worst": 37.55,
       "anchored": true,
-      "span": 47.72,
+      "span": 47.73,
       "seen": []
     }
   },
   "leagueGfr": {
-    "liga-nacional": {
-      "rating": 73.61,
-      "area": "mens_club_league",
-      "fixturesResolved": 0,
-      "fixturesSeen": 1,
-      "gfrLeague": "Liga Nacional",
-      "country": "Honduras",
-      "confederation": "CONCACAF",
-      "rosterMatched": 10,
-      "rosterTotal": 12
-    },
     "laliga2": {
       "rating": 78.59,
       "area": "mens_club_league",
       "rosterMatched": 21,
       "rosterTotal": 22,
       "rosterCode": "esp.2",
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
       "gfrLeague": "LaLiga 2",
       "country": "Spain",
-      "confederation": "UEFA"
-    },
-    "women-s-super-league": {
-      "rating": 63.83,
-      "area": "womens_club_league",
-      "rosterMatched": 14,
-      "rosterTotal": 14,
-      "rosterCode": "eng.w.1",
-      "fixturesResolved": 5,
-      "fixturesSeen": 5,
-      "gfrLeague": "Women's Super League",
-      "country": "Switzerland",
       "confederation": "UEFA"
     },
     "liga-mx-femenil": {
@@ -1137,8 +1104,8 @@
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
-      "fixturesResolved": 6,
-      "fixturesSeen": 6,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
       "rosterCode": "esp.1"
     },
     "bundesliga": {
@@ -1148,10 +1115,7 @@
       "country": "Germany",
       "confederation": "UEFA",
       "rosterMatched": 18,
-      "rosterTotal": 18,
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
-      "rosterCode": "ger.1"
+      "rosterTotal": 18
     },
     "eredivisie": {
       "rating": 80.51,
@@ -1160,10 +1124,7 @@
       "country": "Netherlands",
       "confederation": "UEFA",
       "rosterMatched": 18,
-      "rosterTotal": 18,
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
-      "rosterCode": "ned.1"
+      "rosterTotal": 18
     },
     "brazil-serie-a": {
       "rating": 84.03,
@@ -1190,10 +1151,7 @@
       "country": "Scotland",
       "confederation": "UEFA",
       "rosterMatched": 12,
-      "rosterTotal": 12,
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
-      "rosterCode": "sco.1"
+      "rosterTotal": 12
     },
     "mls": {
       "rating": 80.07,
@@ -1260,8 +1218,8 @@
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
-      "fixturesResolved": 5,
-      "fixturesSeen": 5,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
       "rosterCode": "eng.1"
     },
     "usl-champ": {
@@ -1280,10 +1238,7 @@
       "country": "Italy",
       "confederation": "UEFA",
       "rosterMatched": 20,
-      "rosterTotal": 20,
-      "fixturesResolved": 5,
-      "fixturesSeen": 5,
-      "rosterCode": "ita.1"
+      "rosterTotal": 20
     },
     "primera-division": {
       "rating": 81.63,
@@ -1318,6 +1273,15 @@
       "gfrLeague": "Super League",
       "country": "Switzerland",
       "confederation": "UEFA"
+    },
+    "liga-nacional": {
+      "rating": 73.61,
+      "area": "mens_club_league",
+      "gfrLeague": "Liga Nacional",
+      "country": "Honduras",
+      "confederation": "CONCACAF",
+      "rosterMatched": 10,
+      "rosterTotal": 12
     },
     "liga-portugal": {
       "rating": 81.99,
@@ -1407,10 +1371,14 @@
       "country": "Italy",
       "confederation": "UEFA",
       "rosterMatched": 13,
-      "rosterTotal": 20,
-      "fixturesResolved": 0,
-      "fixturesSeen": 1,
-      "rosterCode": "ita.2"
+      "rosterTotal": 20
+    },
+    "women-s-super-league": {
+      "rating": 63.83,
+      "area": "womens_club_league",
+      "gfrLeague": "Women's Super League",
+      "country": "Switzerland",
+      "confederation": "UEFA"
     },
     "serie-a-women": {
       "rating": 75.77,
@@ -1448,7 +1416,7 @@
       "rosterTotal": 45
     },
     "uefa-champions-league": {
-      "rating": 89.05,
+      "rating": 89.03,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 36,
@@ -1462,7 +1430,7 @@
       "rosterTotal": 56
     },
     "uefa-conference-league": {
-      "rating": 76.32,
+      "rating": 76.31,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 31,
@@ -1490,7 +1458,7 @@
       "rosterTotal": 20
     },
     "uefa-europa-league": {
-      "rating": 83.71,
+      "rating": 83.77,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 35,
@@ -1504,7 +1472,7 @@
       "rosterTotal": 36
     },
     "johan-cruyff-shield": {
-      "rating": 86.34,
+      "rating": 86.41,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
@@ -1532,7 +1500,7 @@
       "rosterTotal": 42
     },
     "fa-community-shield": {
-      "rating": 95.31,
+      "rating": 95.36,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
@@ -1546,7 +1514,7 @@
       "rosterTotal": 2
     },
     "coppa-italia": {
-      "rating": 71.78,
+      "rating": 71.79,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 34,
@@ -1560,7 +1528,7 @@
       "rosterTotal": 2
     },
     "uefa-women-s-champions-league": {
-      "rating": 85.27,
+      "rating": 85.28,
       "area": "womens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 18,
@@ -1598,14 +1566,14 @@
       "rosterCode": "uefa.super_cup"
     },
     "women-s-pro-baseball-league": {
-      "rating": 72.85,
+      "rating": 72.83,
       "area": "womens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
       "rosterTotal": 2
     },
     "formula-3": {
-      "rating": 45.69,
+      "rating": 45.85,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
@@ -1618,11 +1586,6 @@
       "country": "England",
       "rosterMatched": 24,
       "rosterTotal": 24
-    },
-    "3-liga": {
-      "area": "mens_club_league",
-      "fixturesResolved": 0,
-      "fixturesSeen": 2
     },
     "serie-a-brazil": {
       "rating": 84.03,
@@ -1692,7 +1655,7 @@
       "rosterTotal": 11
     },
     "copa-de-la-reina": {
-      "rating": 66.47,
+      "rating": 66.46,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 30,
@@ -1706,31 +1669,18 @@
       "rosterTotal": 11
     },
     "formula-4": {
-      "rating": 45.69,
+      "rating": 45.85,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
       "rosterTotal": 10
     },
     "caf-confederation-cup": {
-      "rating": 43.17,
+      "rating": 43.16,
       "area": "mens_club_competition",
       "confederation": "CAF",
       "rosterMatched": 8,
-      "rosterTotal": 56,
-      "rosterCode": "caf.confed",
-      "fixturesResolved": 2,
-      "fixturesSeen": 3
-    },
-    "caf-champions-league": {
-      "rating": 43.75,
-      "area": "mens_club_competition",
-      "confederation": "CAF",
-      "rosterMatched": 9,
-      "rosterTotal": 61,
-      "rosterCode": "caf.champions",
-      "fixturesResolved": 0,
-      "fixturesSeen": 1
+      "rosterTotal": 56
     },
     "concacaf-w-championship": {
       "rating": 38.16,
@@ -1739,22 +1689,19 @@
       "rosterMatched": 0,
       "rosterTotal": 8
     },
+    "caf-champions-league": {
+      "rating": 43.75,
+      "area": "mens_club_competition",
+      "confederation": "CAF",
+      "rosterMatched": 9,
+      "rosterTotal": 61
+    },
     "knvb-beker": {
       "rating": 50.26,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 37,
       "rosterTotal": 110
-    },
-    "coupe-de-france": {
-      "rating": 46.84,
-      "area": "mens_club_competition",
-      "rosterMatched": 43,
-      "rosterTotal": 200,
-      "rosterCode": "fra.coupe_de_france",
-      "fixturesResolved": 1,
-      "fixturesSeen": 4,
-      "confederation": "UEFA"
     },
     "saudi-super-cup": {
       "area": "mens_club_league",
@@ -1768,6 +1715,13 @@
       "rosterMatched": 22,
       "rosterTotal": 27,
       "rosterCode": "concacaf.champions"
+    },
+    "coupe-de-france": {
+      "rating": 46.84,
+      "area": "mens_club_competition",
+      "confederation": "UEFA",
+      "rosterMatched": 43,
+      "rosterTotal": 200
     }
   },
   "confedAnchors": {

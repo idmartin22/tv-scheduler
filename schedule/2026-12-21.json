@@ -37,8 +37,8 @@
       "espn": "ksa.1",
       "lgR": 76.51,
       "_rk": [
-        91,
-        1003
+        90,
+        1009
       ]
     },
     {
@@ -83,6 +83,37 @@
       "lgSlug": "ncaa-basketball-women",
       "time": "11:00",
       "name": "Quinnipiac @ Siena",
+      "sport": "Basketball",
+      "league": "Women's College Basketball",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 0,
+        "l": "Women's College Basketball not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
+      "id": 25464255,
+      "lgId": 2009,
+      "lgSlug": "ncaa-basketball-women",
+      "time": "11:00",
+      "name": "Washington State @ Holy Cross",
       "sport": "Basketball",
       "league": "Women's College Basketball",
       "ch": [
@@ -264,8 +295,8 @@
       "espn": "tur.1",
       "lgR": 79.37,
       "_rk": [
-        207,
-        88
+        204,
+        87
       ]
     },
     {
@@ -304,8 +335,8 @@
       "espn": "ksa.1",
       "lgR": 76.51,
       "_rk": [
-        294,
-        377
+        291,
+        380
       ]
     },
     {
@@ -926,6 +957,37 @@
       "_score": 0
     },
     {
+      "id": 36370111,
+      "lgId": 2009,
+      "lgSlug": "ncaa-basketball-women",
+      "time": "13:00",
+      "name": "Liberty @ Saint Joseph's",
+      "sport": "Basketball",
+      "league": "Women's College Basketball",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 0,
+        "l": "Women's College Basketball not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
       "id": 12722636,
       "lgId": 2009,
       "lgSlug": "ncaa-basketball-women",
@@ -970,7 +1032,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 4.530233075596573,
+        "v": 4.525068165377536,
         "l": "Quality +4.5 (GFR 91.2-77.3 vs tier1 baseline 164.0 (Liga Portugal (Portugal)))"
       },
       "_sk": {
@@ -985,14 +1047,14 @@
         "v": 0,
         "l": ""
       },
-      "_score": 4.530233075596573,
+      "_score": 4.525068165377536,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "por.1",
       "lgR": 81.99,
       "_rk": [
         19,
-        612
+        614
       ]
     },
     {
@@ -1010,8 +1072,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 0.009094167428971397,
-        "l": "Quality +0.0 (Washington Capitals 7.651 vs Toronto Maple Leafs -7.308)"
+        "v": 0.3058962936955529,
+        "l": "Quality +0.3 (Washington Capitals 7.904 vs Toronto Maple Leafs -7.194)"
       },
       "_sk": {
         "v": 0,
@@ -1025,9 +1087,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.009094167428971397,
+      "_score": 0.3058962936955529,
       "_rk": [
-        6,
+        4,
         28
       ]
     },
@@ -1362,11 +1424,11 @@
       "_score": 0
     },
     {
-      "id": 60515764,
+      "id": 70756500,
       "lgId": 1204,
       "lgSlug": "nba-g-league",
       "time": "14:00",
-      "name": "San Diego Clippers - Windy City Bulls",
+      "name": "Windy City Bulls @ Agua Caliente Clippers",
       "sport": "Basketball",
       "league": "NBA G League",
       "ch": [
@@ -1405,7 +1467,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -6.3988689288089535,
+        "v": -6.4011308830865685,
         "l": "Quality -6.4 (GFR 77.4-76.8 vs tier1 baseline 157.2 (LaLiga 2 (Spain)))"
       },
       "_sk": {
@@ -1420,14 +1482,14 @@
         "v": 0,
         "l": ""
       },
-      "_score": -6.3988689288089535,
+      "_score": -6.4011308830865685,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "esp.2",
       "lgR": 78.59,
       "_rk": [
         590,
-        660
+        658
       ]
     },
     {
@@ -1467,11 +1529,11 @@
       ]
     },
     {
-      "id": 92645355,
+      "id": 18256083,
       "lgId": 1204,
       "lgSlug": "nba-g-league",
       "time": "14:30",
-      "name": "Sioux Falls Skyforce - Greensboro Swarm",
+      "name": "Greensboro Swarm @ Sioux Falls Skyforce",
       "sport": "Basketball",
       "league": "NBA G League",
       "ch": [
@@ -1511,7 +1573,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 6.244084956531335,
+        "v": 6.207645525629896,
         "l": "Quality +6.2 (GFR 92.2-92.2 vs tier1 baseline 181.5 (Premier League (England)))"
       },
       "_sk": {
@@ -1526,7 +1588,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 6.244084956531335,
+      "_score": 6.207645525629896,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "eng.1",
@@ -1550,8 +1612,8 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 5.829683698296843,
-        "l": "Quality +5.8 (GFR 90.2-88.6 vs tier1 baseline 172.8 (LaLiga (Spain)))"
+        "v": 5.823347506764602,
+        "l": "Quality +5.8 (GFR 90.2-88.6 vs tier1 baseline 172.7 (LaLiga (Spain)))"
       },
       "_sk": {
         "v": 0,
@@ -1565,13 +1627,13 @@
         "v": 0,
         "l": ""
       },
-      "_score": 5.829683698296843,
+      "_score": 5.823347506764602,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "esp.1",
       "lgR": 86.38,
       "_rk": [
-        31,
+        33,
         40
       ]
     },
@@ -1817,7 +1879,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": 11.288869110530115,
+        "v": 11.285960714484442,
         "l": "Quality +11.3 (GFR 92.7-82.5 vs tier1 baseline 164.0 (Liga Portugal (Portugal)))"
       },
       "_sk": {
@@ -1832,14 +1894,14 @@
         "v": 0,
         "l": ""
       },
-      "_score": 11.288869110530115,
+      "_score": 11.285960714484442,
       "cat": "club_league",
       "area": "mens_club_league",
       "espn": "por.1",
       "lgR": 81.99,
       "_rk": [
         11,
-        205
+        203
       ]
     },
     {
@@ -2035,11 +2097,11 @@
       "_score": 0
     },
     {
-      "id": 87440080,
+      "id": 7283933,
       "lgId": 1204,
       "lgSlug": "nba-g-league",
       "time": "16:30",
-      "name": "Austin Spurs - Osceola Magic",
+      "name": "Osceola Magic @ Austin Spurs",
       "sport": "Basketball",
       "league": "NBA G League",
       "ch": [
@@ -2505,8 +2567,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -1.121751025991791,
-        "l": "Quality -1.1 (Philadelphia 76ers 0.900 vs Charlotte Hornets -2.000)"
+        "v": -1.7685216797541816,
+        "l": "Quality -1.8 (Philadelphia 76ers 0.500 vs Charlotte Hornets -2.200)"
       },
       "_sk": {
         "v": 0,
@@ -2520,10 +2582,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.121751025991791,
+      "_score": -1.7685216797541816,
       "_rk": [
-        13,
-        21
+        15,
+        20
       ]
     },
     {
@@ -2540,8 +2602,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 5.615603413246648,
-        "l": "Quality +5.6 (New York Knicks 3.900 vs Cleveland Cavaliers 0.700)"
+        "v": 5.605757696921233,
+        "l": "Quality +5.6 (New York Knicks 3.600 vs Cleveland Cavaliers 1.100)"
       },
       "_sk": {
         "v": 0,
@@ -2555,10 +2617,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 5.615603413246648,
+      "_score": 5.605757696921233,
       "_rk": [
         7,
-        15
+        12
       ]
     },
     {
@@ -2574,8 +2636,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -9.945280437756498,
-        "l": "Quality -9.9 (Sacramento Kings -10.300 vs Orlando Magic 0.600)"
+        "v": -10.269716626835095,
+        "l": "Quality -10.3 (Sacramento Kings -10.300 vs Orlando Magic 0.300)"
       },
       "_sk": {
         "v": 0,
@@ -2589,7 +2651,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -9.945280437756498,
+      "_score": -10.269716626835095,
       "_rk": [
         30,
         16
@@ -2609,8 +2671,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 1.6002524968839096,
-        "l": "Quality +1.6 (St. Louis Blues -1.692 vs Florida Panthers 3.894)"
+        "v": 2.373000373044259,
+        "l": "Quality +2.4 (St. Louis Blues -1.415 vs Florida Panthers 4.480)"
       },
       "_sk": {
         "v": 0,
@@ -2624,10 +2686,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 1.6002524968839096,
+      "_score": 2.373000373044259,
       "_rk": [
         19,
-        11
+        10
       ]
     },
     {
@@ -2645,8 +2707,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -6.958923384815768,
-        "l": "Quality -7.0 (Columbus Blue Jackets -6.904 vs Philadelphia Flyers -1.913)"
+        "v": -6.403351728465698,
+        "l": "Quality -6.4 (Columbus Blue Jackets -6.772 vs Philadelphia Flyers -1.540)"
       },
       "_sk": {
         "v": 0,
@@ -2660,10 +2722,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -6.958923384815768,
+      "_score": -6.403351728465698,
       "_rk": [
         27,
-        21
+        20
       ]
     },
     {
@@ -3391,8 +3453,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -3.9945280437756487,
-        "l": "Quality -4.0 (Portland Trail Blazers 1.900 vs Brooklyn Nets -5.800)"
+        "v": -3.7145783543871618,
+        "l": "Quality -3.7 (Portland Trail Blazers 2.000 vs Brooklyn Nets -5.600)"
       },
       "_sk": {
         "v": 0,
@@ -3406,7 +3468,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -3.9945280437756487,
+      "_score": -3.7145783543871618,
       "_rk": [
         10,
         27
@@ -3425,8 +3487,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -1.2243502051983577,
-        "l": "Quality -1.2 (Chicago Bulls -3.600 vs Miami Heat 2.400)"
+        "v": -0.9491293956981897,
+        "l": "Quality -0.9 (Chicago Bulls -3.600 vs Miami Heat 2.700)"
       },
       "_sk": {
         "v": 0,
@@ -3440,10 +3502,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": -1.2243502051983577,
+      "_score": -0.9491293956981897,
       "_rk": [
         24,
-        8
+        9
       ]
     },
     {
@@ -3656,8 +3718,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 7.200325071109306,
-        "l": "Quality +7.2 (Phoenix Suns -0.900 vs Minnesota Timberwolves 6.800)"
+        "v": 5.845661735305879,
+        "l": "Quality +5.8 (Phoenix Suns -0.500 vs Minnesota Timberwolves 5.400)"
       },
       "_sk": {
         "v": 0,
@@ -3671,10 +3733,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 7.200325071109306,
+      "_score": 5.845661735305879,
       "_rk": [
         19,
-        3
+        5
       ]
     },
     {
@@ -3690,8 +3752,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -6.1491108071135425,
-        "l": "Quality -6.1 (Memphis Grizzlies 0.300 vs New Orleans Pelicans -6.300)"
+        "v": -6.377603277569136,
+        "l": "Quality -6.4 (Memphis Grizzlies 0.000 vs New Orleans Pelicans -6.200)"
       },
       "_sk": {
         "v": 0,
@@ -3705,7 +3767,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -6.1491108071135425,
+      "_score": -6.377603277569136,
       "_rk": [
         17,
         28
@@ -3724,8 +3786,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -0.506155950752393,
-        "l": "Quality -0.5 (Milwaukee Bucks -9.200 vs San Antonio Spurs 8.700)"
+        "v": -0.33458518265619486,
+        "l": "Quality -0.3 (Milwaukee Bucks -9.200 vs San Antonio Spurs 8.900)"
       },
       "_sk": {
         "v": 0,
@@ -3739,7 +3801,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -0.506155950752393,
+      "_score": -0.33458518265619486,
       "_rk": [
         29,
         1
@@ -4087,6 +4149,7 @@
       "sport": "Football",
       "league": "NFL",
       "ch": [
+        "ABC",
         "ESPN",
         "ESPN2",
         "NFL Network",
@@ -4095,8 +4158,8 @@
       ],
       "dur": 180,
       "_st": {
-        "v": 4.81397114654518,
-        "l": "Quality +4.8 (New England Patriots -3.600 vs Kansas City Chiefs 5.500)"
+        "v": 4.4444444444444455,
+        "l": "Quality +4.4 (New England Patriots -3.500 vs Kansas City Chiefs 5.400)"
       },
       "_sk": {
         "v": 0,
@@ -4110,9 +4173,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 4.81397114654518,
+      "_score": 4.4444444444444455,
       "_rk": [
-        23,
+        21,
         3
       ]
     },
@@ -4130,8 +4193,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -11.038728293473664,
-        "l": "Quality -11.0 (Utah Mammoth 0.698 vs Vancouver Canucks -14.879)"
+        "v": -10.663147597866407,
+        "l": "Quality -10.7 (Utah Mammoth 0.883 vs Vancouver Canucks -14.965)"
       },
       "_sk": {
         "v": 0,
@@ -4145,9 +4208,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -11.038728293473664,
+      "_score": -10.663147597866407,
       "_rk": [
-        17,
+        16,
         32
       ]
     },
@@ -4287,20 +4350,21 @@
       "_score": 15
     },
     {
-      "id": 23358465,
-      "lgId": 958,
-      "lgSlug": "nba",
-      "time": "22:00",
-      "name": "Indiana Pacers @ Los Angeles Lakers",
+      "id": 30759783,
+      "lgId": 1149,
+      "lgSlug": "ncaa-basketball",
+      "time": "21:00",
+      "name": "Kent State @ UTEP",
       "sport": "Basketball",
-      "league": "NBA",
+      "league": "Men's College Basketball",
       "ch": [
-        "NBA TV"
+        "FOX",
+        "FOX One"
       ],
-      "dur": 150,
+      "dur": 120,
       "_st": {
-        "v": 2.446160097521334,
-        "l": "Quality +2.4 (Indiana Pacers -2.700 vs Los Angeles Lakers 4.700)"
+        "v": -0.4046761329389819,
+        "l": "Quality -0.4 (Kent State Golden Flashes 1.000 vs UTEP Miners -1.500)"
       },
       "_sk": {
         "v": 0,
@@ -4314,7 +4378,41 @@
         "v": 0,
         "l": ""
       },
-      "_score": 2.446160097521334,
+      "_score": -0.4046761329389819,
+      "_rk": [
+        139,
+        176
+      ]
+    },
+    {
+      "id": 23358465,
+      "lgId": 958,
+      "lgSlug": "nba",
+      "time": "22:00",
+      "name": "Indiana Pacers @ Los Angeles Lakers",
+      "sport": "Basketball",
+      "league": "NBA",
+      "ch": [
+        "NBA TV"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 2.6069572171131554,
+        "l": "Quality +2.6 (Indiana Pacers -2.600 vs Los Angeles Lakers 4.800)"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 2.6069572171131554,
       "_rk": [
         22,
         6
@@ -4334,8 +4432,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 14.648777904382854,
-        "l": "Quality +14.6 (Carolina Hurricanes 12.477 vs Vegas Golden Knights 4.970)"
+        "v": 15.244343990695835,
+        "l": "Quality +15.2 (Carolina Hurricanes 12.618 vs Vegas Golden Knights 5.111)"
       },
       "_sk": {
         "v": 0,
@@ -4349,7 +4447,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 14.648777904382854,
+      "_score": 15.244343990695835,
       "_rk": [
         1,
         9
@@ -4368,8 +4466,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -4.404924760601914,
-        "l": "Quality -4.4 (Denver Nuggets 1.200 vs LA Clippers -5.500)"
+        "v": -4.431546602936155,
+        "l": "Quality -4.4 (Denver Nuggets 0.900 vs LA Clippers -5.200)"
       },
       "_sk": {
         "v": 0,
@@ -4383,9 +4481,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -4.404924760601914,
+      "_score": -4.431546602936155,
       "_rk": [
-        12,
+        13,
         26
       ]
     }
@@ -5154,10 +5252,6 @@
       "anchored": true,
       "span": 38.06,
       "seen": [
-        "Bundesliga (Austria)",
-        "Bundesliga (Germany)",
-        "Eredivisie (Netherlands)",
-        "Liga Nacional (Honduras)",
         "Liga Portugal (Portugal)",
         "Premier League (Azerbaijan)",
         "Premier League (Bosnia-Herzegovina)",
@@ -5168,12 +5262,7 @@
         "Premier League (Ukraine)",
         "Pro League (Belgium)",
         "Pro League (Saudi Arabia)",
-        "Pro League (UAE)",
-        "Serie A (Brazil)",
-        "Serie A (Ecuador)",
-        "Serie A (Italy)",
-        "Serie B (Brazil)",
-        "Serie B (Italy)"
+        "Pro League (UAE)"
       ]
     },
     "womens_club_league": {
@@ -5356,16 +5445,14 @@
       "worst": 53.4,
       "anchored": true,
       "span": 32.34,
-      "seen": [
-        "Women's Super League (Switzerland)"
-      ]
+      "seen": []
     },
     "mens_club_competition": {
       "leagues": {
         "Afc Champions League Elite": 68.02,
         "Copa Do Brazil": 51.44,
         "Caf Champions League": 43.75,
-        "Caf Confederation Cup": 43.17,
+        "Caf Confederation Cup": 43.16,
         "Concacaf Central American Cup": 55.86,
         "Concacaf Champions Cup": 71.73,
         "Leagues Cup": 80.66,
@@ -5373,16 +5460,16 @@
         "Conmebol Sudamericana": 79.54,
         "English Fa Cup": 71.33,
         "Carabao Cup": 78.23,
-        "Copa De La Reina": 66.47,
+        "Copa De La Reina": 66.46,
         "Copa Del Rey": 53.15,
-        "Club World Cup": 85.39,
+        "Club World Cup": 85.41,
         "Coupe De France": 46.84,
         "German Cup": 64.08,
-        "Coppa Italia": 71.78,
+        "Coppa Italia": 71.79,
         "Knvb Beker": 50.26,
-        "Uefa Champions League": 89.05,
-        "Uefa Europa League": 83.71,
-        "Uefa Conference League": 76.32,
+        "Uefa Champions League": 89.03,
+        "Uefa Europa League": 83.77,
+        "Uefa Conference League": 76.31,
         "U.S. Open Cup": 54.21,
         "Usl Cup": 57.39
       },
@@ -5481,16 +5568,16 @@
         }
       },
       "label": "Men's club competitions",
-      "top": 89.05,
-      "worst": 43.17,
+      "top": 89.03,
+      "worst": 43.16,
       "anchored": true,
-      "span": 45.88,
+      "span": 45.87,
       "seen": []
     },
     "mens_oneoff": {
       "leagues": {
         "Campeones Cup": 83.38,
-        "Community Shield": 95.31,
+        "Community Shield": 95.36,
         "Trophee Des Champions": 91.9,
         "Uefa Super Cup": 94.41
       },
@@ -5513,16 +5600,16 @@
         }
       },
       "label": "Men's one-off finals",
-      "top": 95.31,
+      "top": 95.36,
       "worst": 83.38,
       "anchored": true,
-      "span": 11.93,
+      "span": 11.98,
       "seen": []
     },
     "womens_club_competition": {
       "leagues": {
         "Concacaf W Championship": 37.55,
-        "Uefa Women'S Champions League": 85.27
+        "Uefa Women'S Champions League": 85.28
       },
       "origin": {
         "Concacaf W Championship": {
@@ -5535,47 +5622,24 @@
         }
       },
       "label": "Women's club competitions",
-      "top": 85.27,
+      "top": 85.28,
       "worst": 37.55,
       "anchored": true,
-      "span": 47.72,
+      "span": 47.73,
       "seen": []
     }
   },
   "leagueGfr": {
-    "liga-nacional": {
-      "rating": 73.61,
-      "area": "mens_club_league",
-      "fixturesResolved": 0,
-      "fixturesSeen": 1,
-      "gfrLeague": "Liga Nacional",
-      "country": "Honduras",
-      "confederation": "CONCACAF",
-      "rosterMatched": 10,
-      "rosterTotal": 12
-    },
     "laliga2": {
       "rating": 78.59,
       "area": "mens_club_league",
       "rosterMatched": 21,
       "rosterTotal": 22,
       "rosterCode": "esp.2",
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
       "gfrLeague": "LaLiga 2",
       "country": "Spain",
-      "confederation": "UEFA"
-    },
-    "women-s-super-league": {
-      "rating": 63.83,
-      "area": "womens_club_league",
-      "rosterMatched": 14,
-      "rosterTotal": 14,
-      "rosterCode": "eng.w.1",
-      "fixturesResolved": 5,
-      "fixturesSeen": 5,
-      "gfrLeague": "Women's Super League",
-      "country": "Switzerland",
       "confederation": "UEFA"
     },
     "la-liga": {
@@ -5586,8 +5650,8 @@
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
-      "fixturesResolved": 6,
-      "fixturesSeen": 6,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
       "rosterCode": "esp.1"
     },
     "bundesliga": {
@@ -5597,10 +5661,7 @@
       "country": "Germany",
       "confederation": "UEFA",
       "rosterMatched": 18,
-      "rosterTotal": 18,
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
-      "rosterCode": "ger.1"
+      "rosterTotal": 18
     },
     "eredivisie": {
       "rating": 80.51,
@@ -5609,10 +5670,7 @@
       "country": "Netherlands",
       "confederation": "UEFA",
       "rosterMatched": 18,
-      "rosterTotal": 18,
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
-      "rosterCode": "ned.1"
+      "rosterTotal": 18
     },
     "brazil-serie-a": {
       "rating": 84.03,
@@ -5639,10 +5697,7 @@
       "country": "Scotland",
       "confederation": "UEFA",
       "rosterMatched": 12,
-      "rosterTotal": 12,
-      "fixturesResolved": 2,
-      "fixturesSeen": 2,
-      "rosterCode": "sco.1"
+      "rosterTotal": 12
     },
     "mls": {
       "rating": 80.07,
@@ -5709,8 +5764,8 @@
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
-      "fixturesResolved": 5,
-      "fixturesSeen": 5,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
       "rosterCode": "eng.1"
     },
     "usl-champ": {
@@ -5729,10 +5784,7 @@
       "country": "Italy",
       "confederation": "UEFA",
       "rosterMatched": 20,
-      "rosterTotal": 20,
-      "fixturesResolved": 5,
-      "fixturesSeen": 5,
-      "rosterCode": "ita.1"
+      "rosterTotal": 20
     },
     "primera-division": {
       "rating": 81.63,
@@ -5767,6 +5819,15 @@
       "gfrLeague": "Super League",
       "country": "Switzerland",
       "confederation": "UEFA"
+    },
+    "liga-nacional": {
+      "rating": 73.61,
+      "area": "mens_club_league",
+      "gfrLeague": "Liga Nacional",
+      "country": "Honduras",
+      "confederation": "CONCACAF",
+      "rosterMatched": 10,
+      "rosterTotal": 12
     },
     "liga-mx-femenil": {
       "rating": 71.26,
@@ -5865,10 +5926,14 @@
       "country": "Italy",
       "confederation": "UEFA",
       "rosterMatched": 13,
-      "rosterTotal": 20,
-      "fixturesResolved": 0,
-      "fixturesSeen": 1,
-      "rosterCode": "ita.2"
+      "rosterTotal": 20
+    },
+    "women-s-super-league": {
+      "rating": 63.83,
+      "area": "womens_club_league",
+      "gfrLeague": "Women's Super League",
+      "country": "Switzerland",
+      "confederation": "UEFA"
     },
     "serie-a-women": {
       "rating": 75.77,
@@ -5906,7 +5971,7 @@
       "rosterTotal": 45
     },
     "uefa-champions-league": {
-      "rating": 89.05,
+      "rating": 89.03,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 36,
@@ -5920,7 +5985,7 @@
       "rosterTotal": 56
     },
     "uefa-conference-league": {
-      "rating": 76.32,
+      "rating": 76.31,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 31,
@@ -5948,7 +6013,7 @@
       "rosterTotal": 20
     },
     "uefa-europa-league": {
-      "rating": 83.71,
+      "rating": 83.77,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 35,
@@ -5962,7 +6027,7 @@
       "rosterTotal": 36
     },
     "johan-cruyff-shield": {
-      "rating": 86.34,
+      "rating": 86.41,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
@@ -5990,7 +6055,7 @@
       "rosterTotal": 42
     },
     "fa-community-shield": {
-      "rating": 95.31,
+      "rating": 95.36,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
@@ -6004,7 +6069,7 @@
       "rosterTotal": 2
     },
     "coppa-italia": {
-      "rating": 71.78,
+      "rating": 71.79,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 34,
@@ -6018,7 +6083,7 @@
       "rosterTotal": 2
     },
     "uefa-women-s-champions-league": {
-      "rating": 85.27,
+      "rating": 85.28,
       "area": "womens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 18,
@@ -6053,14 +6118,14 @@
       "rosterTotal": 2
     },
     "women-s-pro-baseball-league": {
-      "rating": 72.85,
+      "rating": 72.83,
       "area": "womens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
       "rosterTotal": 2
     },
     "formula-3": {
-      "rating": 45.69,
+      "rating": 45.85,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
@@ -6073,11 +6138,6 @@
       "country": "England",
       "rosterMatched": 24,
       "rosterTotal": 24
-    },
-    "3-liga": {
-      "area": "mens_club_league",
-      "fixturesResolved": 0,
-      "fixturesSeen": 2
     },
     "serie-a-brazil": {
       "rating": 84.03,
@@ -6147,7 +6207,7 @@
       "rosterTotal": 11
     },
     "copa-de-la-reina": {
-      "rating": 66.47,
+      "rating": 66.46,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 30,
@@ -6161,31 +6221,18 @@
       "rosterTotal": 11
     },
     "formula-4": {
-      "rating": 45.69,
+      "rating": 45.85,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 2,
       "rosterTotal": 10
     },
     "caf-confederation-cup": {
-      "rating": 43.17,
+      "rating": 43.16,
       "area": "mens_club_competition",
       "confederation": "CAF",
       "rosterMatched": 8,
-      "rosterTotal": 56,
-      "rosterCode": "caf.confed",
-      "fixturesResolved": 2,
-      "fixturesSeen": 3
-    },
-    "caf-champions-league": {
-      "rating": 43.75,
-      "area": "mens_club_competition",
-      "confederation": "CAF",
-      "rosterMatched": 9,
-      "rosterTotal": 61,
-      "rosterCode": "caf.champions",
-      "fixturesResolved": 0,
-      "fixturesSeen": 1
+      "rosterTotal": 56
     },
     "concacaf-w-championship": {
       "rating": 38.16,
@@ -6194,27 +6241,19 @@
       "rosterMatched": 0,
       "rosterTotal": 8
     },
+    "caf-champions-league": {
+      "rating": 43.75,
+      "area": "mens_club_competition",
+      "confederation": "CAF",
+      "rosterMatched": 9,
+      "rosterTotal": 61
+    },
     "knvb-beker": {
       "rating": 50.26,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 37,
       "rosterTotal": 110
-    },
-    "coupe-de-france": {
-      "rating": 46.84,
-      "area": "mens_club_competition",
-      "rosterMatched": 43,
-      "rosterTotal": 200,
-      "rosterCode": "fra.coupe_de_france",
-      "fixturesResolved": 1,
-      "fixturesSeen": 4,
-      "confederation": "UEFA"
-    },
-    "saudi-super-cup": {
-      "area": "mens_club_league",
-      "fixturesResolved": 1,
-      "fixturesSeen": 1
     },
     "concacaf-champions-cup": {
       "rating": 71.73,
@@ -6223,6 +6262,13 @@
       "rosterMatched": 22,
       "rosterTotal": 27,
       "rosterCode": "concacaf.champions"
+    },
+    "coupe-de-france": {
+      "rating": 46.84,
+      "area": "mens_club_competition",
+      "confederation": "UEFA",
+      "rosterMatched": 43,
+      "rosterTotal": 200
     }
   },
   "confedAnchors": {
