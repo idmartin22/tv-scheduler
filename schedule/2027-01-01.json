@@ -1367,6 +1367,37 @@
       ]
     },
     {
+      "id": 13839055,
+      "lgId": 2972,
+      "lgSlug": "high-school-volleyball-women",
+      "time": "16:30",
+      "name": "Under Armour Next All-America Girls Volleyball Game",
+      "sport": "Volleyball",
+      "league": "Girls High School Volleyball",
+      "ch": [
+        "ESPN",
+        "ESPN Unlimited"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 0,
+        "l": "Girls High School Volleyball not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
       "id": 85720265,
       "lgId": 958,
       "lgSlug": "nba",
@@ -1530,6 +1561,40 @@
       "_rk": [
         110,
         147
+      ]
+    },
+    {
+      "id": 63998912,
+      "lgId": 707,
+      "lgSlug": "nhl",
+      "time": "18:00",
+      "name": "Minnesota Wild @ Pittsburgh Penguins",
+      "sport": "Hockey",
+      "league": "NHL",
+      "ch": [
+        "NHL Network"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 3.8259439024257387,
+        "l": "Quality +3.8 (Minnesota Wild 10.598 vs Pittsburgh Penguins -5.870)"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 3.8259439024257387,
+      "_rk": [
+        2,
+        25
       ]
     },
     {
@@ -1734,9 +1799,9 @@
       "sport": "Basketball",
       "time": "13:00",
       "date": "2027-01-01",
-      "channel": "FloSports",
+      "channel": "NESN+, FloSports",
       "reason": "channel",
-      "detail": "airs on FloSports \u2014 none in channels.txt"
+      "detail": "airs on NESN+, FloSports \u2014 none in channels.txt"
     },
     {
       "name": "Charlotte Checkers @ Toronto Marlies",
@@ -1877,16 +1942,6 @@
       "channel": "FloHockey",
       "reason": "channel",
       "detail": "airs on FloHockey \u2014 none in channels.txt"
-    },
-    {
-      "name": "Minnesota Wild @ Pittsburgh Penguins",
-      "league": "NHL",
-      "sport": "Hockey",
-      "time": "18:00",
-      "date": "2027-01-01",
-      "channel": "SportsNet Pittsburgh, Wild+, Sportsnet, Sportsnet NOW, TVA Sports",
-      "reason": "channel",
-      "detail": "airs on SportsNet Pittsburgh, Wild+, Sportsnet, Sportsnet NOW, TVA Sports \u2014 none in channels.txt"
     },
     {
       "name": "Kelowna Rockets @ Kamloops Blazers",
@@ -3031,8 +3086,8 @@
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
-      "fixturesResolved": 14,
-      "fixturesSeen": 14,
+      "fixturesResolved": 16,
+      "fixturesSeen": 16,
       "rosterCode": "eng.1"
     },
     "usl-champ": {
