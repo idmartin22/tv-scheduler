@@ -80,8 +80,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 15.543958249698917,
-        "l": "Quality +15.5 (San Antonio Spurs 8.800 vs New York Knicks 4.100)"
+        "v": 15.002031694433157,
+        "l": "Quality +15.0 (San Antonio Spurs 8.700 vs New York Knicks 3.600)"
       },
       "_sk": {
         "v": 0,
@@ -95,7 +95,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 15.543958249698917,
+      "_score": 15.002031694433157,
       "_rk": [
         1,
         7
@@ -151,8 +151,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 12.53311922922521,
-        "l": "Quality +12.5 (Miami Heat 2.600 vs Boston Celtics 7.800)"
+        "v": 11.588785046728972,
+        "l": "Quality +11.6 (Miami Heat 1.800 vs Boston Celtics 7.700)"
       },
       "_sk": {
         "v": 0,
@@ -166,9 +166,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 12.53311922922521,
+      "_score": 11.588785046728972,
       "_rk": [
-        9,
+        10,
         2
       ]
     },
@@ -222,8 +222,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 5.6684062625451626,
-        "l": "Quality +5.7 (Philadelphia 76ers 0.000 vs Los Angeles Lakers 4.700)"
+        "v": 5.249898415278343,
+        "l": "Quality +5.2 (Philadelphia 76ers -0.200 vs Los Angeles Lakers 4.500)"
       },
       "_sk": {
         "v": 0,
@@ -237,9 +237,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 5.6684062625451626,
+      "_score": 5.249898415278343,
       "_rk": [
-        16,
+        17,
         6
       ]
     },
@@ -259,8 +259,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 10.124448012846246,
-        "l": "Quality +10.1 (Oklahoma City Thunder 2.800 vs Minnesota Timberwolves 5.600)"
+        "v": 10.735473384802926,
+        "l": "Quality +10.7 (Oklahoma City Thunder 2.800 vs Minnesota Timberwolves 6.000)"
       },
       "_sk": {
         "v": 0,
@@ -274,10 +274,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 10.124448012846246,
+      "_score": 10.735473384802926,
       "_rk": [
         8,
-        5
+        4
       ]
     },
     {
@@ -332,8 +332,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 1.453231633881974,
-        "l": "Quality +1.5 (Denver Nuggets 1.500 vs Golden State Warriors -0.300)"
+        "v": 2.202356765542464,
+        "l": "Quality +2.2 (Denver Nuggets 1.800 vs Golden State Warriors 0.000)"
       },
       "_sk": {
         "v": 0,
@@ -347,10 +347,10 @@
         "v": 0,
         "l": ""
       },
-      "_score": 1.453231633881974,
+      "_score": 2.202356765542464,
       "_rk": [
-        12,
-        18
+        10,
+        16
       ]
     }
   ],
@@ -1103,12 +1103,12 @@
     },
     "mens_club_competition": {
       "leagues": {
-        "Afc Champions League Elite": 67.99,
+        "Afc Champions League Elite": 68.07,
         "Copa Do Brazil": 51.44,
         "Caf Champions League": 43.76,
         "Caf Confederation Cup": 43.16,
-        "Concacaf Central American Cup": 55.9,
-        "Concacaf Champions Cup": 71.7,
+        "Concacaf Central American Cup": 55.89,
+        "Concacaf Champions Cup": 71.69,
         "Leagues Cup": 80.66,
         "Conmebol Libertadores": 79.93,
         "Conmebol Sudamericana": 79.54,
@@ -1122,7 +1122,7 @@
         "Coppa Italia": 71.79,
         "Knvb Beker": 50.26,
         "Uefa Champions League": 89.04,
-        "Uefa Europa League": 83.78,
+        "Uefa Europa League": 83.73,
         "Uefa Conference League": 76.29,
         "U.S. Open Cup": 54.22,
         "Usl Cup": 57.39
@@ -1642,14 +1642,14 @@
       "rosterTotal": 126
     },
     "concacaf-central-american-cup": {
-      "rating": 55.9,
+      "rating": 55.89,
       "area": "mens_club_competition",
       "confederation": "CONCACAF",
       "rosterMatched": 9,
       "rosterTotal": 20
     },
     "uefa-europa-league": {
-      "rating": 83.78,
+      "rating": 83.73,
       "area": "mens_club_competition",
       "confederation": "UEFA",
       "rosterMatched": 35,
@@ -1740,7 +1740,7 @@
       "rosterTotal": 2
     },
     "pro-motocross-championship": {
-      "rating": 46.22,
+      "rating": 46.04,
       "area": "mens_club_competition",
       "confederation": "",
       "rosterMatched": 2,
@@ -1890,11 +1890,6 @@
       "confederation": "UEFA",
       "rosterMatched": 37,
       "rosterTotal": 110
-    },
-    "saudi-super-cup": {
-      "area": "mens_club_league",
-      "fixturesResolved": 1,
-      "fixturesSeen": 1
     },
     "coupe-de-france": {
       "rating": 46.84,
