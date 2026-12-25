@@ -479,11 +479,12 @@
       "league": "College Football",
       "ch": [
         "TNT",
+        "truTV",
         "HBO Max (US)"
       ],
       "dur": 210,
       "_st": {
-        "v": 15.570420464569246,
+        "v": 15.569877717058349,
         "l": "Quality +15.6 (Iowa Hawkeyes 17.600 vs Notre Dame Fighting Irish 28.100)"
       },
       "_sk": {
@@ -498,7 +499,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 15.570420464569246,
+      "_score": 15.569877717058349,
       "_rk": [
         15,
         2
@@ -1039,6 +1040,7 @@
       "sport": "Soccer",
       "league": "Premier League",
       "ch": [
+        "USA Network",
         "NBC Universo"
       ],
       "dur": 120,
@@ -1195,40 +1197,6 @@
       "_score": 15
     },
     {
-      "id": 66010616,
-      "lgId": 707,
-      "lgSlug": "nhl",
-      "time": "16:00",
-      "name": "New Jersey Devils @ Anaheim Ducks",
-      "sport": "Hockey",
-      "league": "NHL",
-      "ch": [
-        "Prime Video (US)"
-      ],
-      "dur": 150,
-      "_st": {
-        "v": 2.6564885496183157,
-        "l": "Quality +2.7 (New Jersey Devils 8.871 vs Anaheim Ducks -5.433)"
-      },
-      "_sk": {
-        "v": 0,
-        "l": ""
-      },
-      "_rv": {
-        "v": 0,
-        "l": ""
-      },
-      "_mq": {
-        "v": 0,
-        "l": ""
-      },
-      "_score": 2.6564885496183157,
-      "_rk": [
-        4,
-        25
-      ]
-    },
-    {
       "id": 81544095,
       "lgId": 2009,
       "lgSlug": "ncaa-basketball-women",
@@ -1275,7 +1243,7 @@
       ],
       "dur": 210,
       "_st": {
-        "v": 16.415760070567483,
+        "v": 16.41532090082584,
         "l": "Quality +16.4 (BYU Cougars 17.500 vs Georgia Bulldogs 30.700)"
       },
       "_sk": {
@@ -1290,7 +1258,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 16.415760070567483,
+      "_score": 16.41532090082584,
       "_rk": [
         16,
         1
@@ -2028,7 +1996,7 @@
       ],
       "dur": 210,
       "_st": {
-        "v": 15.773301970008822,
+        "v": 15.772784081162545,
         "l": "Quality +15.8 (Texas Longhorns 24.800 vs Wake Forest Demon Deacons 21.500)"
       },
       "_sk": {
@@ -2043,7 +2011,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 15.773301970008822,
+      "_score": 15.772784081162545,
       "_rk": [
         3,
         7
@@ -2347,6 +2315,16 @@
       "channel": "Big Ten Plus",
       "reason": "channel",
       "detail": "airs on Big Ten Plus \u2014 none in channels.txt"
+    },
+    {
+      "name": "New Jersey Devils @ Anaheim Ducks",
+      "league": "NHL",
+      "sport": "Hockey",
+      "time": "16:00",
+      "date": "2027-01-01",
+      "channel": "MSG Sportsnet, KCOP-FOX, Prime Video (Local), Sportsnet+",
+      "reason": "channel",
+      "detail": "airs on MSG Sportsnet, KCOP-FOX, Prime Video (Local), Sportsnet+ \u2014 none in channels.txt"
     },
     {
       "name": "Philadelphia Flyers @ San Jose Sharks",
@@ -4252,7 +4230,7 @@
   "confedAnchors": {
     "UEFA": 2024.9,
     "CONMEBOL": 1846.1,
-    "CONCACAF": 1627.8,
+    "CONCACAF": 1627.7,
     "CAF": 1707.6,
     "AFC": 1667.7,
     "OFC": 1054.0
