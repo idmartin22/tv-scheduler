@@ -111,6 +111,74 @@
       ]
     },
     {
+      "id": 58323241,
+      "lgId": 270,
+      "lgSlug": "premier-league",
+      "time": "07:30",
+      "name": "Manchester United @ Brighton & Hove Albion",
+      "sport": "Soccer",
+      "league": "Premier League",
+      "ch": [
+        "Telemundo"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -0.5572380375529616,
+        "l": "Quality -0.6 (GFR 86.9-94.3 vs tier1 baseline 181.5 (Premier League (England)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -0.5572380375529616,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "eng.1",
+      "lgR": 90.75,
+      "_rk": [
+        67,
+        7
+      ]
+    },
+    {
+      "id": 28062000,
+      "lgId": 3380,
+      "lgSlug": "cyclo-cross",
+      "time": "07:40",
+      "name": "Superprestige",
+      "sport": "Cycling",
+      "league": "Cyclo-cross",
+      "ch": [
+        "HBO Max (US)"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 15,
+        "l": "Cycling event +15"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 15
+    },
+    {
       "id": 35269391,
       "lgId": 540,
       "lgSlug": "la-liga",
@@ -228,20 +296,20 @@
       ]
     },
     {
-      "id": 41633847,
-      "lgId": 266,
-      "lgSlug": "league-one",
-      "time": "10:00",
-      "name": "Luton Town @ Plymouth Argyle",
-      "sport": "Soccer",
-      "league": "League One",
+      "id": 49502278,
+      "lgId": 3380,
+      "lgSlug": "cyclo-cross",
+      "time": "09:10",
+      "name": "Superprestige",
+      "sport": "Cycling",
+      "league": "Cyclo-cross",
       "ch": [
-        "Paramount+ (US)"
+        "HBO Max (US)"
       ],
       "dur": 120,
       "_st": {
-        "v": -20.0,
-        "l": "Quality -20.0 (GFR 37.5 (not rated yet)-37.5 (not rated yet) vs tier4 baseline 140.0 (League One \u2014 league tracked by GFR, but neither team rated yet))"
+        "v": 15,
+        "l": "Cycling event +15"
       },
       "_sk": {
         "v": 0,
@@ -255,14 +323,44 @@
         "v": 0,
         "l": ""
       },
-      "_score": -20.0,
+      "_score": 15
+    },
+    {
+      "id": 41633847,
+      "lgId": 266,
+      "lgSlug": "league-one",
+      "time": "10:00",
+      "name": "Luton Town @ Plymouth Argyle",
+      "sport": "Soccer",
+      "league": "League One",
+      "ch": [
+        "Paramount+ (US)"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": 3.318385650224251,
+        "l": "Quality +3.3 (GFR 78.6-74.4 vs tier1 baseline 150.8 (League One (England)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 3.318385650224251,
       "cat": "club_league",
       "area": "mens_club_league",
-      "espn": "sco.3",
-      "lgR": 59.74,
+      "espn": "eng.3",
+      "lgR": 75.4,
       "_rk": [
-        null,
-        null
+        501,
+        878
       ]
     },
     {
@@ -378,6 +476,44 @@
       "_rk": [
         63,
         17
+      ]
+    },
+    {
+      "id": 17322847,
+      "lgId": 270,
+      "lgSlug": "premier-league",
+      "time": "10:00",
+      "name": "Coventry City @ Liverpool FC",
+      "sport": "Soccer",
+      "league": "Premier League",
+      "ch": [
+        "Telemundo"
+      ],
+      "dur": 120,
+      "_st": {
+        "v": -1.7484352917424053,
+        "l": "Quality -1.7 (GFR 86.5-94.1 vs tier1 baseline 181.5 (Premier League (England)))"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": -1.7484352917424053,
+      "cat": "club_league",
+      "area": "mens_club_league",
+      "espn": "eng.1",
+      "lgR": 90.75,
+      "_rk": [
+        71,
+        8
       ]
     },
     {
@@ -505,7 +641,8 @@
       "league": "La Liga",
       "ch": [
         "ESPN Unlimited",
-        "ESPN Select"
+        "ESPN Select",
+        "ESPN Deportes"
       ],
       "dur": 120,
       "_st": {
@@ -543,7 +680,8 @@
       "sport": "Soccer",
       "league": "Ligue 1",
       "ch": [
-        "beIN Sport USA"
+        "beIN Sport USA",
+        "beIN Sport USA Espanol"
       ],
       "dur": 120,
       "_st": {
@@ -620,7 +758,8 @@
       "sport": "Soccer",
       "league": "Serie A",
       "ch": [
-        "Paramount+ (US)"
+        "Paramount+ (US)",
+        "Telemundo"
       ],
       "dur": 120,
       "_st": {
@@ -664,8 +803,8 @@
       ],
       "dur": 210,
       "_st": {
-        "v": 8.84014997426912,
-        "l": "Quality +8.8 (Oklahoma Sooners 14.900 vs Wisconsin Badgers 10.900)"
+        "v": 8.870146794856035,
+        "l": "Quality +8.9 (Oklahoma Sooners 14.900 vs Wisconsin Badgers 10.900)"
       },
       "_sk": {
         "v": 0,
@@ -679,7 +818,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 8.84014997426912,
+      "_score": 8.870146794856035,
       "_rk": [
         19,
         29
@@ -1068,6 +1207,7 @@
       "sport": "Soccer",
       "league": "Premier League",
       "ch": [
+        "NBC",
         "Peacock",
         "NBC Universo"
       ],
@@ -1186,8 +1326,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 0.12326656394452998,
-        "l": "Quality +0.1 (Cleveland Cavaliers 1.300 vs Charlotte Hornets -1.200)"
+        "v": -0.013665869490946071,
+        "l": "Quality -0.0 (Cleveland Cavaliers 1.300 vs Charlotte Hornets -1.300)"
       },
       "_sk": {
         "v": 0,
@@ -1201,9 +1341,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.12326656394452998,
+      "_score": -0.013665869490946071,
       "_rk": [
-        11,
+        12,
         20
       ]
     },
@@ -4020,7 +4160,8 @@
       "sport": "Soccer",
       "league": "Serie A",
       "ch": [
-        "Paramount+ (US)"
+        "Paramount+ (US)",
+        "Telemundo"
       ],
       "dur": 120,
       "_st": {
@@ -4096,7 +4237,8 @@
       "sport": "Soccer",
       "league": "Ligue 1",
       "ch": [
-        "beIN Sport USA"
+        "beIN Sport USA",
+        "beIN Sport USA Espanol"
       ],
       "dur": 120,
       "_st": {
@@ -4957,8 +5099,8 @@
       ],
       "dur": 210,
       "_st": {
-        "v": -0.05887075194005885,
-        "l": "Quality -0.1 (Memphis Tigers 0.900 vs Louisiana Tech Bulldogs -1.400)"
+        "v": 0.013769701738427394,
+        "l": "Quality +0.0 (Memphis Tigers 1.000 vs Louisiana Tech Bulldogs -1.300)"
       },
       "_sk": {
         "v": 0,
@@ -4972,9 +5114,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -0.05887075194005885,
+      "_score": 0.013769701738427394,
       "_rk": [
-        64,
+        63,
         76
       ]
     },
@@ -6009,7 +6151,8 @@
       "sport": "Hockey",
       "league": "College Ice Hockey",
       "ch": [
-        "Peacock"
+        "Peacock",
+        "NBC Sports Network"
       ],
       "dur": 150,
       "_st": {
@@ -6141,8 +6284,8 @@
       ],
       "dur": 210,
       "_st": {
-        "v": -3.3454642761573457,
-        "l": "Quality -3.3 (Ohio Bobcats -9.900 vs North Dakota State Bison 0.500)"
+        "v": -3.376158551243354,
+        "l": "Quality -3.4 (Ohio Bobcats -10.000 vs North Dakota State Bison 0.500)"
       },
       "_sk": {
         "v": 0,
@@ -6156,7 +6299,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -3.3454642761573457,
+      "_score": -3.376158551243354,
       "_rk": [
         102,
         68
@@ -6486,8 +6629,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 6.710323574730355,
-        "l": "Quality +6.7 (New York Knicks 3.700 vs Denver Nuggets 2.100)"
+        "v": 6.504003049942813,
+        "l": "Quality +6.5 (New York Knicks 3.600 vs Denver Nuggets 2.100)"
       },
       "_sk": {
         "v": 0,
@@ -6501,7 +6644,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 6.710323574730355,
+      "_score": 6.504003049942813,
       "_rk": [
         7,
         9
@@ -7642,8 +7785,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 3.0123266563944524,
-        "l": "Quality +3.0 (Minnesota Timberwolves 4.200 vs Indiana Pacers -1.600)"
+        "v": 3.187190240182996,
+        "l": "Quality +3.2 (Minnesota Timberwolves 4.300 vs Indiana Pacers -1.500)"
       },
       "_sk": {
         "v": 0,
@@ -7657,7 +7800,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 3.0123266563944524,
+      "_score": 3.187190240182996,
       "_rk": [
         5,
         21
@@ -7676,8 +7819,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -4.892820687308608,
-        "l": "Quality -4.9 (Miami Heat 1.200 vs New Orleans Pelicans -6.000)"
+        "v": -5.035872907413733,
+        "l": "Quality -5.0 (Miami Heat 1.200 vs New Orleans Pelicans -6.100)"
       },
       "_sk": {
         "v": 0,
@@ -7691,9 +7834,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -4.892820687308608,
+      "_score": -5.035872907413733,
       "_rk": [
-        12,
+        14,
         27
       ]
     },
@@ -8131,8 +8274,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 4.052388289676425,
-        "l": "Quality +4.1 (Dallas Mavericks 1.200 vs Atlanta Hawks 2.300)"
+        "v": 4.21654593976363,
+        "l": "Quality +4.2 (Dallas Mavericks 1.300 vs Atlanta Hawks 2.400)"
       },
       "_sk": {
         "v": 0,
@@ -8146,7 +8289,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 4.052388289676425,
+      "_score": 4.21654593976363,
       "_rk": [
         12,
         8
@@ -8166,8 +8309,8 @@
       ],
       "dur": 210,
       "_st": {
-        "v": 8.231430881956527,
-        "l": "Quality +8.2 (Iowa State Cyclones 3.600 vs LSU Tigers 20.400)"
+        "v": 8.29329464702845,
+        "l": "Quality +8.3 (Iowa State Cyclones 3.700 vs LSU Tigers 20.400)"
       },
       "_sk": {
         "v": 0,
@@ -8181,9 +8324,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": 8.231430881956527,
+      "_score": 8.29329464702845,
       "_rk": [
-        51,
+        52,
         8
       ]
     },
@@ -8200,8 +8343,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 0.8166409861325109,
-        "l": "Quality +0.8 (Los Angeles Lakers 3.900 vs Chicago Bulls -3.200)"
+        "v": 0.6709874189858939,
+        "l": "Quality +0.7 (Los Angeles Lakers 3.800 vs Chicago Bulls -3.200)"
       },
       "_sk": {
         "v": 0,
@@ -8215,7 +8358,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 0.8166409861325109,
+      "_score": 0.6709874189858939,
       "_rk": [
         6,
         24
@@ -8234,8 +8377,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -2.9533855052739026,
-        "l": "Quality -3.0 (Utah Jazz -3.000 vs Oklahoma City Thunder 0.100)"
+        "v": -2.883498462589682,
+        "l": "Quality -2.9 (Utah Jazz -2.900 vs Oklahoma City Thunder 0.100)"
       },
       "_sk": {
         "v": 0,
@@ -8249,7 +8392,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -2.9533855052739026,
+      "_score": -2.883498462589682,
       "_rk": [
         23,
         17
@@ -8745,8 +8888,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -5.505273902687988,
-        "l": "Quality -5.5 (Brooklyn Nets -4.800 vs Golden State Warriors -0.600)"
+        "v": -5.445848992142125,
+        "l": "Quality -5.4 (Brooklyn Nets -4.800 vs Golden State Warriors -0.500)"
       },
       "_sk": {
         "v": 0,
@@ -8760,7 +8903,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -5.505273902687988,
+      "_score": -5.445848992142125,
       "_rk": [
         26,
         18
@@ -8844,8 +8987,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": -11.936032664171488,
-        "l": "Quality -11.9 (Sacramento Kings -10.600 vs Phoenix Suns -1.100)"
+        "v": -12.005466347796379,
+        "l": "Quality -12.0 (Sacramento Kings -10.600 vs Phoenix Suns -1.100)"
       },
       "_sk": {
         "v": 0,
@@ -8859,7 +9002,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": -11.936032664171488,
+      "_score": -12.005466347796379,
       "_rk": [
         30,
         19
@@ -8913,8 +9056,8 @@
       ],
       "dur": 150,
       "_st": {
-        "v": 11.795069337442216,
-        "l": "Quality +11.8 (Boston Celtics 8.500 vs Portland Trail Blazers 1.700)"
+        "v": 11.879527258863895,
+        "l": "Quality +11.9 (Boston Celtics 8.600 vs Portland Trail Blazers 1.800)"
       },
       "_sk": {
         "v": 0,
@@ -8928,7 +9071,7 @@
         "v": 0,
         "l": ""
       },
-      "_score": 11.795069337442216,
+      "_score": 11.879527258863895,
       "_rk": [
         2,
         10
@@ -9180,16 +9323,6 @@
       "detail": "starts 04:00 AM \u2014 before the 5am day boundary"
     },
     {
-      "name": "Manchester United @ Brighton & Hove Albion",
-      "league": "Premier League",
-      "sport": "Soccer",
-      "time": "07:30",
-      "date": "2027-01-02",
-      "channel": "DAZN Canada",
-      "reason": "channel",
-      "detail": "airs on DAZN Canada \u2014 none in channels.txt"
-    },
-    {
       "name": "Galatasaray @ Fenerbahce",
       "league": "S\u00fcper Lig",
       "sport": "Basketball",
@@ -9228,16 +9361,6 @@
       "channel": "Sportsnet+",
       "reason": "channel",
       "detail": "airs on Sportsnet+ \u2014 none in channels.txt"
-    },
-    {
-      "name": "Coventry City @ Liverpool FC",
-      "league": "Premier League",
-      "sport": "Soccer",
-      "time": "10:00",
-      "date": "2027-01-02",
-      "channel": "DAZN Canada",
-      "reason": "channel",
-      "detail": "airs on DAZN Canada \u2014 none in channels.txt"
     },
     {
       "name": "Boreham Wood @ Fylde",
@@ -9835,9 +9958,9 @@
       "sport": "Hockey",
       "time": "16:00",
       "date": "2027-01-02",
-      "channel": "Chicago Sports Network, FloHockey",
+      "channel": "Chicago Sports Network, Chicago Sports Network Plus, FloHockey",
       "reason": "channel",
-      "detail": "airs on Chicago Sports Network, FloHockey \u2014 none in channels.txt"
+      "detail": "airs on Chicago Sports Network, Chicago Sports Network Plus, FloHockey \u2014 none in channels.txt"
     },
     {
       "name": "Charlotte Checkers @ Toronto Marlies",
@@ -9845,9 +9968,9 @@
       "sport": "Hockey",
       "time": "16:00",
       "date": "2027-01-02",
-      "channel": "FloHockey",
+      "channel": "FloHockey, CITY Toronto",
       "reason": "channel",
-      "detail": "airs on FloHockey \u2014 none in channels.txt"
+      "detail": "airs on FloHockey, CITY Toronto \u2014 none in channels.txt"
     },
     {
       "name": "Colorado Eagles @ San Jose Barracuda",
@@ -10865,6 +10988,7 @@
       "leagues": {
         "Superliga (Denmark)": 79.2,
         "SuperLiga (Romania)": 75.53,
+        "Super Liga (Serbia)": 74.31,
         "2. Bundesliga (Germany)": 78.9,
         "LaLiga 2 (Spain)": 78.6,
         "HNL (Croatia)": 78.35,
@@ -10905,7 +11029,6 @@
         "Liga Profesional (Argentina)": 81.63,
         "Championship (England)": 81.18,
         "Championship (Scotland)": 66.66,
-        "Super Liga (Serbia)": 74.31,
         "1. Liga (Czechia)": 80.01,
         "1. Liga (Slovakia)": 74.38,
         "1. Liga (Latvia)": 52.71,
@@ -10977,6 +11100,10 @@
         },
         "SuperLiga (Romania)": {
           "country": "Romania",
+          "confederation": "UEFA"
+        },
+        "Super Liga (Serbia)": {
+          "country": "Serbia",
           "confederation": "UEFA"
         },
         "2. Bundesliga (Germany)": {
@@ -11137,10 +11264,6 @@
         },
         "Championship (Scotland)": {
           "country": "Scotland",
-          "confederation": "UEFA"
-        },
-        "Super Liga (Serbia)": {
-          "country": "Serbia",
           "confederation": "UEFA"
         },
         "1. Liga (Czechia)": {
@@ -11795,20 +11918,28 @@
   },
   "leagueGfr": {
     "laliga2": {
-      "rating": 77.39,
-      "area": "mens_club_competition",
+      "rating": 78.6,
+      "area": "mens_club_league",
       "rosterMatched": 21,
       "rosterTotal": 22,
       "rosterCode": "esp.2",
       "fixturesResolved": 2,
       "fixturesSeen": 2,
+      "gfrLeague": "LaLiga 2",
+      "country": "Spain",
       "confederation": "UEFA"
     },
     "league-one": {
-      "rating": 59.74,
+      "rating": 75.4,
       "area": "mens_club_league",
-      "fixturesResolved": 0,
-      "fixturesSeen": 2
+      "rosterMatched": 24,
+      "rosterTotal": 24,
+      "rosterCode": "eng.3",
+      "fixturesResolved": 2,
+      "fixturesSeen": 2,
+      "gfrLeague": "League One",
+      "country": "England",
+      "confederation": "UEFA"
     },
     "league-two": {
       "rating": 70.39,
@@ -11817,7 +11948,10 @@
       "rosterTotal": 24,
       "rosterCode": "eng.4",
       "fixturesResolved": 2,
-      "fixturesSeen": 2
+      "fixturesSeen": 2,
+      "gfrLeague": "League Two",
+      "country": "England",
+      "confederation": "UEFA"
     },
     "la-liga": {
       "rating": 86.37,
@@ -11942,16 +12076,20 @@
     "premier-league": {
       "rating": 90.75,
       "area": "mens_club_league",
+      "gfrLeague": "Premier League",
+      "country": "England",
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
-      "fixturesResolved": 19,
-      "fixturesSeen": 19,
+      "fixturesResolved": 21,
+      "fixturesSeen": 21,
       "rosterCode": "eng.1"
     },
     "usl-champ": {
-      "rating": 67.37,
-      "area": "mens_club_competition",
+      "rating": 68.58,
+      "area": "mens_club_league",
+      "gfrLeague": "USL Championship",
+      "country": "USA",
       "confederation": "CONCACAF",
       "rosterMatched": 24,
       "rosterTotal": 25
@@ -11959,6 +12097,8 @@
     "serie-a": {
       "rating": 85.66,
       "area": "mens_club_league",
+      "gfrLeague": "Serie A",
+      "country": "Italy",
       "confederation": "UEFA",
       "rosterMatched": 20,
       "rosterTotal": 20,
@@ -11976,15 +12116,44 @@
       "rosterTotal": 30
     },
     "liga-mx": {
-      "rating": 80.21,
-      "area": "mens_club_competition",
+      "rating": 80.01,
+      "area": "mens_club_league",
+      "gfrLeague": "Liga MX",
+      "country": "Mexico",
       "confederation": "CONCACAF",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
+    "primera-a": {
+      "rating": 79.85,
+      "area": "mens_club_league",
+      "gfrLeague": "Primera A",
+      "country": "Colombia",
+      "confederation": "CONMEBOL",
+      "rosterMatched": 19,
+      "rosterTotal": 20
+    },
+    "super-league": {
+      "rating": 78.85,
+      "area": "mens_club_league",
+      "gfrLeague": "Super League",
+      "country": "Switzerland",
+      "confederation": "UEFA"
+    },
+    "liga-nacional": {
+      "rating": 73.61,
+      "area": "mens_club_league",
+      "gfrLeague": "Liga Nacional",
+      "country": "Honduras",
+      "confederation": "CONCACAF",
+      "rosterMatched": 10,
+      "rosterTotal": 12
+    },
     "liga-mx-femenil": {
-      "rating": 69.77,
-      "area": "womens_club_competition",
+      "rating": 71.26,
+      "area": "womens_club_league",
+      "gfrLeague": "Liga MX Femenil",
+      "country": "Mexico",
       "confederation": "CONCACAF",
       "rosterMatched": 17,
       "rosterTotal": 18
@@ -11992,6 +12161,8 @@
     "liga-portugal": {
       "rating": 81.98,
       "area": "mens_club_league",
+      "gfrLeague": "Liga Portugal",
+      "country": "Portugal",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18,
@@ -12000,31 +12171,49 @@
       "rosterCode": "por.1"
     },
     "pro-league": {
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
       "rating": 76.51,
       "area": "mens_club_league",
+      "gfrLeague": "Pro League",
+      "country": "Belgium",
+      "confederation": "UEFA",
       "rosterMatched": 17,
       "rosterTotal": 18,
+      "fixturesResolved": 3,
+      "fixturesSeen": 3,
       "rosterCode": "ksa.1"
     },
+    "s-per-lig": {
+      "rating": 79.38,
+      "area": "mens_club_league",
+      "gfrLeague": "Super Lig",
+      "country": "Turkiye",
+      "confederation": "UEFA",
+      "rosterMatched": 17,
+      "rosterTotal": 18
+    },
     "ligue-2": {
-      "rating": 76.67,
-      "area": "mens_club_competition",
+      "rating": 76.45,
+      "area": "mens_club_league",
+      "gfrLeague": "Ligue 2",
+      "country": "France",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18
     },
     "usl-super-league": {
-      "rating": 58.36,
-      "area": "mens_club_competition",
+      "rating": 62.73,
+      "area": "womens_club_league",
+      "gfrLeague": "USL Super League",
+      "country": "USA",
       "confederation": "CONCACAF",
-      "rosterMatched": 5,
+      "rosterMatched": 8,
       "rosterTotal": 8
     },
     "ligue-1": {
       "rating": 85.23,
       "area": "mens_club_league",
+      "gfrLeague": "Ligue 1",
+      "country": "France",
       "confederation": "UEFA",
       "rosterMatched": 18,
       "rosterTotal": 18,
@@ -12033,20 +12222,30 @@
       "rosterCode": "fra.1"
     },
     "serie-b": {
-      "fixturesResolved": 3,
-      "fixturesSeen": 3,
       "rating": 76.13,
       "area": "mens_club_league",
+      "gfrLeague": "Serie B",
+      "country": "Italy",
+      "confederation": "UEFA",
       "rosterMatched": 13,
       "rosterTotal": 20,
+      "fixturesResolved": 3,
+      "fixturesSeen": 3,
       "rosterCode": "ita.2"
     },
     "women-s-super-league": {
-      "rating": 84.59,
-      "area": "womens_club_competition",
-      "confederation": "UEFA",
-      "rosterMatched": 14,
-      "rosterTotal": 14
+      "rating": 63.83,
+      "area": "womens_club_league",
+      "gfrLeague": "Women's Super League",
+      "country": "Switzerland",
+      "confederation": "UEFA"
+    },
+    "serie-a-women": {
+      "rating": 75.77,
+      "area": "womens_club_league",
+      "gfrLeague": "Serie A Women",
+      "country": "Italy",
+      "confederation": "UEFA"
     },
     "usl-league-one": {
       "rating": 42.72,
@@ -12239,8 +12438,9 @@
     },
     "national-league": {
       "rating": 62.59,
-      "area": "mens_club_competition",
-      "confederation": "UEFA",
+      "area": "mens_club_league",
+      "gfrLeague": "National League",
+      "country": "England",
       "rosterMatched": 24,
       "rosterTotal": 24
     },
@@ -12273,11 +12473,11 @@
       "rosterTotal": 146
     },
     "a-league-women": {
-      "rating": 72.53,
-      "area": "womens_club_competition",
-      "confederation": "AFC",
-      "rosterMatched": 12,
-      "rosterTotal": 12
+      "rating": 68.0,
+      "area": "womens_club_league",
+      "gfrLeague": "A-League Women",
+      "country": "Australia",
+      "confederation": "AFC"
     },
     "copa-del-rey": {
       "rating": 53.16,
