@@ -1021,7 +1021,7 @@
       ],
       "dur": 120,
       "_st": {
-        "v": -7.9390558355281815,
+        "v": -7.915074427138657,
         "l": "Quality -7.9 (Iona Gaels -4.000 vs Niagara Purple Eagles -11.400)"
       },
       "_sk": {
@@ -1036,9 +1036,9 @@
         "v": 0,
         "l": ""
       },
-      "_score": -7.9390558355281815,
+      "_score": -7.915074427138657,
       "_rk": [
-        224,
+        225,
         344
       ]
     }
@@ -1115,6 +1115,16 @@
       "detail": "airs on MLB.TV \u2014 none in channels.txt"
     },
     {
+      "name": "FC Bayern M\u00fcnchen @ Dubai",
+      "league": "Euroleague",
+      "sport": "Basketball",
+      "time": "11:00",
+      "date": "2027-01-08",
+      "channel": "Yahoo! Sports",
+      "reason": "channel",
+      "detail": "airs on Yahoo! Sports \u2014 none in channels.txt"
+    },
+    {
       "name": "Aspen",
       "league": "The Snow League",
       "sport": "Wintersports",
@@ -1143,6 +1153,16 @@
       "channel": "Sling TV, FOX Sports 2, FOX One, FOX Sports Racing",
       "reason": "marquee",
       "detail": "Horse Racing is marquee-only and this matchup isn't on the marquee list"
+    },
+    {
+      "name": "Lyon-Villeurbanne @ Crvena Zvezda Meridianbet",
+      "league": "Euroleague",
+      "sport": "Basketball",
+      "time": "14:00",
+      "date": "2027-01-08",
+      "channel": "Yahoo! Sports",
+      "reason": "channel",
+      "detail": "airs on Yahoo! Sports \u2014 none in channels.txt"
     },
     {
       "name": "Wisconsin @ St. Thomas (MN)",
@@ -1800,6 +1820,7 @@
         "Ligue 1 (Algeria)",
         "Ligue 1 (France)",
         "Ligue 1 (Tunisia)",
+        "Ligue 2 (France)",
         "Premier League (Azerbaijan)",
         "Premier League (Bosnia-Herzegovina)",
         "Premier League (Canada)",
@@ -2466,7 +2487,10 @@
       "country": "France",
       "confederation": "UEFA",
       "rosterMatched": 18,
-      "rosterTotal": 18
+      "rosterTotal": 18,
+      "fixturesResolved": 1,
+      "fixturesSeen": 1,
+      "rosterCode": "fra.2"
     },
     "usl-super-league": {
       "rating": 62.73,
