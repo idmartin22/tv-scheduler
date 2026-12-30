@@ -3,6 +3,37 @@
   "label": "Wednesday, December 30",
   "events": [
     {
+      "id": 13038805,
+      "lgId": 761,
+      "lgSlug": "spengler-cup",
+      "time": "09:10",
+      "name": "Ilves @ Fr\u00f6lunda HC",
+      "sport": "Hockey",
+      "league": "Spengler Cup",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 0,
+        "l": "Spengler Cup not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
+    },
+    {
       "id": 7355201,
       "lgId": 2024,
       "lgSlug": "ncaa-football",
@@ -712,6 +743,37 @@
         null,
         349
       ]
+    },
+    {
+      "id": 62946675,
+      "lgId": 761,
+      "lgSlug": "spengler-cup",
+      "time": "14:15",
+      "name": "Collegiate Selects @ Langnau Tigers",
+      "sport": "Hockey",
+      "league": "Spengler Cup",
+      "ch": [
+        "ESPN Unlimited",
+        "ESPN Select"
+      ],
+      "dur": 150,
+      "_st": {
+        "v": 0,
+        "l": "Spengler Cup not yet approved for baseline scoring \u2014 flat mod"
+      },
+      "_sk": {
+        "v": 0,
+        "l": ""
+      },
+      "_rv": {
+        "v": 0,
+        "l": ""
+      },
+      "_mq": {
+        "v": 0,
+        "l": ""
+      },
+      "_score": 0
     },
     {
       "id": 57910881,
@@ -4191,16 +4253,6 @@
       "detail": "starts 03:40 AM \u2014 before the 5am day boundary"
     },
     {
-      "name": "Ilves @ Fr\u00f6lunda HC",
-      "league": "Spengler Cup",
-      "sport": "Hockey",
-      "time": "09:10",
-      "date": "2026-12-30",
-      "channel": "TSN+",
-      "reason": "channel",
-      "detail": "airs on TSN+ \u2014 none in channels.txt"
-    },
-    {
       "name": "Forca Lleida @ Bilbao",
       "league": "ACB",
       "sport": "Basketball",
@@ -4231,6 +4283,16 @@
       "detail": "airs on DAZN US, DAZN Canada \u2014 none in channels.txt"
     },
     {
+      "name": "Marywood @ Le Moyne",
+      "league": "Women's College Basketball",
+      "sport": "Basketball",
+      "time": "14:00",
+      "date": "2026-12-30",
+      "channel": "NEC Front Row",
+      "reason": "channel",
+      "detail": "airs on NEC Front Row \u2014 none in channels.txt"
+    },
+    {
       "name": "SUNY-New Paltz @ Wagner",
       "league": "Women's College Basketball",
       "sport": "Basketball",
@@ -4249,16 +4311,6 @@
       "channel": "Space City Home Network",
       "reason": "channel",
       "detail": "airs on Space City Home Network \u2014 none in channels.txt"
-    },
-    {
-      "name": "Collegiate Selects @ Langnau Tigers",
-      "league": "Spengler Cup",
-      "sport": "Hockey",
-      "time": "14:15",
-      "date": "2026-12-30",
-      "channel": "TSN+",
-      "reason": "channel",
-      "detail": "airs on TSN+ \u2014 none in channels.txt"
     },
     {
       "name": "Olimpia Milano @ Virtus Bologna",
@@ -4311,6 +4363,16 @@
       "detail": "airs on YouTube US \u2014 none in channels.txt"
     },
     {
+      "name": "Lindenwood @ Michigan Tech",
+      "league": "College Ice Hockey",
+      "sport": "Hockey",
+      "time": "15:30",
+      "date": "2026-12-30",
+      "channel": "SSSEN",
+      "reason": "channel",
+      "detail": "airs on SSSEN \u2014 none in channels.txt"
+    },
+    {
       "name": "Minnesota @ Maryland",
       "league": "Women's College Basketball",
       "sport": "Basketball",
@@ -4359,16 +4421,6 @@
       "channel": "FloHockey",
       "reason": "channel",
       "detail": "airs on FloHockey \u2014 none in channels.txt"
-    },
-    {
-      "name": "Marywood @ Le Moyne",
-      "league": "Women's College Basketball",
-      "sport": "Basketball",
-      "time": "18:00",
-      "date": "2026-12-30",
-      "channel": "NEC Front Row",
-      "reason": "channel",
-      "detail": "airs on NEC Front Row \u2014 none in channels.txt"
     },
     {
       "name": "Dordt @ North Dakota State",
@@ -4506,9 +4558,9 @@
       "sport": "Hockey",
       "time": "19:00",
       "date": "2026-12-30",
-      "channel": "Big Ten Plus",
+      "channel": "Big Ten Plus, SSSEN",
       "reason": "channel",
-      "detail": "airs on Big Ten Plus \u2014 none in channels.txt"
+      "detail": "airs on Big Ten Plus, SSSEN \u2014 none in channels.txt"
     },
     {
       "name": "Hartford Wolf Pack @ Springfield Thunderbirds",
